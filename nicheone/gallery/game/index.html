@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Game Snapshot Exhibition</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/gallery/scripts/exhibition.js"></script>
+    <style>
+      .ex-cat-emblem {
+        position: fixed;
+        right: 26px;
+        top: 22px;
+        width: 82px;
+        height: 82px;
+        padding: 16px;
+        border-radius: 50%;
+        border: 2px solid var(--game-accent-2);
+        background: rgba(10, 14, 30, 0.85);
+        color: var(--game-accent-2);
+        z-index: 2;
+        pointer-events: none;
+        animation: exFloatAlt 5.8s ease-in-out infinite;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
+
+        @media screen and (max-width: 767px) {
+          display: none;
+        }
+      }
+
+      .ex-jump-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body class="game-exhibition">
+    <dialog id="image-viewer" class="ex-viewer-dialog">
+      <div class="ex-viewer-frame">
+        <button id="ex-close-btn" type="button" class="ex-close-btn" aria-label="Close snapshot viewer">✕</button>
+        <div class="ex-viewer-stage">
+          <img id="ex-viewed-img" alt="Snapshot view" src="" />
+          <button id="ex-prev-btn" type="button" class="ex-nav-btn ex-nav-btn--prev" aria-label="Previous snapshot">‹</button>
+          <button id="ex-next-btn" type="button" class="ex-nav-btn ex-nav-btn--next" aria-label="Next snapshot">›</button>
+        </div>
+        <div class="ex-viewer-meta">
+          <div>
+            <p id="ex-viewed-title" class="snapshot-title"></p>
+            <p id="ex-viewed-desc" style="margin:4px 0 0;font-size:0.86rem;color:rgba(226,232,240,0.8);"></p>
+          </div>
+          <span id="ex-viewed-counter" class="snapshot-num"></span>
+        </div>
+        <div id="ex-strip" class="ex-strip"></div>
+      </div>
+    </dialog>
+
+    <div class="ex-cat-emblem" id="ex-cat-emblem" aria-hidden="true"></div>
+
+    <main id="exhibition-shell">
+      <div id="exhibition-core">
+        <img id="ex-logo" class="ex-logo-anchor" src="" alt="" style="display:none;" />
+        <div class="ex-header-bar">
+          <div>
+            <span id="ex-kicker" class="ex-kicker">LOADING EXHIBITION...</span>
+            <h1 id="ex-title" class="ex-title">Game Gallery</h1>
+          </div>
+          <div class="ex-jump-bar">
+            <a id="ex-prev-game" class="ex-back-btn" href="/gallery">‹ Prev Game</a>
+            <a id="ex-next-game" class="ex-back-btn" href="/gallery">Next Game ›</a>
+            <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+          </div>
+        </div>
+        <p id="ex-note" class="ex-curator-note"></p>
+        <div class="ex-meta-chips" id="ex-chips"></div>
+        <div id="gallery-snapshots"></div>
+      </div>
+    </main>
+
+    <script>
+      const CAT_ICONS = {
+        'Action': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+        'Shooters': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>',
+        'Horror & Co-op': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a7 7 0 0 0-7 7v5l2 2h10l2-2v-5a7 7 0 0 0-7-7Z"/><circle cx="9.5" cy="11" r="1"/><circle cx="14.5" cy="11" r="1"/></svg>',
+        'RPG & Fantasy': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5 2 7-6.5-4.5-6.5 4.5 2-7L2 9h7l3-7Z"/></svg>',
+        'Story & Co-op': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>',
+        'Indie & Party': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M7 12h4M9 10v4"/><circle cx="16" cy="11" r="1"/><circle cx="17" cy="13.5" r="1"/></svg>',
+        'Racing & Sim': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 12l4-4"/></svg>',
+      };
+
+      async function bootDynamicGallery () {
+        initPage();
+        const params = new URLSearchParams(window.location.search);
+        const slug = params.get('id');
+        const list = await fetch('/assets/gallery/games/mega-catalog.json').then(r => r.json());
+        const idx = Math.max(0, slug ? list.findIndex(g => g.slug === slug) : 0);
+        const game = list[idx] || list[0];
+        if (!game) return;
+
+        document.title = `Niche // Gallery — ${game.title}`;
+        const root = document.body;
+        root.style.setProperty('--game-accent', game.accent || '#FF3B1F');
+        root.style.setProperty('--game-accent-2', game.accent2 || '#D6FF2B');
+        root.style.setProperty('--game-bg-img', `url('${game.bg}')`);
+
+        if (game.logo) {
+          const logoEl = document.getElementById('ex-logo');
+          logoEl.src = game.logo;
+          logoEl.alt = game.title;
+          logoEl.style.display = 'block';
+          logoEl.onerror = () => { logoEl.style.display = 'none'; };
+        }
+
+        document.getElementById('ex-kicker').innerText = `${game.cat.toUpperCase()} // ${String(game.shots.length).padStart(2, '0')} HD SNAPSHOTS`;
+        document.getElementById('ex-title').innerText = game.title;
+        document.getElementById('ex-note').innerText = game.note || `${game.title} curated high-definition snapshots.`;
+        document.getElementById('ex-cat-emblem').innerHTML = CAT_ICONS[game.cat] || CAT_ICONS['Action'];
+
+        const chipsEl = document.getElementById('ex-chips');
+        [game.developer, game.cat, 'HD CAPTURE ARCHIVE'].forEach((lbl) => {
+          const s = document.createElement('span');
+          s.className = 'ex-chip';
+          s.innerText = lbl;
+          chipsEl.appendChild(s);
+        });
+
+        const prev = list[(idx - 1 + list.length) % list.length];
+        const next = list[(idx + 1) % list.length];
+        document.getElementById('ex-prev-game').href = `/gallery/game/?id=${prev.slug}`;
+        document.getElementById('ex-prev-game').title = prev.title;
+        document.getElementById('ex-next-game').href = `/gallery/game/?id=${next.slug}`;
+        document.getElementById('ex-next-game').title = next.title;
+
+        initGameExhibition({ shots: game.shots });
+      }
+
+      bootDynamicGallery();
+    </script>
+  </body>
+</html>
+

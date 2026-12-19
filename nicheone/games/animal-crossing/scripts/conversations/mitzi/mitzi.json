@@ -1,0 +1,95 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "Mitzi",
+        "text": "How's it going? All this fresh air really works up an appetite, doesn't it?",
+        "options": [
+          {
+            "label": "Talk",
+            "conversation": [
+              {
+                "name": "Sydney",
+                "text": "Yep! I was about to pick something for myself."
+              },
+              {
+                "name": "Mitzi",
+                "text": "Oh, if you're going to do that, mind to bring me some fruit? Three apples will do."
+              },
+              {
+                "name": "Sydney",
+                "text": "...there's an apple tree right behind you."
+              },
+              {
+                "name": "Mitzi",
+                "text": "Yes, but this is a request for testing purposes. So, will you help?",
+                "optionsFile": "mitzi/options1"
+              }
+            ]
+          },
+          {
+            "label": "Leave",
+            "conversation": [
+              {
+                "name": "Sydney",
+                "text": "Yep! Gonna pick something to snack on. Bye!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "trigger": "appleDeliveryAccepted",
+    "conversation": [
+      {
+        "name": "Mitzi",
+        "text": "Did you bring the apples?",
+        "optionsFile": "mitzi/options2"
+      }
+    ]
+  },
+  {
+    "trigger": "appleDeliveryRejected",
+    "conversation": [
+      {
+        "name": "Mitzi",
+        "text": "Did you come back to accept my request, mew?",
+        "options": [
+          {
+            "label": "Yep",
+            "missionData": {
+              "name": "appleDeliveryAccepted",
+              "type": "delivery",
+              "item": "apple",
+              "amount": 3,
+              "recipient": "mitzi",
+              "excludes": ["appleDeliveryRejected", "appleDeliveryCompleted"]
+            },
+            "conversation": [
+              {
+                "name": "Mitzi",
+                "text": "Cool! Let's see how far we can go with this!"
+              }
+            ]
+          },
+          {
+            "label": "Not yet",
+            "missionData": {
+              "name": "appleDeliveryRejected",
+              "type": "other",
+              "excludes": ["appleDeliveryAccepted"]
+            },
+            "conversation": [
+              {
+                "name": "Mitzi",
+                "text": "Oh well, I'll be waiting here."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

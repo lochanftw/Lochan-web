@@ -1,0 +1,240 @@
+#mk-title {
+  position: absolute;
+  top: -86px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+#mk-title img {
+  width: 240px;
+  height: auto;
+  filter: drop-shadow(3px 3px 0 rgba(0, 0, 0, 0.45));
+}
+
+.mk-game-container {
+  position: relative;
+  width: 500px;
+  height: 288px;
+  background: #0b163d;
+  overflow: hidden;
+  user-select: none;
+}
+
+#mk-canvas {
+  display: block;
+  width: 500px;
+  height: 288px;
+}
+
+.mk-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px;
+  background: linear-gradient(160deg, rgba(8, 17, 56, 0.92), rgba(20, 42, 118, 0.94));
+  color: #f8fbff;
+  text-align: center;
+}
+
+.mk-overlay.hidden {
+  display: none;
+}
+
+.mk-logo-badge {
+  width: 175px;
+  height: auto;
+  margin-bottom: 6px;
+}
+
+.mk-subtitle {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #d6ff2b;
+}
+
+.mk-driver-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  width: 100%;
+  max-width: 440px;
+  margin-bottom: 10px;
+}
+
+.mk-driver-card {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border-radius: 10px;
+  border: 2px solid rgba(191, 219, 254, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+
+.mk-driver-card:hover {
+  transform: translateY(-2px);
+  border-color: #38bdf8;
+}
+
+.mk-driver-card.selected {
+  border-color: #d6ff2b;
+  background: rgba(214, 255, 43, 0.18);
+  box-shadow: 0 0 0 2px rgba(214, 255, 43, 0.3);
+}
+
+.mk-driver-card img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.mk-driver-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mk-driver-name {
+  font-family: var(--font-poster);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.mk-driver-stat {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: #cbd5e1;
+}
+
+.mk-btn-row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mk-btn {
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 2px solid #0d0e12;
+  background: #d6ff2b;
+  color: #0d0e12;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  box-shadow: 3px 3px 0 #0d0e12;
+  cursor: pointer;
+}
+
+.mk-btn:hover {
+  transform: translateY(-1px);
+  background: #e9ff70;
+}
+
+.mk-btn--secondary {
+  background: #eef4ff;
+}
+
+.mk-hud-controls {
+  position: absolute;
+  bottom: 7px;
+  left: 8px;
+  right: 8px;
+  z-index: 6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.mk-touch-group {
+  display: flex;
+  gap: 5px;
+  pointer-events: auto;
+}
+
+.mk-touch-btn {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 2px solid #0d0e12;
+  background: rgba(255, 255, 255, 0.88);
+  color: #0d0e12;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mk-touch-btn--boost {
+  background: #facc15;
+}
+
+.mk-top-bar {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  z-index: 7;
+  display: flex;
+  gap: 5px;
+}
+
+.mk-top-pill {
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1.5px solid #0d0e12;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0d0e12;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mk-finish-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+  max-width: 390px;
+  margin: 8px 0 12px;
+}
+
+.mk-stat-box {
+  padding: 7px 6px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(191, 219, 254, 0.4);
+}
+
+.mk-stat-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: #93c5fd;
+  text-transform: uppercase;
+}
+
+.mk-stat-val {
+  font-family: var(--font-poster);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #d6ff2b;
+}
+

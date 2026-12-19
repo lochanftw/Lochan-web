@@ -1,0 +1,348 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever read \"Old Man Yells at Cloud\"? It's an autobiography I bought the other day."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I don't usually say this, but I have never related so much to another animal! The way he complains about everything is so inspiring!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I really need to up my game, as you youngsters say. Can't possibly complain about so few things!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "reading"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "These days I've been reading \"Tough as Nails\" and you know what? Not that impressive."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "In my days, we had it WAY worse. We would walk for MILES just to find an apple tree...and then fight against it to get the fruit!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Yes, you heard me right, fight the tree. Don't question it; you're just too young to understand it."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "reading"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Lemme tell you, kid: reading during sunny days is the best. All that extra sunlight really helps my tired eyes."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Now, if only there wasn't so much noise! What with everyone choosing to go out!?"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "reading"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "includes",
+        "value": "sunny"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["early_morning", "morning", "noon", "afternoon"]
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I can't believe this!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "A couple of weeks ago I sent a letter to the \"Good Ol' Times\" magazine to complain about all the mistakes they've made in their last number."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And guess what they did?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "They've featured myself in this month's antiquities! How could they!? I'm not that YOUNG!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Kids these days have no respect!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "antiquities"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever found a giroid?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "In my previous village, I used to find them underground after rainy days, but they don't seem to pop up around these parts."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I wonder what they are...maybe some sort of funerary custom from an ancient civilization?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And if so, how come they only appear after it rains?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "You think it's the dead trying to sprout from them? They sure can make some unsettling noises!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "antiquities"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Huh, it's seems we're going to get plenty of rain today. You think giroids will sprout tomorrow?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "What? You don't know what they are? Well, they're these weird things that move and make noises every now and then."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "...and they appear underground after it rains...and that's about all I know."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "But listen! They're real, not some old-bud nonsense. I've seen them in my previous town."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "They just don't seem to appear in this one for some reason."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "antiquities"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Do you have any hobbies? All I see these days is young'uns buying stuff to try all sorts of things."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Have they ever tried going out for a walk? It's nice and good for your health."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "But I guess that's not so concerning when you're in your prime, heh."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "walking"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you taken a good walk around this place?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It might seem there isn't much to see, but there's beauty in it if you take the time to appreciate it."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "People nowadays are always rushing, with no time to waste for the little things."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I wonder if one day they they'll realize that the true waste was not stopping to enjoy life."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Hope they don't take as long as I did."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "walking"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Going on walks under the rain is nice, but NOT without an umbrella!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "How come they're not selling any in this place? I'm going to get some serious cough after this!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "walking"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Do you ever get tired of just walking around?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Up and down, left and right, that's all you seem to do! In my days, we did all sorts of important stuff, like fishing or catching bugs!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "What's that? You don't have the tools at hand? Hah! Kids these days and their excuses!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Why is there so little to do around these parts?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I wanted peace and quiet when I moved here, but not THIS much!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "If there was a manager to complain to, I'd tell them how shabby their work is, with no activities or places to go to!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "What do they expect us to do? Talk to each other? Nonsense!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      }
+    ]
+  }
+]

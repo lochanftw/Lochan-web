@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Digimon Partner Photobooth</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/digimon.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/scripts/showcase.js"></script>
+  </head>
+  <body class="shrine-universe digi-page">
+    <main id="shrine-wrap">
+      <header class="shrine-topbar">
+        <div class="shrine-brand">
+          <img class="shrine-logo-img" src="/assets/games/digimon-photobooth.png" alt="Digimon Photobooth" />
+          <div class="shrine-title-group">
+            <span class="shrine-eyebrow">DIGIVICE STUDIO // PARTNER PHOTOBOOTH</span>
+            <h1>Digimon Photobooth</h1>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="shrine-tab-btn" href="/shrines/virtual-pets/digimon">← Digimon Shrine</a>
+          <a class="shrine-tab-btn" href="/shrines/virtual-pets/digimon/partners">Raised Partners ↗</a>
+        </div>
+      </header>
+
+      <section class="digi-shell">
+        <div class="digi-core shrine-split" style="align-items:start;">
+          <!-- Live Studio Canvas Stage -->
+          <div style="display:flex;flex-direction:column;align-items:center;gap:14px;">
+            <canvas id="digi-studio-canvas" class="digi-canvas-preview" width="560" height="420"></canvas>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+              <button type="button" class="shrine-btn" id="studio-save-btn">Save Snapshot</button>
+              <button type="button" class="shrine-btn shrine-btn--secondary" id="studio-random-btn">Randomize</button>
+              <button type="button" class="shrine-btn shrine-btn--secondary" id="studio-download-btn">Download PNG</button>
+            </div>
+            <p id="studio-status" style="margin:0;font-family:var(--font-mono);font-size:0.82rem;color:#FACC15;">Ready to pose your Digital Partner!</p>
+          </div>
+
+          <!-- Controls -->
+          <div style="display:flex;flex-direction:column;gap:18px;">
+            <div>
+              <div class="shrine-panel-head" style="margin-bottom:10px;">
+                <h2 style="font-size:1.3rem;">1. Choose Partner</h2>
+                <span class="shrine-pill" id="studio-partner-pill">Agumon</span>
+              </div>
+              <div id="studio-partners" class="roster-grid" style="grid-template-columns:repeat(auto-fill,minmax(95px,1fr));gap:10px;"></div>
+            </div>
+
+            <div>
+              <p style="margin:0 0 8px;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;color:rgba(255,255,255,0.72);">2. Digital World Backdrop</p>
+              <div id="studio-bgs" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+            </div>
+
+            <div>
+              <p style="margin:0 0 8px;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;color:rgba(255,255,255,0.72);">3. Crest &amp; Mood Frame</p>
+              <div id="studio-badges" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+            </div>
+
+            <div>
+              <label for="studio-caption" style="display:block;margin-bottom:6px;font-family:var(--font-mono);font-size:0.75rem;text-transform:uppercase;color:rgba(255,255,255,0.72);">4. Photo Tagline</label>
+              <input id="studio-caption" type="text" maxlength="32" value="READY FOR FILE ISLAND!" style="width:100%;padding:10px 14px;border-radius:12px;border:1.5px solid #38BDF8;background:#081230;color:#FFFFFF;font-family:var(--font-mono);" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const STUDIO_PARTNERS = [
+        { id: 'agumon', name: 'Agumon', src: '/assets/shrines/digimon/partners/agumon.png' },
+        { id: 'gabumon', name: 'Gabumon', src: '/assets/shrines/digimon/partners/gabumon.png' },
+        { id: 'patamon', name: 'Patamon', src: '/assets/shrines/digimon/partners/patamon.png' },
+        { id: 'tailmon', name: 'Gatomon', src: '/assets/shrines/digimon/partners/tailmon.png' },
+        { id: 'veemon', name: 'Veemon', src: '/assets/shrines/digimon/partners/veemon.png' },
+        { id: 'guilmon', name: 'Guilmon', src: '/assets/shrines/digimon/partners/guilmon.png' },
+        { id: 'greymon', name: 'Greymon', src: '/assets/shrines/digimon/partners/greymon.png' },
+        { id: 'angemon', name: 'Angemon', src: '/assets/shrines/digimon/partners/angemon.png' },
+      ];
+
+      const STUDIO_BGS = [
+        { id: 'meadow', label: 'File Island', c1: '#0EA5E9', c2: '#22C55E', accent: '#FACC15' },
+        { id: 'matrix', label: 'Cipher Grid', c1: '#0F172A', c2: '#1D4ED8', accent: '#38BDF8' },
+        { id: 'infinity', label: 'Infinity Peak', c1: '#7C2D12', c2: '#EA580C', accent: '#D6FF2B' },
+        { id: 'night', label: 'Server Dusk', c1: '#4C1D95', c2: '#090D24', accent: '#FB7185' },
+      ];
+
+      const STUDIO_BADGES = [
+        { id: 'COURAGE ★', label: 'Courage ★', color: '#F97316' },
+        { id: 'FRIENDSHIP ◈', label: 'Friendship ◈', color: '#38BDF8' },
+        { id: 'HOPE ✦', label: 'Hope ✦', color: '#FACC15' },
+        { id: 'LIGHT ✸', label: 'Light ✸', color: '#EC4899' },
+      ];
+
+      let selPartner = STUDIO_PARTNERS[0];
+      let selBg = STUDIO_BGS[0];
+      let selBadge = STUDIO_BADGES[0];
+      const imgCache = new Map();
+
+      function loadCached (src) {
+        if (imgCache.has(src)) return Promise.resolve(imgCache.get(src));
+        return new Promise((res) => {
+          const i = new Image();
+          i.onload = () => { imgCache.set(src, i); res(i); };
+          i.onerror = () => res(null);
+          i.src = src;
+        });
+      }
+
+      async function renderCanvas () {
+        const c = document.getElementById('digi-studio-canvas');
+        const ctx = c.getContext('2d');
+        const g = ctx.createLinearGradient(0, 0, 0, c.height);
+        g.addColorStop(0, selBg.c1);
+        g.addColorStop(1, selBg.c2);
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, c.width, c.height);
+
+        // Digital cyber grid overlay
+        ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+        ctx.lineWidth = 1;
+        for (let x = 28; x < c.width; x += 28) {
+          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, c.height); ctx.stroke();
+        }
+        for (let y = 28; y < c.height; y += 28) {
+          ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(c.width, y); ctx.stroke();
+        }
+
+        // Glow ring behind partner
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.16)';
+        ctx.beginPath(); ctx.arc(280, 195, 118, 0, Math.PI * 2); ctx.fill();
+
+        const pImg = await loadCached(selPartner.src);
+        if (pImg) {
+          const s = Math.min(230 / pImg.width, 230 / pImg.height);
+          const dw = pImg.width * s, dh = pImg.height * s;
+          ctx.drawImage(pImg, 280 - dw / 2, 195 - dh / 2, dw, dh);
+        }
+
+        // Digivice Frame Border + Badge
+        ctx.strokeStyle = selBg.accent;
+        ctx.lineWidth = 6;
+        ctx.strokeRect(12, 12, c.width - 24, c.height - 24);
+
+        ctx.fillStyle = selBadge.color;
+        ctx.fillRect(26, 26, 165, 32);
+        ctx.fillStyle = '#0D0E12';
+        ctx.font = 'bold 14px monospace';
+        ctx.fillText(selBadge.id, 38, 47);
+
+        // Bottom caption strip
+        ctx.fillStyle = 'rgba(6, 11, 28, 0.86)';
+        ctx.fillRect(26, c.height - 68, c.width - 52, 42);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = 'bold 18px sans-serif';
+        const cap = document.getElementById('studio-caption').value.trim() || selPartner.name.toUpperCase();
+        ctx.fillText(`${selPartner.name.toUpperCase()} — ${cap}`, 40, c.height - 41);
+      }
+
+      function renderControls () {
+        document.getElementById('studio-partner-pill').innerText = selPartner.name;
+        const pBox = document.getElementById('studio-partners');
+        pBox.innerHTML = '';
+        STUDIO_PARTNERS.forEach((p) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = `digi-tile${p.id === selPartner.id ? ' selected' : ''}`;
+          b.innerHTML = `<img src="${p.src}" alt="${p.name}" style="width:52px;height:52px;object-fit:contain;" /><span style="font-size:0.78rem;font-family:var(--font-poster);">${p.name}</span>`;
+          b.addEventListener('click', () => { selPartner = p; playShrineTone(640, 0.06); renderControls(); renderCanvas(); });
+          pBox.appendChild(b);
+        });
+
+        const bgBox = document.getElementById('studio-bgs');
+        bgBox.innerHTML = '';
+        STUDIO_BGS.forEach((bg) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = `shrine-btn${bg.id === selBg.id ? '' : ' shrine-btn--secondary'}`;
+          b.innerText = bg.label;
+          b.addEventListener('click', () => { selBg = bg; playShrineTone(540, 0.06); renderControls(); renderCanvas(); });
+          bgBox.appendChild(b);
+        });
+
+        const bdBox = document.getElementById('studio-badges');
+        bdBox.innerHTML = '';
+        STUDIO_BADGES.forEach((bd) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = `shrine-btn${bd.id === selBadge.id ? '' : ' shrine-btn--secondary'}`;
+          b.innerText = bd.label;
+          b.addEventListener('click', () => { selBadge = bd; playShrineTone(720, 0.06); renderControls(); renderCanvas(); });
+          bdBox.appendChild(b);
+        });
+      }
+
+      document.getElementById('studio-caption').addEventListener('input', renderCanvas);
+      document.getElementById('studio-random-btn').addEventListener('click', () => {
+        selPartner = STUDIO_PARTNERS[Math.floor(Math.random() * STUDIO_PARTNERS.length)];
+        selBg = STUDIO_BGS[Math.floor(Math.random() * STUDIO_BGS.length)];
+        selBadge = STUDIO_BADGES[Math.floor(Math.random() * STUDIO_BADGES.length)];
+        renderControls();
+        renderCanvas();
+      });
+
+      document.getElementById('studio-save-btn').addEventListener('click', async () => {
+        await renderCanvas();
+        const url = document.getElementById('digi-studio-canvas').toDataURL('image/png');
+        let saved = [];
+        try { saved = JSON.parse(localStorage.getItem('digimon-snaps-v1') || '[]'); } catch {}
+        saved.unshift({ name: selPartner.name, badge: selBadge.id, dataUrl: url });
+        try { localStorage.setItem('digimon-snaps-v1', JSON.stringify(saved.slice(0, 6))); } catch {}
+        document.getElementById('studio-status').innerText = `Saved ${selPartner.name} snapshot to Raised Partners!`;
+        playShrineTone(860, 0.1, 'triangle', 0.05);
+      });
+
+      document.getElementById('studio-download-btn').addEventListener('click', () => {
+        const a = document.createElement('a');
+        a.download = `digimon-${selPartner.id}.png`;
+        a.href = document.getElementById('digi-studio-canvas').toDataURL('image/png');
+        a.click();
+      });
+
+      initPage();
+      renderControls();
+      renderCanvas();
+    </script>
+  </body>
+</html>
+

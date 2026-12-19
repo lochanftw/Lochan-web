@@ -1,0 +1,322 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hurray! {{playerName}}! I was hoping we'd cross paths again. Ever since we parted ways, I keep thinking about that pun slam we had. Wait... Was that you? Either way, it's good to see you having such a nice time!",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What can I do ya for, amiga?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "playerGender",
+        "comparison": "equals",
+        "value": "female"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What can I do ya for, amigo?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "playerGender",
+        "comparison": "equals",
+        "value": "male"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What can I do ya for, pal?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "playerGender",
+        "comparison": "equals",
+        "value": "neutral"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I like that skip in your step today. Whaddaya need, {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hey, {{playerName}}. What are you up to? Did I catch you in a daydream?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Oh, it's you again!",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Got some news, {{playerName}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What's the what, precious?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "{{catchphrase}}! So, how's it going?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "sisterly"
+      }
+    ]
+  }
+]

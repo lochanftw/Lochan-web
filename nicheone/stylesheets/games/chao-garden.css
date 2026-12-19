@@ -1,0 +1,658 @@
+#chao-garden-title {
+  position: absolute;
+  top: -105px;
+}
+
+#chao-chat {
+  position: absolute;
+  bottom: -10px;
+  left: 12px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+#chao-speech-bubble {
+  bottom: 60px;
+  left: 150px;
+}
+
+/* Game styles*/
+
+/* General */
+@font-face {
+  font-family: 'ChaoGardenFont';
+  font-display: swap;
+  src: url('/assets/common/fonts/minecraft.woff2') format('woff2');
+}
+
+canvas {
+  position: absolute;
+  top: -16px;
+  left: -6px;
+}
+
+.game-container {
+  position: relative;
+  width: 500px;
+  height: 288px;
+  overflow: hidden;
+}
+
+#splash-screen {
+  background-image: url('/assets/games/chao-garden-game/ui/splash.png');
+  background-color: #78E8B0;
+  position: absolute;
+  top: -16px;
+  width: 512px;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.menu-button {
+  padding: 8px 16px;
+  position: absolute;
+  bottom: 50px;
+  left: 80px;
+  border: 4px solid #F8A820;
+  border-radius: 8px;
+  background: linear-gradient(0deg,rgba(144, 232, 248, 1) 0%, rgba(248, 248, 64, 1) 100%);
+  font-size: 12px !important;
+}
+
+.menu-button:hover {
+  background: linear-gradient(0deg,rgba(248, 248, 64, 1) 0%, rgba(144, 232, 248, 1) 100%);
+  opacity: 1;
+}
+
+#chao-game p, #chao-game button, #chao-game input {
+  font-family: 'ChaoGardenFont', Fallback, sans-serif;
+  font-size: 8px;
+  line-height: 140%;
+  margin: 0;
+  font-weight: bold;
+  color: black;
+}
+
+#chao-game button:hover {
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+canvas {
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+/* Shop */
+
+#shop {
+  position: absolute;
+  left: -2px;
+  top: 2px;
+  z-index: 5;
+  height: calc(100% - 4px);
+}
+
+#shop-menu {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: #F89860;
+  border: 2px solid #782018;
+  border-bottom-right-radius: 4px;
+  border-left: none;
+  height: calc(100% - 4px);
+  transition: 0.2s;
+  overflow: hidden;
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+#shop-menu.open {
+  width: 78px;
+  padding: 0 4px;
+  overflow-y: auto;
+}
+
+#shop-menu.open > .shop-button {
+  display: flex;
+  padding-right: 0;
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+#shop-menu.closed {
+  width: 0;
+  border-right: none;
+}
+
+#shop-menu.closed > .shop-button {
+  display: none;
+}
+
+#shop-trigger {
+  position: absolute;
+  right: -24px;
+  background-color: #F89860;
+  border-radius: 0 4px 4px 0;
+  border: 2px solid #782018;
+  border-left: none;
+  height: 32px;
+  width: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+#shop-trigger > .left {
+  transform: rotate(0deg);
+  transition: 0.2s;
+}
+
+#shop-trigger > .right {
+  transform: rotate(180deg);
+  transition: 0.2s;
+}
+
+.shop-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.shop-button:disabled {
+  opacity: 0.5;
+}
+
+.shop-button > div {
+  flex: 1;
+  padding: 6px 0;
+  background-image: url('/assets/games/chao-garden-game/ui/horizontal-divider.png');
+  background-repeat: repeat-x;
+  background-position: bottom;
+  text-align: right;
+}
+
+.shop-button > div > p {
+  color: #FFFFFF;
+  text-shadow: 2px 0 #000000, -2px 0 #000000, 0 2px #000000, 0 -2px #000000,
+    2px 2px #000000, -2px -2px #000000, 2px -2px #000000, -2px 2px #000000;
+}
+
+/* Stats */
+
+@keyframes levelBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.level-blink {
+  animation: blinking 0.5s step-start infinite;
+}
+
+#stats {
+  position: absolute;
+  right: 0;
+  z-index: 5;
+  height: 100%;
+}
+
+#stats-menu {
+  display: flex;
+  position: relative;
+  background-color: #F0E8B8;
+  border-bottom-right-radius: 4px;
+  border-left: none;
+  height: 100%;
+  transition: 0.2s;
+  justify-content: space-between;
+  overflow: hidden;
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+#stats-menu.open {
+  width: 130px;
+  padding: 4px 0 4px 4px;
+}
+
+#stats-menu.closed {
+  width: 0;
+}
+
+#stats-menu.closed > .stats-border,
+#stats-menu.closed > .stats-content {
+  display: none;
+}
+
+#stats-trigger {
+  position: absolute;
+  top: 2px;
+  left: -24px;
+  background-color: #F0E8B8;
+  height: 32px;
+  width: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #F0E8B8;
+  border-radius: 4px 0 0 4px;
+  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+}
+
+#stats-trigger > .left {
+  transform: rotate(0deg);
+  transition: 0.2s;
+}
+
+#stats-trigger > .right {
+  transform: rotate(180deg);
+  transition: 0.2s;
+}
+
+.stats-border {
+  margin-top: -2px;
+  height: calc(100% - 2px);
+  width: 8px;
+  background-image: url('/assets/games/chao-garden-game/ui/vertical-divider.png');
+  background-repeat: repeat-y;
+}
+
+.stats-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#stats-name {
+  width: 100%;
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+#rename-chao-btn {
+  background: #F8A820;
+  border: 1px solid #782018;
+  border-radius: 3px;
+  padding: 0 3px;
+  font-size: 8px !important;
+  line-height: 12px !important;
+}
+
+#stats-name p {
+  color: #000000;
+}
+
+#stats-name > div:not(.name-row) {
+  display: flex;
+  align-items: end;
+  align-self: end;
+  gap: 4px;
+}
+
+#stats-data {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.stat-name {
+  color: #001048;
+  font-size: 10px !important;
+}
+
+.stat-level {
+  color: #000000;
+  font-size: 6px !important;
+}
+
+.stat-bar {
+  display: flex;
+}
+
+#stats-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.mini-btn {
+  background: #F89860;
+  border: 1px solid #782018;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+#stats-rings {
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+#stats-rings > p {
+  margin-bottom: 1px;
+  color: #FFFFFF;
+  text-shadow: 2px 0 #000000, -2px 0 #000000, 0 2px #000000, 0 -2px #000000,
+    2px 2px #000000, -2px -2px #000000, 2px -2px #000000, -2px 2px #000000;
+}
+
+#stats-rings > div {
+  display: flex;
+  align-items: end;
+  gap: 4px;
+}
+
+#stats-rings > div > p {
+  color: #001048;
+}
+
+/* Top Action Buttons */
+
+#top-actions {
+  position: absolute;
+  z-index: 4;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#rps-trigger {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.hud-icon-btn {
+  background: #F0E8B8;
+  border: 2px solid #782018;
+  border-radius: 4px;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 9px !important;
+}
+
+/* Toast & Dialogue Bubble */
+
+#chao-toast {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 8;
+  background: #FFFDF0;
+  border: 2px solid #782018;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-family: 'ChaoGardenFont', Fallback, sans-serif;
+  font-size: 8px;
+  color: #001048;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#chao-dialogue-bubble {
+  position: absolute;
+  z-index: 4;
+  background: #FFFFFFEE;
+  border: 2px solid #3060A8;
+  border-radius: 8px;
+  padding: 2px 6px;
+  font-family: 'ChaoGardenFont', Fallback, sans-serif;
+  font-size: 8px;
+  color: #001048;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Overlays (Minigames, Name, Guide) */
+
+.cg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 16, 40, 0.65);
+  z-index: 9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cg-overlay.hidden,
+.cg-view.hidden,
+.hidden {
+  display: none !important;
+}
+
+.cg-panel {
+  width: 380px;
+  max-height: 260px;
+  background: #F0E8B8;
+  border: 3px solid #782018;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.cg-panel-sm {
+  width: 260px;
+}
+
+.cg-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #F89860;
+  padding-bottom: 4px;
+}
+
+.cg-panel-header > p {
+  font-size: 10px !important;
+  color: #001048 !important;
+}
+
+.cg-close-btn {
+  background: #F89860;
+  border: 2px solid #782018;
+  border-radius: 4px;
+  width: 20px;
+  height: 20px;
+}
+
+.cg-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.cg-btn-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.cg-btn-row {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cg-btn {
+  background: linear-gradient(0deg, #90E8F8 0%, #F8F840 100%);
+  border: 2px solid #782018;
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+
+.cg-btn:hover {
+  background: linear-gradient(0deg, #F8F840 0%, #90E8F8 100%);
+}
+
+#chao-name-input {
+  width: 80%;
+  padding: 4px 6px;
+  border: 2px solid #782018;
+  border-radius: 4px;
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.cg-help-list {
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+}
+
+#rps-arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.rps-slot {
+  background: #FFFDF0;
+  border: 2px solid #782018;
+  border-radius: 6px;
+  padding: 6px 12px;
+  min-width: 64px;
+}
+
+.rps-pick {
+  font-size: 18px !important;
+  margin-top: 2px !important;
+}
+
+.rps-vs {
+  font-size: 10px !important;
+  color: #782018 !important;
+}
+
+#memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 42px);
+  gap: 6px;
+  justify-content: center;
+}
+
+.memory-card {
+  width: 42px;
+  height: 42px;
+  background: #F89860;
+  border: 2px solid #782018;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+.memory-card.flipped,
+.memory-card.matched {
+  background: #FFFDF0;
+}
+
+.memory-card.matched {
+  border-color: #299B1F;
+}
+
+.memory-card img {
+  width: 26px;
+  height: 26px;
+  image-rendering: pixelated;
+}
+
+#cg-touch-controls {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 6;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.cg-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 20px);
+  grid-template-rows: repeat(3, 18px);
+  gap: 2px;
+}
+
+.cg-pad-btn {
+  width: 20px;
+  height: 18px;
+  padding: 0;
+  border: 1.5px solid #0D0E12;
+  border-radius: 4px;
+  background: rgba(255, 253, 240, 0.88);
+  color: #0D0E12 !important;
+  font-size: 9px !important;
+  line-height: 1 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.cg-pad-btn:active {
+  background: #D6FF2B;
+}
+
+.cg-pad-up { grid-column: 2; grid-row: 1; }
+.cg-pad-left { grid-column: 1; grid-row: 2; }
+.cg-pad-right { grid-column: 3; grid-row: 2; }
+.cg-pad-down { grid-column: 2; grid-row: 3; }
+
+.cg-pet-fab {
+  padding: 5px 9px;
+  border: 2px solid #0D0E12;
+  border-radius: 999px;
+  background: #FF4D8D;
+  color: #FFFFFF !important;
+  font-size: 9px !important;
+  box-shadow: 2px 2px 0 #0D0E12;
+}
+
+.cg-pet-fab:hover {
+  background: #F43F5E;
+}

@@ -1,0 +1,351 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever tried getting a fortune reading before {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Yes",
+            "value": "yes",
+            "conversation": [
+              {
+                "name": "{{playerName}}",
+                "text": "I've gotten a few, I think."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Really? I love them!"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "I'm a big fan of Katrina, and used to get a reading whenever she visited my village."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "I haven't seen her around here, but I've heard she will be opening a phone service similar to Nook's Cranny."
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "Oh! I didn't know that!"
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "...but will it be precise if the client is not present?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "That, I don't know. We'll find out once she opens I guess!"
+              }
+            ]
+          },
+          {
+            "label": "No",
+            "value": "no",
+            "conversation": [
+              {
+                "name": "{{playerName}}",
+                "text": "Nope, never. Is it fun?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Yep! And useful too! Although I get more bad luck predictions than I would like..."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Anyways! The interesting thing is that I've heard Katrina will be opening a phone service similar to Nook's Cranny."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "She's a super famous fortune teller. I used to get readings from her whenever she visited my village {{catchphrase}}."
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "Oh, she sounds great! I hope she opens her service soon."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "You'll love her! I'll let you know if I get any other news."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "esoteric"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you noticed all the flowers around here?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I've been trying to figure out why there weren't more colors, and I've discovered the reason why!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Turns out that, without any bugs, they can't reproduce. I hope we get some soon {{catchphrase}}."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Oh, there are some bugs. Like when I try to talk too fast and our words jumble."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Not the type I meant! But yes, there are those I guess."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "gardening"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Do you know where could I get some art supplies around here?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "As in, for drawing? No idea."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Aw, that's a shame. I should really practice a little, or else I won't get any better."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "You're into drawing? I didn't know that. Cool!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Yep! One of the things that I like the most about it is that it's pretty affordable, so most people can get into it."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's great to see other people doing what they love the most! Wouldn't you agree {{catchphrase}}?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Aww, that's so sweet of you! Yes, definitely agree."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "art"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I've been reading some decoration magazines lately and got plenty of ideas from them."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's a bit of a shame that I don't have a place to put them into practice."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Have you heard any news regarding houses?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oof...none at all. I think houses and interior design is pretty low in the backlog."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh, well. I guess I'll be taking notes for when the day comes. Thanks anyways!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "decoration"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I love the sound of the grass dancing to the rythm of the wind {{catchphrase}}. Have you noticed?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Yes! It's not very noticeable with the music, but it gives a nice touch."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Music? What music?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Nevermind! Just player things!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "The faint drum of the raindrops makes me want do dance a little in the rain."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Did you know that the chances of rain change every month?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And it's also more likely to rain if it's already raining. Great for reading a good book at home!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Oh, I guess it makes sense, but I didn't know. Thanks!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Recently I've been reading a book about character development for writers. There's so much to learn!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Sounds like a complex topic. I could use something like that but for character dialogues..."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh! Are you writing a novel?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Not quite. But I could use the inspiration for conversations."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "reading"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I'd really love to be sitting inside my home reading a book right now."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's the best when it's rainy outside and I'm sitting all warm and cozy with a cup of hot tea."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "...sometimes I also like to watch the people outside running for cover."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "That's a bit mean..."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "...but, same."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "normal"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "reading"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  }
+]

@@ -1,0 +1,299 @@
+:root {
+  --background-color: #8bd1e2;
+  --highlight-text-color: #cfa313;
+  --highlight-text-shadow: #745b0a;
+  --soft-white-color: #ffffffdd;
+  --soft-black-color: #000000aa;
+}
+
+body {
+  min-height: calc(100vh - 64px);
+  padding: 32px 0 ;
+  justify-content: center;
+  align-items: center;
+}
+
+h1, h2, p, a, span, button, label, option {
+  font-family: 'PMD', Fallback, sans-serif;
+  font-size: 1.35rem;
+  line-height: 100%;
+  margin: 0;
+  color: var(--soft-white-color);
+}
+
+h1, h2 {
+  font-size: 2rem;
+  color: var(--highlight-text-color);
+  text-shadow: 1px 1px 0 var(--highlight-text-shadow);
+}
+
+select {
+  font-family: 'PMD', Fallback, sans-serif;
+  font-size: 1.35rem;
+  padding: 0 8px;
+  height: 2rem;
+  color: var(--highlight-text-shadow);
+  border-radius: 8px;
+}
+
+option {
+  color: var(--highlight-text-shadow);
+}
+
+#header {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  position: absolute;
+  z-index: 1;
+  top: 16px;
+  right: 16px;
+  pointer-events: none;
+}
+
+#header > div {
+  pointer-events: all;
+}
+
+.content {
+  display: flex;
+  gap: 32px;
+  background: rgba(25,25,25,0.35);
+  backdrop-filter: blur(8px);
+  border: 2px solid rgba(255,255,255,.15);
+  padding: 16px;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: start;
+  width: calc(100% - 128px);
+
+  @media screen and (min-width: 1201px) {
+    max-width: 1300px;
+  }
+
+  @media screen and (max-width: 1200px) {
+    width: calc(100vw - 48px);
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  height: 100%;
+  max-width: 100%;
+  overflow: auto;
+  padding: 0 8px;
+
+  @media screen and (max-width: 1200px) {
+    align-items: start;
+  }
+}
+
+.room-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 3rem;
+
+  @media screen and (max-width: 766px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+.room-details h1 {
+  margin: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.room-details .room-controls {
+  min-width: 300px;
+  flex: 0;
+  display: flex;
+  gap: 8px;
+}
+
+.base-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+
+.team-base-layout {
+  background: white;
+  image-rendering: pixelated;
+  border-radius: 8px;
+}
+
+.decoration-sprite {
+  position: absolute;
+  z-index: 1;
+  image-rendering: pixelated;
+  align-self: center;
+  animation: none;
+
+  /* Avoid  conflicts between native behavior and my custom drag-and-drop */
+  -webkit-user-drag: none;
+  user-select: none;
+  -moz-user-select: none;
+  touch-action: none;
+}
+
+.decoration-sprite:hover {
+  cursor: pointer;
+}
+
+.decoration-sprite.active:hover {
+  cursor: grab;
+}
+
+.decoration-sprite.active:active {
+  cursor: grabbing;
+}
+
+.decoration-sprite.selected {
+  animation: glow 1s infinite step-end;
+}
+
+.links.desktop {
+  display: flex;
+  gap: 64px;
+  width: 100%;
+  padding: 8px 0;
+  justify-content: center;
+
+  @media screen and (max-width: 1200px) {
+    display: none;
+  }
+}
+
+.links.mobile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  width: calc(100% - 16px);
+  padding: 8px 0;
+  justify-content: center;
+
+  @media screen and (min-width: 1201px) {
+    display: none;
+  }
+}
+
+.links a {
+  color: var(--soft-white-color);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.links a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex: 0;
+  gap: 8px;
+  min-width: 300px;
+  height: 100%;
+  overflow: auto;
+  padding: 0 8px;
+
+  @media screen and (max-width: 1200px) {
+    min-width: auto;
+  }
+}
+
+.mode-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 3rem;
+}
+
+.view-controls, .edit-controls, .interaction-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.select-control, .button-control, .decoration-control.active, .preview-control, .mode-control, .room-control {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.decoration-control {
+  display: none;
+}
+
+.preview-control {
+  align-items: center;
+  min-height: 64px;
+}
+
+.select-control label, .decoration-control label, .preview-control label {
+  flex: 0;
+  min-width: 8rem;
+}
+
+.select-control select, .button-control button, .room-control button, .mode-control button, .decoration-control select, .preview-control > div {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+}
+
+.button-control button, .room-control button, .mode-control button {
+  background: var(--highlight-text-color);
+  color: var(--highlight-text-shadow);
+  padding: 8px;
+  border: 3px outset var(--highlight-text-color);
+  border-radius: 8px;
+  margin: 0;
+}
+
+.button-control button:hover, .room-control button:hover, .mode-control button:hover {
+  cursor: pointer;
+  border-style: inset;
+}
+
+.decoration-preview {
+  align-self: center;
+  image-rendering: pixelated;
+  scale: 3;
+}
+
+.interaction-text {
+  margin-bottom: 16px;
+}
+
+.separator {
+  height: 1px;
+  width: 100%;
+  border-top: 1px solid var(--soft-white-color);
+  margin-top: 16px;
+}
+
+/* Animations */
+
+@keyframes glow {
+  0%, 100% {
+    filter: brightness(100%);
+  }
+  50% {
+    filter: brightness(130%);
+  }
+}

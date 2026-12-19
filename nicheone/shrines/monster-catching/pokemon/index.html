@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shrine dedicated to Pokémon">
+    <meta name="keywords" content="shrines, pokemon, indie web, pokemon fangame">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body class="pokemon-shrine-home">
+    <div id="header">
+      <div id="sections">
+        <a href="games/overview">
+          <img class="games-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <span>Games</span>
+          <img class="games-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+        </a>
+        <a href="favourites/pokemon">
+          <img class="favourites-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
+          <span>Favourites</span>
+          <img class="favourites-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
+        </a>
+        <a href="misc/trainer-card">
+          <img class="misc-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
+          <span>Misc</span>
+          <img class="misc-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
+        </a>
+        <a href="friend-areas">
+          <img class="friendareas-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
+          <span>Friend Areas</span>
+          <img class="friendareas-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
+        </a>
+        <a href="berry-garden/">
+          <img class="berrygarden-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/kee.png" />
+          <span>Berry Garden</span>
+          <img class="berrygarden-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/kee.png" />
+        </a>
+        <a href="maps/">
+          <img class="maps-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
+          <span>Maps</span>
+          <img class="maps-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
+        </a>
+        <a href="team-base/">
+          <img class="teambase-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <span>Team Base</span>
+          <img class="teambase-icon" alt="" src="/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+        </a>
+      </div>
+      <div id="theme">
+        <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+          <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+        </button>
+        <div id="theme-menu">
+        </div>
+      </div>
+    </div>
+    <div id="intro-container">
+      <div>
+        <p>
+          Welcome to my Pokémon shrine!
+        </p>
+        <p>
+          This is a franchise that has been part of my life for as long as I can remember. Pokémon Yellow 
+          was one of my first games, and I must have been about five years old at the time. I've grown up 
+          with them and, even though I don't follow every new release anymore, they're still a very special
+          part of my life.
+        </p>
+        <p>
+          That's why I want to dedicate a little corner here to express my love for these little 
+          creatures and their world. I hope you enjoy exploring this space as much as I've enjoyed
+          building it!
+        </p>
+      </div>
+      <div class="next-dialog-container">
+        <span class="arrow"></span>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initHome();
+  </script>
+</html>

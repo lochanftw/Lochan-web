@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Lyman",
+    "species": "koala",
+    "gender": "male",
+    "personality": "jock",
+    "description": "He's got a passion for living off the land, eating naturally, and so forth. It's good for him, but really he just does it because he likes the taste.",
+    "birthday": "12/10",
+    "theme": "rustic",
+    "catchphrase": "chips",
+    "hobbies": ["fishing", "nature", "outdoor_activities"],
+    "comments": []
+  },
+  {
+    "name": "Melba",
+    "species": "koala",
+    "gender": "female",
+    "personality": "normal",
+    "description": "She was raised as a spoiled princess but shows no sign of that unpleasantness today. It just goes to show that there is hope for some people.",
+    "birthday": "12/04",
+    "theme": "natural",
+    "catchphrase": "toasty",
+    "hobbies": ["decoration", "art", "gardening"],
+    "comments": []
+  }
+]

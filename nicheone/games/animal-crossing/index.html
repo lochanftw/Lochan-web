@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fanmade Animal Crossing">
+    <meta name="keywords" content="animal crossing, animal, crossing, nintendo, game">
+    <meta name="author" content="Kolala">
+    <title>Niche - Games You Can Play</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/games/animal-crossing.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script type="text/javascript" src="/games/animal-crossing/scripts/animal-crossing.js"></script>
+    <link rel="stylesheet" href="/stylesheets/games/mobile-console.css">
+    <script defer src="/scripts/mobile-console.js"></script>
+  </head>
+  <body>
+    <div id="latest-change-container">
+      <p><b>Town controls</b></p>
+      <p>Move with the touch arrows or WASD. Tap Interact or press F near a neighbor.</p>
+    </div>
+    <div id="switch">
+      <img
+        id="switch-frame"
+        alt="Nintendo Switch frame that simulates as if the game was being played on said console."
+        src="/assets/games/switch-frame.png"
+        width="850"
+      />
+      <a id="ac-title" href="/games">
+        <img
+          alt="Link to Games. The image presents Timmy and Tommy smiling and greeting the user. Between both of them there's a text that reads 'Games'."
+          src="/assets/games/ac-title.png"
+          width="300"
+        />
+      </a>
+      <div id="switch-screen">
+        <div id="animal-crossing-game" class="game-container">
+          <div id="splash-screen">
+            <button id="splash-button" type="button" onclick="startGame()">Click to Play!</button>
+          </div>
+          <div id="ui-elements">
+            <div>
+              <div id="datetime">
+                <div id="date">
+                  <img alt="" src="/assets/games/ac-game/ui/calendar-icon.svg" />
+                  <p id="formatted-date">Mon, 01/01</p>
+                </div>
+                <div id="clock">
+                  <img alt="" src="/assets/games/ac-game/ui/clock-icon.svg" />
+                  <p id="hours">07</p>
+                  <p id="time-separator">:</p>
+                  <p id="minutes">00</p>
+                </div>
+              </div>
+              <div id="menu-tabs">
+                <div id="items-tab" title="Inventory (I)" onclick="window.AnimalCrossing.toggleInventoryUI()">
+                  <img alt="" src="/assets/games/ac-game/ui/inventory-icon.svg" />
+                  <p>I</p>
+                </div>
+                <div id="phone-tab" title="Phone (P)" onclick="window.AnimalCrossing.togglePhoneUI()">
+                  <img alt="" src="/assets/games/ac-game/ui/phone-icon.svg" />
+                  <p>P</p>
+                </div>
+                <div id="menu-tab" title="Menu (X)" onclick="window.AnimalCrossing.toggleOptionsUI()">
+                  <img alt="" src="/assets/games/ac-game/ui/menu-icon.svg" />
+                  <p>X</p>
+                </div>
+              </div>
+              <div id="phone-menu">
+                <div>
+                  <p>Phone</p>
+                  <p>(Use your mouse)</p>
+                  <div>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.callNooksCranny()">Call Nook's Cranny</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.openNookShop()">Nook's Buy / Sell</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.callMuseum()">Call Museum</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.openMuseumDonate()">Donate to Museum</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.togglePhoneMenu(false)">Close</button>
+                  </div>
+                </div>
+              </div>
+              <div id="options-menu">
+                <div>
+                  <p>Menu</p>
+                  <p>(Use your mouse)</p>
+                  <div>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.toggleCredits(true)">Credits</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.toggleAudio()">Sound: <span id="audio-status">On</span></button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.resetGameSave()">Reset Save</button>
+                    <button class="menu-button" type="button" onclick="window.AnimalCrossing.toggleMenu(false)">Close</button>
+                  </div>
+                </div>
+              </div>
+              <div id="credits">
+                <div>
+                  <p>Music, sound effects, and fonts belong to Nintendo.</p>
+                  <p>Code and sprites created by Kolala.</p>
+                  <button class="menu-button" type="button" onclick="window.AnimalCrossing.toggleCredits(false)">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <canvas
+            id="canvas-0"
+            width="512"
+            height="320"
+          >
+          </canvas>
+          <canvas
+            id="canvas-1"
+            width="512"
+            height="320"
+          >
+          </canvas>
+          <canvas
+            id="canvas-2"
+            width="512"
+            height="320"
+          >
+          </canvas>
+          <canvas
+            id="canvas-3"
+            width="512"
+            height="320"
+          >
+          </canvas>
+          <div id="dialog-container">
+            <div>
+              <div id="dialog-text-container">
+                <p id="dialog-text"></p>
+              </div>
+              <div id="dialog-name-container">
+                <p id="dialog-name"></p>
+              </div>
+              <div id="options-container">
+              </div>
+            </div>
+          </div>
+          <div id="inventory-overlay" class="inventory-overlay">
+            <div id="inventory-container" class="inventory-container">
+              <div class="inventory-header">
+                <p>Inventory</p>
+                <p id="bells-display">Bells: 0</p>
+              </div>
+              <table class="inventory-table">
+                <thead>
+                  <tr>
+                    <th class="item-column">Item</th>
+                    <th>Amount</th>
+                  </tr>
+                </thead>
+                <tbody id="inventory-content"></tbody>
+              </table>
+            </div>
+          </div>
+          <div id="phone-service-overlay" class="inventory-overlay">
+            <div class="inventory-container">
+              <div class="inventory-header">
+                <p id="phone-service-title">Nook's Cranny</p>
+                <p id="phone-service-status"></p>
+                <button class="service-close-btn" type="button" onclick="window.AnimalCrossing.closePhoneService()">Close</button>
+              </div>
+              <p id="phone-service-message"></p>
+              <div id="phone-service-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="alfonso-speech-bubble" class="speech-bubble">
+      <div>
+        <img
+          alt="A speech bubble that comes from Alfonso."
+          src="/assets/common/dialog-frame.png"
+          width="300"
+        />
+        <p>
+          Take a stroll around town. Use W, A, S, and D to move. Press F near a neighbor to chat.
+        </p>
+      </div>
+    </div>
+    <img
+      id="alfonso-chat"
+      alt="Alfonso, one of the villagers from Animal Crossing, stands while talking. He is positioned in a way that the nearby text bubble comes from him, simulating that he's speaking."
+      src="/assets/games/alfonso-chat.png"
+      width="100"
+    />
+    <div id="kiki-speech-bubble" class="speech-bubble">
+      <div>
+        <img
+          alt="A speech bubble that comes from Kiki."
+          src="/assets/common/dialog-frame.png"
+          width="300"
+        />
+        <p>
+          Use W, A, S, D to move, I to open the inventory and F to pay respects...I mean, to interact!
+        </p>
+      </div>
+    </div>
+    <div id="ac-touch-controls" aria-label="Animal Crossing touch controls">
+      <div class="ac-dpad">
+        <button type="button" data-ac-key="w" aria-label="Move up">↑</button>
+        <button type="button" data-ac-key="a" aria-label="Move left">←</button>
+        <button type="button" data-ac-key="d" aria-label="Move right">→</button>
+        <button type="button" data-ac-key="s" aria-label="Move down">↓</button>
+      </div>
+      <div class="ac-actions">
+        <button type="button" data-ac-key="f">Interact</button>
+        <button type="button" onclick="window.AnimalCrossing.toggleInventoryUI()">Inventory</button>
+        <button type="button" onclick="window.AnimalCrossing.togglePhoneUI()">Phone</button>
+      </div>
+    </div>
+    <img
+      id="kiki-chat"
+      alt="Kiki, one of the villagers from Animal Crossing, stands while talking. She is positioned in a way that the nearby text bubble comes from her, simulating that she's speaking."
+      src="/assets/games/kiki-chat.png"
+      width="100"
+    />
+    
+    <script>
+      let isAudioActive = true;
+
+      function startGame () {
+        // Recover the sounds on/off state
+        const rawIsAudioActive = localStorage.getItem('isAudioActive');
+        const active = rawIsAudioActive ? JSON.parse(rawIsAudioActive) : true;
+        window.AnimalCrossing.setIsAudioActive(active);
+
+        const audioStatus = document.getElementById('audio-status');
+        audioStatus.innerHTML = active ? 'On' : 'Off';
+
+        // Start the music
+        const hoursText = document.getElementById('hours');
+        window.AnimalCrossing.playTrackPerHour(hoursText);
+
+        // Start the ambience SFX
+        window.AnimalCrossing.playAmbienceSFX();
+
+        // Hide the overlay
+        const splashScreen = document.getElementById('splash-screen');
+        splashScreen.style.display = 'none';
+
+        // Enable movement
+        window.AnimalCrossing.setIsSplashScreenOpen(false);
+
+        // Start the clock
+        setInterval(window.AnimalCrossing.updateClock, 60000);
+      }
+
+      // Start the game
+      window.AnimalCrossing.initGame();
+
+      // Preload the clock
+      window.AnimalCrossing.getPrevTime();
+    </script>
+  </body>
+  <script>
+    initPage();
+  </script>
+</html>

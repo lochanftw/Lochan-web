@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche - Dragon Ball Z Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/dragon-ball-z.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/scripts/showcase.js"></script>
+  </head>
+  <body class="shrine-universe dbz-page has-medallion-hub">
+    <section class="medallion-hub" aria-label="Dragon Ball Z Shrine">
+      <h1>Dragon Ball Z Shrine</h1>
+      <div class="medallion-list">
+        <a class="medallion-card" href="#tab-scouter" data-open-tab="scouter">
+          <img src="/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Scouter Power Lab" />
+          <span class="medallion-name">Scouter Lab</span>
+        </a>
+        <a class="medallion-card" href="#tab-radar" data-open-tab="radar">
+          <img src="/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="Dragon Radar" />
+          <span class="medallion-name">Dragon Radar</span>
+        </a>
+        <a class="medallion-card" href="#tab-roster" data-open-tab="roster">
+          <img src="/assets/shrines/dragon-ball-z/goku-ssj-render.png" alt="Z-Fighters Archive" />
+          <span class="medallion-name">Z-Fighters</span>
+        </a>
+      </div>
+      <a class="medallion-back-link" href="/shrines">← All Shrines</a>
+    </section>
+
+    <main id="shrine-wrap">
+      <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Dragon Ball Z Shrine</button>
+      <header class="shrine-topbar">
+        <div class="shrine-brand">
+          <img class="shrine-logo-img" src="/assets/shrines/dragon-ball-z/dbz-logo.png" alt="Dragon Ball Z" />
+          <div class="shrine-title-group">
+            <span class="shrine-eyebrow">SHRINE 06 // CAPSULE CORP SCOUTER</span>
+            <h1>Dragon Ball Z</h1>
+          </div>
+        </div>
+        <div class="shrine-theme-dock">
+          <span class="shrine-theme-label">Saga Theme:</span>
+          <div id="shrine-themes" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        </div>
+      </header>
+
+      <nav class="shrine-tabs" aria-label="Dragon Ball Z shrine sections">
+        <button type="button" class="shrine-tab-btn active" data-tab="scouter">Scouter Power Lab</button>
+        <button type="button" class="shrine-tab-btn" data-tab="radar">Dragon Radar (7★)</button>
+        <button type="button" class="shrine-tab-btn" data-tab="roster">Z-Fighters Archive</button>
+        <a class="shrine-tab-btn" href="/shrines">← All Shrines</a>
+      </nav>
+
+      <!-- Tab 1: Scouter & Dynamic Goku Aura Stage -->
+      <section id="tab-scouter" class="shrine-tab-panel active">
+        <div class="dbz-shell">
+          <div class="dbz-core shrine-split" style="align-items:center;">
+            <div id="dbz-stage" class="dbz-fighter-stage">
+              <div class="dbz-ki-aura"></div>
+              <img id="dbz-hero-img" src="/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Son Goku" />
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <div class="shrine-panel-head" style="margin-bottom:0;">
+                <h2>Ki Aura Transformation</h2>
+                <span class="shrine-pill" id="dbz-over9000-pill">Standby</span>
+              </div>
+              <div class="dbz-scouter-hud">
+                <div style="font-size:0.75rem;opacity:0.85;">CAPSULE CORP // SCOUTER TELEMETRY</div>
+                <div id="dbz-power-num" style="font-size:1.75rem;font-weight:700;margin:4px 0;">8,001</div>
+                <div id="dbz-form-name" style="font-size:0.9rem;color:#FACC15;font-weight:700;">BASE SAIYAN</div>
+              </div>
+              <div class="stat-track" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.28);">
+                <div id="dbz-ki-fill" class="stat-fill" style="--pct:0.15;background:linear-gradient(90deg,#F97316,#FACC15);"></div>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button type="button" class="shrine-btn" id="dbz-charge-btn">Charge Ki!</button>
+                <button type="button" class="shrine-btn shrine-btn--secondary" id="dbz-reset-ki">Descend</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Dragon Radar -->
+      <section id="tab-radar" class="shrine-tab-panel">
+        <div class="dbz-shell">
+          <div class="dbz-core">
+            <div class="shrine-panel-head">
+              <h2>Capsule Corp Dragon Radar</h2>
+              <span class="shrine-pill" id="dbz-balls-pill">0 / 7 Dragon Balls Collected</span>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;">
+              <div class="dbz-radar-dish" aria-hidden="true">
+                <div class="dbz-radar-sweep"></div>
+              </div>
+              <div style="flex:1;min-width:240px;">
+                <div id="dbz-radar-grid" class="roster-grid" style="grid-template-columns:repeat(auto-fill,minmax(125px,1fr));margin-bottom:14px;"></div>
+                <p id="dbz-shenron-msg" style="margin:0;font-family:var(--font-poster);color:#FACC15;"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 3: Character Roster -->
+      <section id="tab-roster" class="shrine-tab-panel">
+        <div class="dbz-shell">
+          <div class="dbz-core">
+            <div class="shrine-panel-head">
+              <h2>Z-Fighters &amp; Villains</h2>
+              <span class="shrine-pill">11 Iconic Legends</span>
+            </div>
+            <div id="dbz-roster-grid" class="roster-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const DBZ_THEMES = {
+        saiyan: { label: 'Saiyan Saga', accent: '#EA580C', accent2: '#FACC15', bgTop: '#EA580C', bgBottom: '#071447' },
+        ssj: { label: 'Super Saiyan', accent: '#D97706', accent2: '#FEF08A', bgTop: '#CA8A04', bgBottom: '#1E1B4B' },
+        namek: { label: 'Namek Horizon', accent: '#059669', accent2: '#D6FF2B', bgTop: '#0D9488', bgBottom: '#061538' },
+      };
+
+      const DBZ_ROSTER = [
+        { name: 'Son Goku', role: 'Kamehameha', src: '/assets/shrines/dragon-ball-z/gokuu-son.png' },
+        { name: 'Vegeta', role: 'Final Flash', src: '/assets/shrines/dragon-ball-z/vegeta.png' },
+        { name: 'Future Trunks', role: 'Burning Attack', src: '/assets/shrines/dragon-ball-z/trunks.png' },
+        { name: 'Son Gohan', role: 'Father-Son Kamehameha', src: '/assets/shrines/dragon-ball-z/gohan-son.png' },
+        { name: 'Piccolo', role: 'Special Beam Cannon', src: '/assets/shrines/dragon-ball-z/piccolo.jpg' },
+        { name: 'Bulma', role: 'Capsule Inventor', src: '/assets/shrines/dragon-ball-z/bulma.jpg' },
+        { name: 'Frieza', role: 'Death Ball', src: '/assets/shrines/dragon-ball-z/freeza.png' },
+        { name: 'Android 18', role: 'Infinite Energy', src: '/assets/shrines/dragon-ball-z/jinzouningen-18-gou.png' },
+        { name: 'Cell', role: 'Solar Kamehameha', src: '/assets/shrines/dragon-ball-z/cell.jpg' },
+        { name: 'Krillin', role: 'Destructo Disc', src: '/assets/shrines/dragon-ball-z/kuririn.jpg' },
+        { name: 'Master Roshi', role: 'Turtle Hermit', src: '/assets/shrines/dragon-ball-z/muten-roushi.jpg' },
+      ];
+
+      let kiPct = 15;
+      function updateScouter () {
+        const forms = [
+          { min: 0, label: 'BASE SAIYAN', power: '8,001', badge: 'Standby', ssj: false },
+          { min: 30, label: 'KAIOKEN x3', power: '24,000', badge: "IT'S OVER 9,000!!", ssj: false },
+          { min: 55, label: 'SUPER SAIYAN', power: '150,000,000', badge: 'Golden Aura!', ssj: true },
+          { min: 78, label: 'SUPER SAIYAN 2', power: '620,000,000', badge: 'Lightning Sparks!', ssj: true },
+          { min: 95, label: 'SUPER SAIYAN 3', power: '4,800,000,000', badge: 'MAXIMUM KI!', ssj: true },
+        ];
+        const f = [...forms].reverse().find((x) => kiPct >= x.min) || forms[0];
+        document.getElementById('dbz-ki-fill').style.setProperty('--pct', (kiPct / 100).toFixed(2));
+        document.getElementById('dbz-form-name').innerText = f.label;
+        document.getElementById('dbz-power-num').innerText = f.power;
+        document.getElementById('dbz-over9000-pill').innerText = f.badge;
+
+        const stage = document.getElementById('dbz-stage');
+        const heroImg = document.getElementById('dbz-hero-img');
+        stage.classList.toggle('is-ssj', f.ssj);
+        heroImg.src = f.ssj ? '/assets/shrines/dragon-ball-z/goku-ssj-render.png' : '/assets/shrines/dragon-ball-z/goku-base-render.png';
+      }
+
+      let foundBalls = [];
+      try { foundBalls = JSON.parse(localStorage.getItem('dbz-balls-v1') || '[]'); } catch {}
+      function renderRadar () {
+        document.getElementById('dbz-balls-pill').innerText = `${foundBalls.length} / 7 Dragon Balls Collected`;
+        const grid = document.getElementById('dbz-radar-grid');
+        grid.innerHTML = '';
+        for (let star = 1; star <= 7; star++) {
+          const has = foundBalls.includes(star);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `dbz-tile roster-card${has ? ' selected' : ''}`;
+          btn.innerHTML = `
+            <img src="/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="${star}-Star Ball" style="width:42px;height:42px;opacity:${has ? 1 : 0.45};" />
+            <p class="roster-name">${star}-Star Ball</p>
+            <span class="shrine-pill">${has ? 'Collected ★' : 'Radar Ping'}</span>
+          `;
+          btn.addEventListener('click', () => {
+            if (!has) foundBalls.push(star);
+            else foundBalls = foundBalls.filter((b) => b !== star);
+            try { localStorage.setItem('dbz-balls-v1', JSON.stringify(foundBalls)); } catch {}
+            playShrineTone(480 + star * 60, 0.08, 'triangle', 0.05);
+            renderRadar();
+          });
+          grid.appendChild(btn);
+        }
+        document.getElementById('dbz-shenron-msg').innerText =
+          foundBalls.length === 7
+            ? 'ETERNAL SHENRON SUMMONED! State your wish — all 7 Dragon Balls glow!'
+            : '';
+      }
+
+      function renderDBZRoster () {
+        const rg = document.getElementById('dbz-roster-grid');
+        DBZ_ROSTER.forEach((c) => {
+          const card = document.createElement('div');
+          card.className = 'dbz-tile';
+          card.style.cursor = 'default';
+          card.innerHTML = `<div class="dbz-avatar-box"><img src="${c.src}" alt="${c.name}" decoding="async" /></div><p class="roster-name">${c.name}</p><p class="roster-meta">${c.role}</p>`;
+          rg.appendChild(card);
+        });
+      }
+
+      initPage();
+      initShrineTabs();
+      initShrineThemes('dbz-shrine-theme', DBZ_THEMES, 'saiyan');
+      document.getElementById('dbz-charge-btn').addEventListener('click', () => {
+        kiPct = Math.min(100, kiPct + 18);
+        playShrineTone(360 + kiPct * 5, 0.09, 'sawtooth', 0.03);
+        updateScouter();
+      });
+      document.getElementById('dbz-reset-ki').addEventListener('click', () => {
+        kiPct = 15;
+        updateScouter();
+      });
+      updateScouter();
+      renderRadar();
+      renderDBZRoster();
+    </script>
+  </body>
+</html>

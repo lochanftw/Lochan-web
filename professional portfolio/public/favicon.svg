@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Bold crimson Suprematist base -->
+  <rect width="64" height="64" rx="12" fill="#D42B2B"/>
+  <!-- Deep geometric diagonal accent plane -->
+  <path d="M40 0H64V24L40 0Z" fill="#9E1B1B"/>
+  <!-- Sharp ink frame corner -->
+  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Geometric L monogram -->
+  <path d="M20 15H30V41H45V50H20V15Z" fill="#FFFFFF"/>
+  <!-- Suprematist ochre square accent -->
+  <rect x="40" y="15" width="7" height="7" fill="#F0C225"/>
+</svg>
+

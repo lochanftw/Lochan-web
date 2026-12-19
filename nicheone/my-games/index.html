@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="My personal rated game collection across 129 titles with Mario golden star ratings and reviews." />
+    <title>Niche // Games I Played</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/my-games.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+  </head>
+  <body>
+    <!-- Shared gradient definition for crisp Mario-style Golden 3D Power Stars -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="marioGoldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#FFF59D" />
+          <stop offset="32%" stop-color="#FFD700" />
+          <stop offset="76%" stop-color="#F59E0B" />
+          <stop offset="100%" stop-color="#C2410C" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <main id="my-games-shell">
+      <header class="mg-hero">
+        <div class="mg-eyebrow">PERSONAL COLLECTION // GAME SHELF</div>
+        <h1>Games I Played</h1>
+        <p>
+          Every game I have played across PC, handhelds, and consoles — rated honestly with golden Power Stars and short notes on why each one stuck with me. Toggle between star ranking and alphabetical order below.
+        </p>
+
+        <div class="mg-controls">
+          <div class="catalog-search-row">
+            <input
+              id="mg-search"
+              class="catalog-search"
+              type="search"
+              placeholder="Game or genre"
+              aria-label="Search my games"
+            />
+            <span class="catalog-result-count" id="mg-stats">Loading 129 games...</span>
+          </div>
+          <div class="mg-sort-group" role="group" aria-label="Sort order">
+            <button type="button" id="sort-rating" class="mg-pill-btn active">Sort: Highest Rated</button>
+            <button type="button" id="sort-alpha" class="mg-pill-btn">Sort: A – Z</button>
+          </div>
+        </div>
+
+        <div class="mg-filter-bar">
+          <div class="mg-star-filters" role="group" aria-label="Filter by star tier">
+            <button type="button" class="mg-pill-btn active" data-star="all">All Games</button>
+            <button type="button" class="mg-pill-btn" data-star="5">★★★★★ Favorites</button>
+            <button type="button" class="mg-pill-btn" data-star="4">★★★★☆ Great</button>
+            <button type="button" class="mg-pill-btn" data-star="3">★★★☆☆ Fun</button>
+            <button type="button" class="mg-pill-btn" data-star="2">★★☆☆☆ Mixed</button>
+          </div>
+        </div>
+      </header>
+
+      <section id="mg-grid" aria-label="Rated game catalog"></section>
+    </main>
+
+    <script>
+      (() => {
+        let allGames = [];
+        let sortMode = 'rating'; // 'rating' | 'alpha'
+        let starFilter = 'all';
+        let query = '';
+
+        function renderGoldStarsSvg (rating) {
+          const stars = [];
+          for (let i = 1; i <= 5; i++) {
+            const filled = i <= rating;
+            stars.push(`
+              <svg class="mario-star${filled ? '' : ' mario-star--dim'}" viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  d="M16 2.5 L20.1 10.6 L29.1 11.9 L22.5 18.2 L24.1 27.2 L16 22.9 L7.9 27.2 L9.5 18.2 L2.9 11.9 L11.9 10.6 Z"
+                  fill="${filled ? 'url(#marioGoldGrad)' : '#CBD5E1'}"
+                  stroke="#78350F"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                ${filled ? `
+                  <ellipse cx="13.5" cy="14" rx="1.2" ry="2.4" fill="#451A03" />
+                  <ellipse cx="18.5" cy="14" rx="1.2" ry="2.4" fill="#451A03" />
+                  <ellipse cx="13.2" cy="13.2" rx="0.45" ry="0.7" fill="#FFFFFF" />
+                  <ellipse cx="18.2" cy="13.2" rx="0.45" ry="0.7" fill="#FFFFFF" />
+                ` : ''}
+              </svg>
+            `);
+          }
+          return stars.join('');
+        }
+
+        function escapeHtml (str) {
+          return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+        }
+
+        function renderGames () {
+          const grid = document.getElementById('mg-grid');
+          const stats = document.getElementById('mg-stats');
+          if (!grid) return;
+
+          const q = query.trim().toLowerCase();
+          let list = allGames.filter((g) => {
+            if (starFilter !== 'all' && g.rating !== Number(starFilter)) return false;
+            if (!q) return true;
+            return (
+              g.title.toLowerCase().includes(q) ||
+              (g.cat && g.cat.toLowerCase().includes(q)) ||
+              (g.description && g.description.toLowerCase().includes(q))
+            );
+          });
+
+          list = [...list].sort((a, b) => {
+            if (sortMode === 'alpha') {
+              return a.title.localeCompare(b.title);
+            }
+            if (b.rating !== a.rating) return b.rating - a.rating;
+            return a.title.localeCompare(b.title);
+          });
+
+          if (!list.length) {
+            grid.innerHTML = '<div style="grid-column:1/-1;background:#FDFBF6;border:2px solid #0D0E12;border-radius:16px;padding:24px;text-align:center;">No matching games found. Try clearing your filter!</div>';
+          } else {
+            grid.innerHTML = list
+              .map(
+                (g) => `
+              <article class="mg-card">
+                <div class="mg-card-top">
+                  <div class="mg-icon-wrap">
+                    <img src="${escapeHtml(g.cover)}" alt="${escapeHtml(g.title)}" loading="lazy" decoding="async" />
+                  </div>
+                  <div class="mg-head-meta">
+                    <span class="mg-cat">${escapeHtml(g.cat || 'Game')}</span>
+                    <h2 class="mg-title">${escapeHtml(g.title)}</h2>
+                    <div class="mg-stars" aria-label="Power Star Rating">${renderGoldStarsSvg(g.rating)}</div>
+                  </div>
+                </div>
+                <p class="mg-desc">${escapeHtml(g.description)}</p>
+                <div class="mg-card-footer">
+                  <a class="mg-gallery-link" href="${escapeHtml(g.galleryHref || '/gallery/')}">Gallery Snapshots →</a>
+                </div>
+              </article>
+            `
+              )
+              .join('');
+          }
+
+          if (stats) stats.innerText = `Showing ${list.length} of ${allGames.length} Games`;
+        }
+
+        async function boot () {
+          try {
+            const res = await fetch('/assets/my-games/catalog.json');
+            if (!res.ok) throw new Error('Failed catalog load');
+            const data = await res.json();
+            allGames = data.games || [];
+            renderGames();
+          } catch (err) {
+            console.error(err);
+            const stats = document.getElementById('mg-stats');
+            if (stats) stats.innerText = 'Error loading games';
+          }
+        }
+
+        document.getElementById('sort-rating')?.addEventListener('click', (e) => {
+          sortMode = 'rating';
+          e.currentTarget.classList.add('active');
+          document.getElementById('sort-alpha')?.classList.remove('active');
+          renderGames();
+        });
+
+        document.getElementById('sort-alpha')?.addEventListener('click', (e) => {
+          sortMode = 'alpha';
+          e.currentTarget.classList.add('active');
+          document.getElementById('sort-rating')?.classList.remove('active');
+          renderGames();
+        });
+
+        document.querySelectorAll('.mg-star-filters .mg-pill-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            starFilter = btn.dataset.star || 'all';
+            document.querySelectorAll('.mg-star-filters .mg-pill-btn').forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderGames();
+          });
+        });
+
+        document.getElementById('mg-search')?.addEventListener('input', (e) => {
+          query = e.target.value || '';
+          renderGames();
+        });
+
+        initPage();
+        boot();
+      })();
+    </script>
+  </body>
+</html>
+

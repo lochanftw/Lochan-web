@@ -1,0 +1,233 @@
+:root {
+  --background-color: #8bd1e2;
+  --highlight-text-color: #cfa313;
+  --highlight-text-shadow: #745b0a;
+  --soft-white-color: #ffffffdd;
+  --soft-black-color: #000000aa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00000030;
+}
+
+nav a {
+  text-decoration: none;
+  font-family: 'PMD', Fallback, sans-serif !important;
+  color: var(--highlight-text-color);
+}
+
+body {
+  font-family: 'PMD', Fallback, sans-serif;
+  background: var(--background-color);
+  padding: 0;
+  justify-content: start;
+  align-items: start;
+  min-height: 100vh;
+  min-width: 100vw;
+  overflow-x: hidden;
+
+  @media screen and (max-width: 991px) {
+    background-image: url('/assets/shrines/pokemon/maps/friend-areas-map.webp');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+  }
+}
+
+h1, p, a, span, button, label, option {
+  font-family: 'PMD', Fallback, sans-serif;
+  font-size: 1.35rem;
+  line-height: 100%;
+  margin: 0;
+  color: var(--soft-white-color);
+}
+
+select {
+  font-family: 'PMD', Fallback, sans-serif;
+  font-size: 1.35rem;
+  padding: 0 8px;
+  height: 2rem;
+  color: var(--highlight-text-shadow);
+  border-radius: 8px;
+}
+
+option {
+  color: var(--highlight-text-shadow);
+}
+
+a {
+  text-decoration: underline;
+  color: var(--highlight-text-color);
+}
+
+h1 {
+  font-size: 4rem;
+  color: var(--highlight-text-color);
+  text-shadow: 3px 3px 0 var(--highlight-text-shadow);
+
+  @media screen and (min-width: 1400px) {
+    font-size: 6rem;
+  }
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #518fbe;
+  border-bottom: 3px ridge white;
+  position: relative;
+}
+
+.header .description {
+  max-width: 800px;
+  text-align: center;
+  padding-bottom: 8px;
+}
+
+.header .mode-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+
+  @media screen and (min-width: 992px) {
+    position: absolute;
+    top: 48px;
+    right: 16px;
+  }
+}
+
+.friend-areas-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.friend-areas-map {
+  width: 100%;
+  height: auto;
+
+  @media screen and (max-width: 991px) {
+    display: none;
+  }
+}
+
+.friend-area-button-container {
+  position: absolute;
+  z-index: 1;
+  background: #FFFFFF;
+  background: radial-gradient(circle,rgb(239, 202, 80) 7%, rgba(207, 163, 19, 1) 77%);
+  width: 24px;
+  height: 24px;
+  border: 2px ridge white;
+  border-radius: 100%;
+  box-shadow: 2px 2px 0 #00000080;
+
+  @media screen and (max-width: 991px) {
+    display: none;
+  }
+}
+
+.friend-area-button-container div {
+  position: relative;
+  height: 24px;
+  width: 24px;
+  display: none;
+  justify-content: center;
+}
+
+.friend-area-button-container:hover div, .friend-area-button-container:focus div {
+  display: flex;
+}
+
+.friend-area-button-container span {
+  position: absolute;
+  top: 30px;
+  background: #00000080;
+  padding: 8px 16px;
+  text-align: center;
+  border: 3px ridge var(--highlight-text-color);
+  border-radius: 8px;
+  min-width: 80px;
+}
+
+.mobile-area-buttons-container {
+  position: absolute;
+  z-index: 1;
+  width: calc(100% - 32px);
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 16px;
+  margin-top: 32px;
+
+  @media screen and (min-width: 992px) {
+    display: none;
+  }
+}
+
+.mobile-area-btn {
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px outset #b48c0b;
+  background: #cfa313;
+  color: white;
+  text-transform: capitalize;
+  justify-content: start;
+  gap: 8px;
+  width: 150px;
+  text-shadow: 2px 2px 0 #000000;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+}
+
+.mobile-area-btn:hover {
+  cursor: pointer;
+  filter: brightness(100%);
+  border-style: inset;
+}
+
+#no-friend-areas {
+  position: absolute;
+  top: 20vh;
+  z-index: 2;
+  width: 80%;
+  max-width: 600px;
+  background-color: var(--soft-black-color);
+  border: 3px ridge var(--soft-white-color);
+  border-radius: 16px;
+  padding: 16px;
+  display: none;
+}
+
+.links {
+  display: flex;
+  gap: 64px;
+  background: #ffffff30;
+  width: 100%;
+  padding: 8px 0;
+  justify-content: center;
+  border-bottom: 1px solid #ffffff50;
+}
+
+.links a {
+  color: var(--soft-white-color);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.links a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}

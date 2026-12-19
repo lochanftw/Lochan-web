@@ -1,0 +1,49 @@
+[
+  {
+    "label": "For science!",
+    "missionData": {
+      "name": "appleDeliveryAccepted",
+      "type": "delivery",
+      "item": "apple",
+      "amount": 3,
+      "recipient": "mitzi",
+      "excludes": ["appleDeliveryRejected", "appleDeliveryCompleted"]
+    },
+    "conversation": [
+      {
+        "name": "Sydney",
+        "text": "I guess I could help, for testing purposes."
+      },
+      {
+        "name": "Mitzi",
+        "text": "Cool! Come back when you have the apples. See ya, mew!"
+      }
+    ]
+  },
+  {
+    "label": "Not now",
+    "missionData": {
+      "name":"appleDeliveryRejected",
+      "type": "other",
+      "excludes": ["appleDeliveryAccepted"]
+    },
+    "conversation": [
+      {
+        "name": "Sydney",
+        "text": "Refusing is also a form of testing, isn't it?"
+      },
+      {
+        "name": "Mitzi",
+        "text": "I guess so, but-"
+      },
+      {
+        "name": "Sydney",
+        "text": "Then I'm saying no. Bye!"
+      },
+      {
+        "name": "Mitzi",
+        "text": "Aww, I hope you come back layer. See ya, mew!"
+      }
+    ]
+  }
+]

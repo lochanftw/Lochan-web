@@ -1,0 +1,218 @@
+:root {
+  --background-color: #fff79a;
+  --highlight-text-color: #cfa313;
+  --highlight-text-shadow: #745b0a;
+  --soft-white-color: #ffffffdd;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00000030;
+}
+
+nav a {
+  font-family: 'PMD', Fallback, sans-serif !important;
+  color: var(--highlight-text-color);
+}
+
+@keyframes wobble {
+  0%, 100% {
+    margin-bottom: 0;
+  }
+  50% {
+    margin-bottom: 4px;
+  }
+}
+
+body {
+  font-family: 'PMD', Fallback, sans-serif;
+  background: var(--background-color);
+  padding: 32px 64px;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 64px);
+  height: calc(100vh - 64px);
+
+  @media screen and (max-width: 1100px) {
+    padding: 32px;
+    min-height: 100%;
+    height: 100%;
+  }
+}
+
+h1, p, a, span, button {
+  font-family: 'PMD', Fallback, sans-serif;
+  font-size: 1.35rem;
+  line-height: 100%;
+  margin: 0;
+}
+
+h1 {
+  font-size: 4rem;
+  color: var(--highlight-text-color);
+  text-shadow: 3px 3px 0 var(--highlight-text-shadow);
+
+  @media screen and (min-width: 1400px) {
+    font-size: 6rem;
+  }
+}
+
+#default-background {
+  object-fit: cover;
+  -webkit-transition: opacity 0.1s ease-in-out;
+  -moz-transition: opacity 0.1s ease-in-out;
+  transition: opacity 0.1s ease-in-out;
+  position: fixed;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+#region-background {
+  object-fit: cover;
+  -webkit-transition: opacity 0.1s ease-in-out;
+  -moz-transition: opacity 0.1s ease-in-out;
+  transition: opacity 0.1s ease-in-out;
+  position: fixed;
+  z-index: -2;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(25,25,25,0.35);
+  backdrop-filter: blur(8px);
+  border: 2px solid rgba(255,255,255,.15);
+  padding: 16px 10vw;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  width: calc(100% - 20vw);
+  height: calc(100vh - 32px);
+  max-width: 1000px;
+  max-height: 500px;
+
+  @media screen and (max-width: 1100px) {
+    padding: 16px;
+    width: calc(100% - 32px);
+    max-height: none;
+    height: fit-content;
+  }
+}
+
+.title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0;
+}
+
+.intro {
+  color: var(--soft-white-color);
+  text-align: center;
+}
+
+.regions {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  gap: 32px;
+  flex-wrap: wrap;
+
+  @media screen and (max-width: 1100px) {
+    justify-content: center;
+    margin-bottom: 64px;
+  }
+}
+
+.region {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 150px;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  background: var(--soft-white-color);
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 8px var(--soft-white-color);
+}
+
+.region:hover {
+  cursor: pointer;
+  box-shadow: 0 0 16px var(--soft-white-color);
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+.region:hover .region-name {
+  animation: wobble 1s linear infinite;
+}
+
+#kanto {
+  background-image: url('/assets/shrines/pokemon/postcards/kanto-postcard.webp');
+}
+
+#johto {
+  background-image: url('/assets/shrines/pokemon/postcards/johto-postcard.webp');
+}
+
+#hoenn {
+  background-image: url('/assets/shrines/pokemon/postcards/hoenn-postcard.webp');
+}
+
+#sinnoh {
+  background-image: url('/assets/shrines/pokemon/postcards/sinnoh-postcard.webp');
+}
+
+.region div {
+  position: absolute;
+  z-index: 1;
+  bottom: -4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.region p {
+  margin: 0;
+  text-align: center;
+}
+
+.region-name {
+  font-size: 3rem;
+  color: var(--highlight-text-color);
+  text-shadow: 2px 2px 0 var(--highlight-text-shadow);
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 64px;
+
+  @media screen and (max-width: 500px) {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.links a {
+  color: var(--soft-white-color);
+  text-align: center;
+  font-size: 1rem;
+}
+
+.links a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}

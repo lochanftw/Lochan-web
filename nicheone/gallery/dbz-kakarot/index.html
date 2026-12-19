@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Gallery — Dragon Ball Z: Kakarot</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/gallery/scripts/exhibition.js"></script>
+    <style>
+      body.game-exhibition {
+        --game-accent: #F97316;
+        --game-accent-2: #FACC15;
+        --game-tint: rgba(24, 14, 48, 0.72);
+        --game-surface: rgba(12, 16, 40, 0.90);
+        --game-bg-img: url('/assets/gallery/games/dbz-kakarot/bg.webp');
+      }
+    </style>
+  </head>
+  <body class="game-exhibition">
+    <dialog id="image-viewer" class="ex-viewer-dialog">
+      <div class="ex-viewer-frame">
+        <button id="ex-close-btn" type="button" class="ex-close-btn" aria-label="Close snapshot viewer">✕</button>
+        <div class="ex-viewer-stage">
+          <img id="ex-viewed-img" alt="Snapshot view" src="" />
+          <button id="ex-prev-btn" type="button" class="ex-nav-btn ex-nav-btn--prev" aria-label="Previous snapshot">‹</button>
+          <button id="ex-next-btn" type="button" class="ex-nav-btn ex-nav-btn--next" aria-label="Next snapshot">›</button>
+        </div>
+        <div class="ex-viewer-meta">
+          <div>
+            <p id="ex-viewed-title" class="snapshot-title"></p>
+            <p id="ex-viewed-desc" style="margin:4px 0 0;font-size:0.86rem;color:rgba(226,232,240,0.8);"></p>
+          </div>
+          <span id="ex-viewed-counter" class="snapshot-num"></span>
+        </div>
+        <div id="ex-strip" class="ex-strip"></div>
+      </div>
+    </dialog>
+
+    <img class="ex-prop ex-prop--left" src="/assets/shrines/dragon-ball-z/goku-base-render.png" alt="" />
+    <img class="ex-prop ex-prop--right" src="/assets/shrines/dragon-ball-z/goku-ssj-render.png" alt="" />
+    <img class="ex-prop ex-prop--badge" src="/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="" />
+
+    <main id="exhibition-shell">
+      <div id="exhibition-core">
+        <img class="ex-logo-anchor" src="/assets/gallery/games/dbz-kakarot/logo.webp" alt="Dragon Ball Z: Kakarot" />
+        <div class="ex-header-bar">
+          <div>
+            <span class="ex-kicker">CAPSULE ARCHIVE // 08 SNAPSHOTS</span>
+            <h1 class="ex-title">Dragon Ball Z: Kakarot</h1>
+          </div>
+          <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+        </div>
+        <p class="ex-curator-note">
+          Beam clashes over Shattered Wastelands, Nimbus flights through Mt. Paozu, and iconic Z saga showdowns captured at full resolution.
+        </p>
+        <div class="ex-meta-chips">
+          <span class="ex-chip">CYBERCONNECT2</span>
+          <span class="ex-chip">SAIYAN SAGA → BUU SAGA</span>
+          <span class="ex-chip">1080P PHOTO CAPTURE</span>
+        </div>
+        <div id="gallery-snapshots"></div>
+      </div>
+    </main>
+
+    <script>
+      initPage();
+      initGameExhibition({
+        shots: [
+          { src: '/assets/gallery/games/dbz-kakarot/shot-1.webp', title: 'Shattered Canyon Ki Clash', desc: 'Super Saiyan aura ignited mid-air above rocky wastelands.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-2.webp', title: 'Mt. Paozu Sky Flight', desc: 'High-speed Ki flight sweeping past floating islands and waterfalls.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-3.webp', title: 'Planet Namek Horizon', desc: 'Emerald skies and three suns illuminating Frieza Force territory.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-4.webp', title: 'Father-Son Kamehameha', desc: 'Cell Games climax beam struggle in blinding golden light.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-5.webp', title: 'Vegeta Galick Charge', desc: 'Final Flash & royal Saiyan pride crashing through bedrock.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-6.jpg', title: 'Gohan Super Saiyan 2', desc: 'Lightning arcs framing Gohan during the Android & Cell arc.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-7.webp', title: 'Kame House Feast', desc: 'Down-time bonding and Z-Orb collection across coastal roads.' },
+          { src: '/assets/gallery/games/dbz-kakarot/shot-8.webp', title: 'Spirit Bomb Rising', desc: 'Gathering planetary Ki energy for the ultimate decisive strike.' },
+        ],
+      });
+    </script>
+  </body>
+</html>
+

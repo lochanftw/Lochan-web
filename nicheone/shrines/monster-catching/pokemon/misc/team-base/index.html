@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miscellaneous content related to my Pokémon shrine, including Trainer Card, useful links, minigames and more!">
+    <meta name="keywords" content="shrines, pokemon, misc, team base, secret base, devlog, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Misc.</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/catch-em-all-devlog.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/misc/scripts/controls.js?v=area-links"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="header-title">
+        <h1>Miscellaneous</h1>
+      </div>
+    </div>
+    <div id="theme">
+      <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+        <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+      </button>
+      <div id="theme-menu">
+      </div>
+    </div>
+    <div id="content">
+      <div id="pages">
+        <a href="/shrines/monster-catching/pokemon">← Back Home</a>
+      </div>
+      <div id="page-content">
+        <h2>Team Base Dev Log</h2>
+        <p>
+          One of the things that I loved the most about the third generation was the ability to 
+          create Secret Bases. I used to hurry all the way to Route 111 in Hoenn just to unlock 
+          that part as fast as possible. Even if they were simple, I liked to play around with the 
+          decoration and wished there were more items available.
+        </p>
+        <p>
+          I had the idea to recreate them in my shrine, but wanted to make an improved version.
+          <a href="https://pamtre-berry.neocities.org/fun/secretbase">Pamtre's</a> Secret Base 
+          Decorator gave me the idea of how to improve the overall controls (mine were a mess of 
+          coordinates and stuff). But besides that, I also wanted to add more content such as 
+          combining materials, having more decorations, etc.
+        </p>
+        <p>
+          This page is a dev log where I'll record my progress on that front. The game will have a 
+          demo mode for those who just want to decorate, but it will also allow playing it in 
+          tandem with the other games on the site. In fact, some items will probably be exclusive 
+          due to being locked behind achievements IDK. I hope you enjoy these entries!
+        </p>
+        <h3>07/10/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/team-base-devlog/07-10-2026.webp" />
+        <p>
+          Today's the release day! I'm just writing a dev log to explain what was added before publishing 
+          the Team Base minigame: interactions.
+        </p>
+        <p>
+          In the original games, it was possible to walk around your Secret Base, which made it interactive. 
+          As that's not possible with mine, I wanted to compensate for it somehow, so I added short comments 
+          that show when you click on any items placed in your Team Base. Some items also play sounds, but 
+          I can't show that with an image lol. It's not much, but it will do for a first version, I think.
+        </p>
+        <p>
+          Aside from that, I also spent some time making it mobile-friendly. Besides the Scale control that 
+          allows you to resize the tiles, the whole UI should have scrollbars where needed. I don't 
+          recommend changing the scale after you've placed items. No idea why, but some of them aren't 
+          repositioning correctly. Either way, the reason I'm using scales instead of just adapting it to 
+          the screen space available is because the items are placed by drag-and-dropping them. So, if it 
+          becomes too small on mobile, it's impossible to be precise. I think a scroll is better for this 
+          case.
+        </p>
+        <p>
+          In future versions, I'll be adding more decoration items, tiles, interaction types, rooms, etc. 
+          But that will happen while I work on my other games and shrines. They won't belong to the 
+          original Secret Bases, since those are already available. Instead, I'll pick from various 
+          tilesets and games, trying to keep it as cohesive as possible. It will probably be noticeable, 
+          but hopefully not too much.
+        </p>
+        <p>
+          I hope you enjoy it!
+        </p>
+        <h3>06/10/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/team-base-devlog/06-10-2026.gif" />
+        <p>
+          The next big piece is done: state management. This isn't the most visually interesting update, 
+          but it'd be very useful for having something playable.
+        </p>
+        <p>
+          First, I've added a couple of modes: View and Edit. While in View mode, you'll see your Team Base 
+          and you'll be able to interact with the items in it without moving them. You'll also see the game 
+          instructions. In Edit mode, you'll be able to add/remove items as well as place them wherever you 
+          want.
+        </p>
+        <p>
+          Then, saving the data. I don't want this minigame to require too much time, so even if it's a 
+          demo, it already allows you to save any changes you make in your browser. This way, you can 
+          continue later. If you want to start from scratch, there's also a new "Remove All" button to do 
+          so. And a "Cancel" one, in case you hit it by accident lol.
+        </p>
+        <p>
+          Saving the game for something so small seems a bit excessive, but I plan on implementing multiple 
+          rooms, which can take longer. This will also link to the other games, so it'll make even more 
+          sense in future versions.
+        </p>
+        <p>
+          Next up, interactions! That is, showing a little text or playing a sound when clicking on a 
+          decoration. My next dev log might also include publishing the Team Base itself!
+        </p>
+        <h3>04/10/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/team-base-devlog/04-10-2026.gif" />
+        <p>
+          Look at all those items! I have implemented the part for adding decorations, which is 
+          the main piece of this minigame. If I keep going like this, I will probably be able to 
+          upload it during next week (possibly over the weekend).
+        </p>
+        <p>
+          First, let's look at the controls. As you can see, there are a couple of dropdowns. The 
+          first organizes them by category (desk, chair, doll, etc.), while the second lets you 
+          choose a specific item. The original Secret Bases had quite a few items, and I plan on 
+          adding more. Having both dropdowns prevents a single massive list. Once you choose an 
+          item, the preview shows you what you'll be placing, and you can add it to your Team Base. 
+          Finally, there's another button for removing an item from the room. It works, but I still 
+          need to improve it a little so it's clear which item you have selected.
+        </p>
+        <p>
+          Then, the decorations available. The first version of this minigame will only have the 
+          ones available in the RSE games. That means 121 items, which isn't bad at all IMO. I 
+          will add more by picking various overworld sprites from Hoenn, Kanto's remake (FireRed 
+          and LeafGreen), and possibly Sinnoh (DPP). Stuff like beds, umbrellas, various floor 
+          tiles, Pokémon that can pass for dolls, etc. But that's for the future, as I'd rather 
+          have something published soon.
+        </p>
+        <p>
+          Last, the placement of the decorations. The original games had limitations on how many 
+          items you could place and where. I haven't implemented any of that. While I was doing 
+          this, I realized it allowed way more creativity to just let people do whatever they 
+          wanted. So you just add a decoration and then drag it wherever you want. When you pick 
+          an item to drag, it's automatically brought forward, meaning it's fairly simple to layer 
+          your items.
+        </p>
+        <p>
+          Next up, state management! That's basically being able to View, Edit, Save, and Cancel 
+          your changes.
+        </p>
+        <h3>02/10/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/team-base-devlog/02-10-2026.webp" />
+        <p>
+          This is the first entry, so I haven't implemented much content yet. However, the game 
+          is progressing smoothly!
+        </p>
+        <p>
+          It might not look like much, but I already have the rendering of the different layouts 
+          available in the original games. This means having 24 different base shapes. What makes 
+          them special is that they aren't just images. Those are tiles that are rendered 
+          one-by-one. As in, a top-left corner, a top piece of wall, a left piece of wall, and so 
+          on. When put together, they form the final base shape that you see in the image above. 
+          And why is that important? Because it means I can easily create new layouts in the 
+          future, so I'm not stuck with either 24 layouts or manually creating dozens of images. 
+          It also reduces loading times (in theory).
+        </p>
+        <p>
+          But there are more things that can be done with that tile rendering. The original Secret 
+          Bases could be of 6 different types: blue/yellow/red/brown cave, tree, and shrub. The 
+          wall and the floor were always the same type (e.g. tree wall with tree floor). Also, the 
+          layouts could only be of a certain type, so there were 4 layouts for blue cave, another 
+          4 for shrub, etc. Because my bases are rendered tile-by-tile, they can be mixed. You can 
+          have tree walls with yellow cave flooring in a horseshoe layout. It also means that I can 
+          "easily" add new materials (grass, colour variants, etc.). And I say "easily" because I'm 
+          terrible at pixel art. But I could try reusing tiles from different parts of the games, 
+          so it's doable for me.
+        </p>
+        <p>
+          The above means that, with my current code, I already have more variety than the original 
+          games, if only because I can combine different wall/floor materials in different 
+          layouts. The first version of this minigame (not published yet) will probably come out 
+          only with the layouts, materials, and decorations from the original Pokémon games, as 
+          I don't want to delay it too much. It will also be the "demo" mode while I work on 
+          connecting it with the rest of my games.
+        </p>
+        <p>
+          One last thing you can see in the screenshot above: the scale. I have a small laptop, 
+          but I'm aware my other games look small on bigger screens. That scale is basically a 
+          zoom that allows people to make better use of their larger screens rather than being 
+          stuck with whatever size works for my laptop lol.
+        </p>
+        <p>
+          Next up, placing decorations! I almost have the spritesheet ready, so if all goes well, 
+          I should have that implemented fairly soon.
+        </p>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initMisc();
+  </script>
+</html>

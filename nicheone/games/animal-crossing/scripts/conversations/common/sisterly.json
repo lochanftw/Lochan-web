@@ -1,0 +1,28 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Heya, {{playerName}}! Make sure you're taking breaks between all that tree-shaking, okay? {{catchphrase}}."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "If anyone gives you trouble around town, you come straight to me!"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "sisterly" }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Sometimes I just sit out here and watch the breeze roll through the flowers. Pretty chill, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "sisterly" }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Gallery — The Last of Us Part I</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/gallery/scripts/exhibition.js"></script>
+    <style>
+      body.game-exhibition {
+        --game-accent: #4D7C0F;
+        --game-accent-2: #D9F99D;
+        --game-tint: rgba(14, 24, 18, 0.78);
+        --game-surface: rgba(11, 18, 14, 0.92);
+        --game-bg-img: url('/assets/gallery/games/last-of-us/bg.webp');
+      }
+    </style>
+  </head>
+  <body class="game-exhibition">
+    <dialog id="image-viewer" class="ex-viewer-dialog">
+      <div class="ex-viewer-frame">
+        <button id="ex-close-btn" type="button" class="ex-close-btn" aria-label="Close snapshot viewer">✕</button>
+        <div class="ex-viewer-stage">
+          <img id="ex-viewed-img" alt="Snapshot view" src="" />
+          <button id="ex-prev-btn" type="button" class="ex-nav-btn ex-nav-btn--prev" aria-label="Previous snapshot">‹</button>
+          <button id="ex-next-btn" type="button" class="ex-nav-btn ex-nav-btn--next" aria-label="Next snapshot">›</button>
+        </div>
+        <div class="ex-viewer-meta">
+          <div>
+            <p id="ex-viewed-title" class="snapshot-title"></p>
+            <p id="ex-viewed-desc" style="margin:4px 0 0;font-size:0.86rem;color:rgba(226,232,240,0.8);"></p>
+          </div>
+          <span id="ex-viewed-counter" class="snapshot-num"></span>
+        </div>
+        <div id="ex-strip" class="ex-strip"></div>
+      </div>
+    </dialog>
+
+    <img class="ex-prop ex-prop--right" src="/assets/gallery/games/last-of-us/prop-ellie.webp" alt="" />
+    <img class="ex-prop ex-prop--badge" src="/assets/gallery/games/last-of-us/prop-firefly.png" style="border-radius:50%;border:2px solid #D9F99D;" alt="" />
+
+    <main id="exhibition-shell">
+      <div id="exhibition-core">
+        <img class="ex-logo-anchor" src="/assets/gallery/games/last-of-us/logo.webp" alt="The Last of Us Part I" />
+        <div class="ex-header-bar">
+          <div>
+            <span class="ex-kicker">FIREFLY ARCHIVE // 08 SNAPSHOTS</span>
+            <h1 class="ex-title">The Last of Us Part I</h1>
+          </div>
+          <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+        </div>
+        <p class="ex-curator-note">
+          Overgrown ruins reclaimed by nature, golden afternoon spores in Salt Lake City, and Joel &amp; Ellie crossing America's quiet frontiers.
+        </p>
+        <div class="ex-meta-chips">
+          <span class="ex-chip">NAUGHTY DOG</span>
+          <span class="ex-chip">ENDURE &amp; SURVIVE</span>
+          <span class="ex-chip">PHOTO MODE STILLS</span>
+        </div>
+        <div id="gallery-snapshots"></div>
+      </div>
+    </main>
+
+    <script>
+      initPage();
+      initGameExhibition({
+        shots: [
+          { src: '/assets/gallery/games/last-of-us/shot-1.jpg', title: 'Overgrown Boston Capitol', desc: 'Morning sunbeams slicing through collapsed skyscrapers reclaimed by ivy.' },
+          { src: '/assets/gallery/games/last-of-us/shot-2.jpg', title: 'Bill’s Town Sunset', desc: 'Quiet suburban streets lined with rusting pickups and autumn leaves.' },
+          { src: '/assets/gallery/games/last-of-us/shot-3.jpg', title: 'Pittsburgh Flooded Lobby', desc: 'Calm murky waters reflecting crumbling marble arches.' },
+          { src: '/assets/gallery/games/last-of-us/shot-4.webp', title: 'Tommy’s Hydro Dam', desc: 'Rushing rapids and pine forests guarding Jackson County.' },
+          { src: '/assets/gallery/games/last-of-us/shot-5.webp', title: 'Left Behind Carousel', desc: 'Neon arcade ruins humming softly inside an abandoned mall.' },
+          { src: '/assets/gallery/games/last-of-us/shot-6.webp', title: 'Lakeside Winter Blizzard', desc: 'Snowfall shrouding mountain cabins in cold isolation.' },
+          { src: '/assets/gallery/games/last-of-us/shot-7.webp', title: 'Salt Lake Giraffe Horizon', desc: 'Quiet moment overlooking wildflowers and wildlife in spring.' },
+          { src: '/assets/gallery/games/last-of-us/shot-8.jpg', title: 'Flashlight Through Spores', desc: 'Subway tunnels lit by a narrow beam in thick subterranean air.' },
+        ],
+      });
+    </script>
+  </body>
+</html>
+

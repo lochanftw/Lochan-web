@@ -1,0 +1,20 @@
+#page-content #quagsire-img {
+  float: right;
+  margin: 0 0 20px 20px;
+  width: 230px;
+}
+
+#page-content #dratini-img {
+  float: left;
+  margin: 0 20px 20px 0;
+  width: 150px;
+}
+
+#page-content p, #page-content h2, #page-content h3 {
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+#page-content li p {
+  display: inline;
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "Lyman",
+        "text": "You see this? The apple trees are back! And there are other fruit trees as well!"
+      },
+      {
+        "name": "Lyman",
+        "text": "And we can finally shake them to pick the fruit!"
+      },
+      {
+        "name": "Sydney",
+        "text": "I've noticed! But it seems I still can't do anything with it."
+      },
+      {
+        "name": "Lyman",
+        "text": "Aww maaaan...is it not implemented yet? I hope it gets done soon. Wanna take a nap in the meantime? I was about to do that."
+      },
+      {
+        "name": "Sydney",
+        "text": "No, thanks, got places to be!"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Lyman",
+        "text": "You might see me standing, but I'm actually taking a nap."
+      },
+      {
+        "name": "Sydney",
+        "text": "Oh, sorry. It's hard to notice without the right sprite :P"
+      }
+    ]
+  }
+]

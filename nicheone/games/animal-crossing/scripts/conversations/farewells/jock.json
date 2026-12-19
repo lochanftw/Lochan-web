@@ -1,0 +1,13 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Catch you on the next lap, {{playerName}}! Stay hydrated, {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "jock" }
+    ]
+  }
+]

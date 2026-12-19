@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Gallery — VALORANT</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/gallery/scripts/exhibition.js"></script>
+    <style>
+      body.game-exhibition {
+        --game-accent: #FF4655;
+        --game-accent-2: #00F5D4;
+        --game-tint: rgba(15, 25, 35, 0.78);
+        --game-surface: rgba(15, 23, 35, 0.92);
+        --game-bg-img: url('/assets/gallery/games/valorant/bg.jpg');
+      }
+      .ex-logo-anchor {
+        filter: invert(1) drop-shadow(0 4px 12px rgba(255, 70, 85, 0.5));
+      }
+    </style>
+  </head>
+  <body class="game-exhibition">
+    <dialog id="image-viewer" class="ex-viewer-dialog">
+      <div class="ex-viewer-frame">
+        <button id="ex-close-btn" type="button" class="ex-close-btn" aria-label="Close snapshot viewer">✕</button>
+        <div class="ex-viewer-stage">
+          <img id="ex-viewed-img" alt="Snapshot view" src="" />
+          <button id="ex-prev-btn" type="button" class="ex-nav-btn ex-nav-btn--prev" aria-label="Previous snapshot">‹</button>
+          <button id="ex-next-btn" type="button" class="ex-nav-btn ex-nav-btn--next" aria-label="Next snapshot">›</button>
+        </div>
+        <div class="ex-viewer-meta">
+          <div>
+            <p id="ex-viewed-title" class="snapshot-title"></p>
+            <p id="ex-viewed-desc" style="margin:4px 0 0;font-size:0.86rem;color:rgba(226,232,240,0.8);"></p>
+          </div>
+          <span id="ex-viewed-counter" class="snapshot-num"></span>
+        </div>
+        <div id="ex-strip" class="ex-strip"></div>
+      </div>
+    </dialog>
+
+    <img class="ex-prop ex-prop--left" src="/assets/gallery/games/valorant/prop-jett.webp" alt="" />
+    <img class="ex-prop ex-prop--right" src="/assets/gallery/games/valorant/prop-reyna.webp" alt="" />
+
+    <main id="exhibition-shell">
+      <div id="exhibition-core">
+        <img class="ex-logo-anchor" src="/assets/gallery/games/valorant/logo.webp" alt="VALORANT" />
+        <div class="ex-header-bar">
+          <div>
+            <span class="ex-kicker">RADIANITE DOSSIER // 08 MAP STILLS</span>
+            <h1 class="ex-title">VALORANT</h1>
+          </div>
+          <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+        </div>
+        <p class="ex-curator-note">
+          Tactical arenas across Alpha &amp; Omega Earth — Venetian courtyards suspended in sky, neon Tokyo alleys, and Radianite desert compounds.
+        </p>
+        <div class="ex-meta-chips">
+          <span class="ex-chip">RIOT GAMES</span>
+          <span class="ex-chip">SPIKE SITE ARCHIVES</span>
+          <span class="ex-chip">JETT &amp; REYNA CUTOUTS</span>
+        </div>
+        <div id="gallery-snapshots"></div>
+      </div>
+    </main>
+
+    <script>
+      initPage();
+      initGameExhibition({
+        shots: [
+          { src: '/assets/gallery/games/valorant/shot-2.webp', title: 'Ascent // Venice, Italy', desc: "Coords 45°26'BF'N — Open mid courtyard flanked by destructible site doors." },
+          { src: '/assets/gallery/games/valorant/shot-3.webp', title: 'Split // Tokyo, Japan', desc: 'Vertical elevated ropes towering above neon-lit Shibuya lanes.' },
+          { src: '/assets/gallery/games/valorant/shot-4.webp', title: 'Fracture // Santa Fe, USA', desc: 'Dual-direction ziplines splitting an active Radianite collider breach.' },
+          { src: '/assets/gallery/games/valorant/shot-5.webp', title: 'Bind // Rabat, Morocco', desc: 'One-way teleporters cutting rapidly between sandstone A & B bomb sites.' },
+          { src: '/assets/gallery/games/valorant/shot-1.webp', title: 'Gauntlet // Firing Range', desc: 'Tactical practice island where crisp crosshair placement is forged.' },
+          { src: '/assets/gallery/games/valorant/shot-6.webp', title: 'Skirmish Sector A', desc: 'Compact close-quarters combat compound designed for snappy duels.' },
+          { src: '/assets/gallery/games/valorant/shot-7.webp', title: 'Skirmish Sector B', desc: 'Layered concrete angles & high-contrast sightline testing grounds.' },
+          { src: '/assets/gallery/games/valorant/shot-8.webp', title: 'Skirmish Sector C', desc: 'Clean flanking corridors bathed in late-afternoon tactical light.' },
+        ],
+      });
+    </script>
+  </body>
+</html>
+

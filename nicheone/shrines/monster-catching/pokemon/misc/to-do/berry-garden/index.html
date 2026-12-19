@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miscellaneous content related to my Pokémon shrine, including Trainer Card, useful links, minigames and more!">
+    <meta name="keywords" content="shrines, pokemon, misc, todo, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Misc.</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/to-do.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/misc/scripts/controls.js?v=area-links"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="header-title">
+        <h1>Miscellaneous</h1>
+      </div>
+    </div>
+    <div id="theme">
+      <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+        <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+      </button>
+      <div id="theme-menu">
+      </div>
+    </div>
+    <div id="content">
+      <div id="pages">
+        <a href="/shrines/monster-catching/pokemon">← Back Home</a>
+      </div>
+      <div id="page-content">
+        <h2>Berry Garden To-Dos</h2>
+        <p>
+          The first version of the 
+          <a href="/shrines/monster-catching/pokemon/berry-garden" target="_blank" rel="noopener noreferrer">Berry Garden</a>
+          is out, but that doesn't mean it's finished. I had to leave out quite a few things if
+          I wanted to publish anything at all. Nothing in this list has been thought through. Once
+          I start implementing something, it'll probably become clearer how it'll work. Either way,
+          here's the stuff I've planned for the future in no particular order.
+        </p>
+        <h3>New features</h3>
+        <ul>
+          <li>
+            <p>
+              Encyclopedia demo. The idea is to allow people to check how certain berries are
+              obtained in case someone gets stuck. It's basically a guide. Zigzagoon gives us 
+              hints about how we can get new mutations, but it can still be tricky. I'm leaving 
+              those hints as they are for players that prefer the challenge while also helping
+              with this demo.
+            </p>
+          </li>
+          <li>
+            <p>
+              Shared audio state. This means that, if you activate the audio in one page, it'll
+              remain active as you navigate through pages.
+            </p>
+          </li>
+          <li>
+            <p>
+              New Encyclopedia sections. So far I have Mulches, Pokémon and Decorations. The new
+              sections will be added once they become necessary. For example, the Pokémon section
+              will make sense once it's possible to evolve Pokémon. The Mulches section will be
+              necessary once it's possible to craft mulches and so on.
+            </p>
+          </li>
+          <li>
+            <p>
+              Crafting mulches. So far, the idea is to use different berry combinations to create
+              mulches. That's also the reason why they're a bit too pricey in the Shop.
+            </p>
+          </li>
+          <li>
+            <p>
+              Garden name change. Not very useful, but it'd be nice to have your personal name
+              instead of just "Berry Garden".
+            </p>
+          </li>
+          <li>
+            <p>
+              Decorative berries change. Again, not very useful, but it'd be nice to choose the
+              berries used as decoration in the Menu. And maybe something like the colour?
+            </p>
+          </li>
+          <li>
+            <p>
+              Adding more content to the Shop. As new features and minigames are added, I will
+              start including things such as evolution items, team base decorations, Friend Area
+              expansions, etc.
+            </p>
+          </li>
+          <li>
+            <p>
+              Helper Pokémon specialties. It's hinted in the game dialogues, but I
+              mean things such as Water-type Pokémon keep your trees watered, Fire-types increase
+              the growth speed, Fairy-types increase the chance of new Pokémon joining your team
+              and so on.
+            </p>
+          </li>
+          <li>
+            <p>
+              Weather effects. Stuff like not needing to water your trees if it's rainy,
+              increasing the growth speed if it's particularly sunny... not sure how to go about
+              it yet.
+            </p>
+          </li>
+          <li>
+            <p>
+              Guild quests. Not sure if they'll become a separate page, but I'm thinking
+              about receiving requests to deliver certain berries/items and getting rewards for
+              it.
+            </p>
+          </li>
+          <li>
+            <p>
+              Perfect berries. The idea is to be able to obtain berries with better effects, such
+              as higher chances of befriending Pokémon or a higher price. As a matter of fact, the
+              logic to obtain them was implemented, but I left it out because they had no effect
+              yet and it was hard to test haha.
+            </p>
+          </li>
+          <li>
+            <p>
+              Adding the missing berries. The berries of Legendary rarity aren't obtainable yet.
+              I will probably make them obtainable by completing Achievements.
+            </p>
+          </li>
+          <li>
+            <p>
+              Achievements. Stuff related to fully completing Encyclopedia entries, obtaining all
+              berries, growing a certain amount of them, etc. The Achievements will probably be a
+              separate thing that can be completed from different games.
+            </p>
+          </li>
+        </ul>
+        <h3>UI/UX improvements</h3>
+        <ul>
+          <li>
+            <p>
+              Sound effects, like menus opening and similar.
+            </p>
+          </li>
+          <li>
+            <p>
+              Marking newly unlocked Encyclopedia entries.
+            </p>
+          </li>
+          <li>
+            <p>
+              Marking newly unlocked Field Guide entries.
+            </p>
+          </li>
+          <li>
+            <p>
+              Add some movement to both Kecleons in the Shop.
+            </p>
+          </li>
+          <li>
+            <p>
+              Showing which Pokémon live in a Friend Area before buying it in the Shop.
+            </p>
+          </li>
+          <li>
+            <p>
+              Ordering Bag items so they follow the same order as the Shop.
+            </p>
+          </li>
+          <li>
+            <p>
+              Allowing to configure key bindings. I really don't feel like doing this but I
+              suspect my choices won't be popular. There's a reason why I used the WASD keys
+              instead of arrows: they interfere with the scroll. But I get it's not very
+              intuitive at first, and the same goes for the rest. So I might do this if I get too
+              much feedback complaining about it.
+            </p>
+          </li>
+          <li>
+            <p>
+              Adding more animations to menus, like having them slide when opening.
+            </p>
+          </li>
+          <li>
+            <p>
+              Adding more "filler" dialogues. Helpers won't have more expressions though. My 
+              Neocities storage is limited lol.
+            </p>
+          </li>
+          <li>
+            <p>
+              Improving the mobile designs. Right now they have no images because it was the
+              easier way to fit them into smaller screens. The plan is to make them more visual
+              once I know how they look on a real phone instead of browser-testing.
+            </p>
+          </li>
+          <li>
+            <p>
+              Improving the large screen designs. They work, but feel empty. I'll probably add
+              more decoration, but finding it and making it blend with the rest isn't easy.
+            </p>
+          </li>
+          <li>
+            <p>
+              Improving the decorative images. The empty-bag Zigzagoon doesn't match the drawing
+              style of the berries, the mulches are a bit pixelated... drawing isn't my strong
+              suit, so I did the best I could lol.
+            </p>
+          </li>
+        </ul>
+        <h3>Bug fixes</h3>
+        <ul>
+          <li>
+            <p>
+              When clicking a plot, some texts say things like "A Pecha berry is growing here.".
+              If the berry starts with a vowel, it should say "an" instead of "a".
+            </p>
+          </li>
+          <li>
+            <p>
+              When item lists are empty, they have a slightly different height than when they're
+              full. They should be the same size.
+            </p>
+          </li>
+          <li>
+            <p>
+              When a berry is locked in the Encyclopedia, its "hidden" image is smaller than when
+              it's unlocked. It should be the same size.
+            </p>
+          </li>
+          <li>
+            <p>
+              The Encyclopedia highlights the first item in the list, but doesn't scroll it into
+              view and it should.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initMisc();
+  </script>
+</html>

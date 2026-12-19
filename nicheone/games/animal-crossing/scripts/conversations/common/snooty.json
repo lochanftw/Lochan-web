@@ -1,0 +1,24 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Oh, {{playerName}}, darling! Have you noticed how lovely the flowers look today? Almost as stylish as us, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "snooty" }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "A little birdie told me you've been chatting with everyone in town. Keeping up with the latest trends, {{catchphrase}}?"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "snooty" }
+    ]
+  }
+]

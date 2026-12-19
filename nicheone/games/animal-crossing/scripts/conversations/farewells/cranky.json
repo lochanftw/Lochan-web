@@ -1,0 +1,92 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Right, it's about bedtime for kids like you."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["night", "late_night"]
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hungry, are we? Well, that I can't complain about. See you later, kid!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["noon", "evening"]
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I guess if you were up this early is because you had stuff to do. Starting to work early, that deserves my respect!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "early_morning"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ah, that's what I thought."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Well, if you're so busy, then so am I."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      }
+    ]
+  }
+]

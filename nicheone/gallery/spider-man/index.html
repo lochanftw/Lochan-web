@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Gallery — Marvel's Spider-Man</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/gallery/scripts/exhibition.js"></script>
+    <style>
+      body.game-exhibition {
+        --game-accent: #E11D48;
+        --game-accent-2: #38BDF8;
+        --game-tint: rgba(20, 12, 42, 0.72);
+        --game-surface: rgba(12, 14, 34, 0.90);
+        --game-bg-img: url('/assets/gallery/games/spider-man/bg.webp');
+      }
+    </style>
+  </head>
+  <body class="game-exhibition">
+    <dialog id="image-viewer" class="ex-viewer-dialog">
+      <div class="ex-viewer-frame">
+        <button id="ex-close-btn" type="button" class="ex-close-btn" aria-label="Close snapshot viewer">✕</button>
+        <div class="ex-viewer-stage">
+          <img id="ex-viewed-img" alt="Snapshot view" src="" />
+          <button id="ex-prev-btn" type="button" class="ex-nav-btn ex-nav-btn--prev" aria-label="Previous snapshot">‹</button>
+          <button id="ex-next-btn" type="button" class="ex-nav-btn ex-nav-btn--next" aria-label="Next snapshot">›</button>
+        </div>
+        <div class="ex-viewer-meta">
+          <div>
+            <p id="ex-viewed-title" class="snapshot-title"></p>
+            <p id="ex-viewed-desc" style="margin:4px 0 0;font-size:0.86rem;color:rgba(226,232,240,0.8);"></p>
+          </div>
+          <span id="ex-viewed-counter" class="snapshot-num"></span>
+        </div>
+        <div id="ex-strip" class="ex-strip"></div>
+      </div>
+    </dialog>
+
+    <img class="ex-prop ex-prop--right" src="/assets/shrines/marvel/spider-man.png" alt="" />
+
+    <main id="exhibition-shell">
+      <div id="exhibition-core">
+        <img class="ex-logo-anchor" src="/assets/gallery/games/spider-man/logo.webp" alt="Marvel's Spider-Man Remastered" />
+        <div class="ex-header-bar">
+          <div>
+            <span class="ex-kicker">DAILY BUGLE LENS // 08 SNAPSHOTS</span>
+            <h1 class="ex-title">Marvel’s Spider-Man</h1>
+          </div>
+          <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+        </div>
+        <p class="ex-curator-note">
+          Golden hour web-swings above Times Square, rain-slicked battles on Manhattan rooftops, and Peter Parker’s Advanced Suit against the skyline.
+        </p>
+        <div class="ex-meta-chips">
+          <span class="ex-chip">INSOMNIAC GAMES</span>
+          <span class="ex-chip">MANHATTAN SKYLINE</span>
+          <span class="ex-chip">PHOTO MODE STILLS</span>
+        </div>
+        <div id="gallery-snapshots"></div>
+      </div>
+    </main>
+
+    <script>
+      initPage();
+      initGameExhibition({
+        shots: [
+          { src: '/assets/gallery/games/spider-man/shot-1.webp', title: 'Scorpion Skyline Intercept', desc: 'Acrobatic mid-air dodge against Scorpion’s toxic tail over stormy Manhattan.' },
+          { src: '/assets/gallery/games/spider-man/shot-2.jpg', title: 'Midtown Golden Hour Swing', desc: 'High-arcing web line skimming past warm reflective glass towers.' },
+          { src: '/assets/gallery/games/spider-man/shot-3.jpg', title: 'Times Square Neon Rush', desc: 'Crisp reflections across wet Midtown billboards and traffic lanes.' },
+          { src: '/assets/gallery/games/spider-man/shot-4.webp', title: 'Empire State Divebomb', desc: 'Terminal velocity dive above Fifth Avenue towers before releasing a web.' },
+          { src: '/assets/gallery/games/spider-man/shot-5.webp', title: 'Fisk Tower Ambush', desc: 'Fast-paced acrobatic takedowns through glass corporate atriums.' },
+          { src: '/assets/gallery/games/spider-man/shot-6.jpg', title: 'Electro & Vulture Pursuit', desc: 'Lightning bolts arcs flashing past Queensboro aerial dogfights.' },
+          { src: '/assets/gallery/games/spider-man/shot-7.jpg', title: 'Sunset Harbor Cranes', desc: 'Crimson dusk silhouettes along Hell’s Kitchen waterfront piers.' },
+          { src: '/assets/gallery/games/spider-man/shot-8.webp', title: 'Advanced Suit Overwatch', desc: 'Sitting atop gargoyles watching the city that never sleeps.' },
+        ],
+      });
+    </script>
+  </body>
+</html>
+

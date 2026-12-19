@@ -1,0 +1,12 @@
+@media (any-pointer: fine) and (forced-colors: none) {
+  html {
+    cursor: var(--niche-cursor, auto);
+  }
+
+  :is(a[href], button, summary, select, [role="button"], [onclick], label[for],
+      input:is([type="button"], [type="checkbox"], [type="radio"], [type="submit"])):not(:disabled) {
+    cursor: var(--niche-link-cursor, pointer) !important;
+  }
+
+  :is(button, input, select):disabled { cursor: not-allowed; }
+}

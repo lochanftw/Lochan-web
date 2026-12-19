@@ -1,0 +1,27 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You're always so calming to be around, {{playerName}}. Even the quiet moments feel special, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "normal" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Sometimes I count the petals on the tulips just to relax. Want to join me sometime, {{playerName}}? {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "normal" },
+      { "condition": "npcName", "comparison": "equals", "value": "coco" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  }
+]

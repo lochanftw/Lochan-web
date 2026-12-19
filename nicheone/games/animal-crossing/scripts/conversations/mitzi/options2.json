@@ -1,0 +1,64 @@
+[
+  {
+    "label": "Yes",
+    "missionData": {
+      "name": "appleDeliveryCompleted",
+      "type": "complete",
+      "excludes": [],
+      "completes": ["appleDeliveryAccepted"],
+      "successConversation": [
+        {
+          "trigger": "appleDeliveryCompleted",
+          "name": "Mitzi",
+          "text": "Thanks! Don't worry about getting them out of your back, I already did that for you, mew!"
+        },
+        {
+          "trigger": "appleDeliveryCompleted",
+          "name": "Sydney",
+          "text": "...that's some pickpocketing skill that you have there. Definitely that and not the developer not implementing the part of opening the inventory."
+        }
+      ],
+      "errorConversation": [
+        {
+          "trigger": "appleDeliveryAccepted",
+          "name": "Mitzi",
+          "text": "It seems you don't have them yet. Come back when you've collected three apples, mew!"
+        }
+      ]
+    }
+  },
+  {
+    "label": "No",
+    "conversation": [
+      {
+        "name": "Mitzi",
+        "text": "Oh. Do you want to leave my request for later?",
+        "options": [
+          {
+            "label": "Yes",
+            "missionData": {
+              "name": "appleDeliveryRejected",
+              "type": "other",
+              "excludes": ["appleDeliveryAccepted"]
+            },
+            "conversation": [
+              {
+                "name": "Mitzi",
+                "text": "That's fine. Come back when you want to help, mew!"
+              }
+            ]
+          },
+          {
+            "label": "No",
+            "conversation": [
+              {
+                "name": "Mitzi",
+                "text": "Great! I'll be waiting here, mew!"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

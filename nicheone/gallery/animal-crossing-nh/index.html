@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Screenshots from my Animal Crossing New Horizons island, Limbo.">
+    <meta name="keywords" content="animal crossing new horizons, animal, crossing, new horizons, screenshots, nintendo">
+    <meta name="author" content="Kolala">
+    <title>Niche - ACNH Island Gallery</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/gallery/animal-crossing-nh.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/gallery/animal-crossing-nh/scripts/loadContent.js"></script>
+    <script src="/scripts/common.js"></script>
+    <link rel="stylesheet" href="/stylesheets/gallery/mobile-viewer.css">
+  </head>
+  <body>
+    <dialog id="image-viewer" class="image-viewer">
+      <div class="image-container">
+        <p id="image-title"></p>
+        <div>
+          <button type="button" onclick="changeViewedImage('prev')" class="left-arrow" aria-label="Previous photo" >❥</button>
+          <img id="image-viewed" alt="Bathroom" src="/assets/gallery/animal-crossing-nh/bathroom.webp" />
+          <div class="image-description">
+            <p id="image-description"></p>
+          </div>
+          <button type="button" onclick="changeViewedImage('next')" class="right-arrow" aria-label="Next photo" >❥</button>
+        </div>
+        <button type="button" onclick="toggleImageViewer('-1', false)" class="close-button" aria-label="Close photo">X</button>
+      </div>
+    </dialog>
+
+    <div id="gallery-container">
+      <div class="page-title-container">
+        <img
+          id="title"
+          alt="Sprites"
+          src="/assets/gallery/animal-crossing-nh/ui/title.webp"
+          width="400"
+        />
+      </div>
+      <p>
+        A screenshot album of my favorite places on Limbo, my Animal Crossing island.
+        I haven't played since around 2022, and I like the island enough to leave it as it is.
+        This album is my memento of it.
+      </p>
+      <p>
+        Dream address: DA-6102-4564-5274.
+      </p>
+      <div id="gallery"></div>
+    </div>
+
+    <img alt="" src="/assets/gallery/animal-crossing-nh/ui/paper-kite-butterfly.webp" width="50" id="butterfly-back" />
+    <img alt="" src="/assets/gallery/animal-crossing-nh/ui/paper-kite-butterfly.webp" width="70" id="butterfly-middle" />
+    <img alt="" src="/assets/gallery/animal-crossing-nh/ui/agrias-butterfly.webp" width="90" id="butterfly-front" />
+
+    <img alt="" src="/assets/gallery/sprites/ui/bottom-flowers.webp" id="flowers-bottom"/>
+  </body>
+  <script>
+    toggleImageViewer('-1', false);
+    renderGallery();
+    initPage();
+  </script>
+</html>

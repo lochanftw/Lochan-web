@@ -1,0 +1,98 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "Bob",
+        "text": "S'up! You see me going pthhpth?"
+      },
+      {
+        "name": "Bob",
+        "text": "I can move like this because I'm pretty smart and can find my way around this place!"
+      },
+      {
+        "name": "Bob",
+        "text": "I think."
+      },
+      {
+        "name": "Sydney",
+        "text": "I'm pretty sure I saw you doing some weird turns up there."
+      },
+      {
+        "name": "Bob",
+        "text": "Ok ok. Truth is, I can go to any spot in this area, but I have a terrible sense of direction."
+      },
+      {
+        "name": "Bob",
+        "text": "Still! Pretty impressive, isn't it?"
+      },
+      {
+        "name": "Sydney",
+        "text": "Oh for sure! I guess this means that soon everyone will be able to walk around."
+      },
+      {
+        "name": "Bob",
+        "text": "Yep! Or that's what I'm hoping."
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Bob",
+        "text": "You know, I've noticed some gaps in this whole movement thing."
+      },
+      {
+        "name": "Bob",
+        "text": "For some reason, I can't dodge things when I'm walking up. Only when walking down."
+      },
+      {
+        "name": "Sydney",
+        "text": "Huh. That's pretty weird."
+      },
+      {
+        "name": "Bob",
+        "text": "And uncomfortable! It's almost as bad as that one time I sleepwalked against the fridge door instead of opening it!"
+      },
+      {
+        "name": "Bob",
+        "text": "Anyways. Now I just pay Lyman a visit in my way back. For some reason visiting him gives me no problems."
+      },
+      {
+        "name": "Bob",
+        "text": "Oh, also, I can't dodge you either for some reason."
+      },
+      {
+        "name": "Sydney",
+        "text": "What? Why-"
+      },
+      {
+        "name": "Bob",
+        "text": "Outta my way, got places to gooo-!"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Bob",
+        "text": "I'm not so sure if the next thing up will be movement for everyone."
+      },
+      {
+        "name": "Sydney",
+        "text": "Huh? Have you heard any news?"
+      },
+      {
+        "name": "Bob",
+        "text": "Well, apparently the idea of this whole movement thing is to go to random places in the map."
+      },
+      {
+        "name": "Bob",
+        "text": "So I guess deciding random spots instead of circling through the same three would go first."
+      },
+      {
+        "name": "Sydney",
+        "text": "Ah, that makes sense. I guess that'll take time..."
+      }
+    ]
+  }
+]

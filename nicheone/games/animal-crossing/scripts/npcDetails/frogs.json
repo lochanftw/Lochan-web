@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Henry",
+    "species": "frog",
+    "gender": "male",
+    "personality": "smug",
+    "description": "A long, long time ago Henry embarked on a journey to master the martial arts. Unfortunately, he got lost along the way. But maybe the destination's not really the point...",
+    "birthday": "21/09",
+    "theme": "sporty",
+    "catchphrase": "snoozit",
+    "hobbies": ["music", "sports", "blogging"],
+    "comments": []
+  }
+]

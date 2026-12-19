@@ -1,0 +1,64 @@
+@media (max-width: 767px), (max-height: 620px) {
+  #image-viewer {
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    padding: 48px 10px 10px;
+    overflow: auto;
+    align-items: safe center;
+  }
+
+  #image-viewer::backdrop { background: #10152b99; }
+  #image-viewer .image-container { width: 100%; min-width: 0; max-width: none; }
+  #image-viewer .image-container > div:has(#image-viewed),
+  #image-viewer .image-container:has(> #image-viewed) {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    grid-auto-rows: auto;
+    gap: 6px;
+    padding: 0;
+  }
+
+  #image-viewer #image-viewed {
+    grid-area: 1 / 1 / 2 / -1;
+    justify-self: center;
+    min-width: 0;
+    max-width: 100%;
+    max-height: min(65dvh, max(125px, calc(100dvh - 150px)));
+    object-fit: contain;
+  }
+
+  #image-viewer .image-description {
+    position: static;
+    display: block;
+    grid-area: 2 / 2;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #image-viewer :is(.left-arrow, .right-arrow, .close-button) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    font-size: 24px;
+    line-height: 1;
+    color: #fff;
+    background: #16162b;
+    border: 1px solid #ffffffa0;
+    border-radius: 8px;
+  }
+  #image-viewer :is(.left-arrow, .right-arrow) { position: static; }
+  #image-viewer .left-arrow { grid-area: 2 / 1; }
+  #image-viewer .right-arrow { grid-area: 2 / 3; }
+  #image-viewer .close-button { position: fixed; top: 4px; right: 10px; }
+}
+#image-viewer:not([open]) { display: none; }
+

@@ -1,0 +1,118 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "Timmy",
+        "text": "Greetings! Thanks for calling Nook's Cranny!"
+      },
+      {
+        "name": "Sydney",
+        "text": "Hello there! I've heard you're going to open a store, is that true?"
+      },
+      {
+        "name": "Timmy",
+        "text": "It is! We're growing our business to new locations, but until then, we'll start by offering online shopping to our customers."
+      },
+      {
+        "name": "Timmy",
+        "text": "However, we're still coordinating with the mail system for our deliveries."
+      },
+      {
+        "name": "Timmy",
+        "text": "It will take some time to set everything up. Is there anything else I could help you with?"
+      },
+      {
+        "name": "Sydney",
+        "text": "No, thanks! I'll call some other day!"
+      },
+      {
+        "name": "Timmy",
+        "text": "Good to hear! Enjoy your day!"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Timmy",
+        "text": "Greetings! Thanks for calling Nook's Cranny!"
+      },
+      {
+        "name": "Sydney",
+        "text": "Hi again! Is the store open already?"
+      },
+      {
+        "name": "Timmy",
+        "text": "We're still working on our delivery system for shopping and selling items, please be patient."
+      },
+      {
+        "name": "Sydney",
+        "text": "Oh, ok. I hope it opens soon!"
+      },
+      {
+        "name": "Timmy",
+        "text": "We're glad to hear you're so eager to shop with us. We'll make an announcement once everything is set up."
+      },
+      {
+        "name": "Sydney",
+        "text": "Great! I'll call later!"
+      },
+      {
+        "name": "Timmy",
+        "text": "Sure! Enjoy your day!"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Timmy",
+        "text": "Greetings! Thanks for calling Nook's Cranny!"
+      },
+      {
+        "name": "Timmy",
+        "text": "Oh. Is it you again?"
+      },
+      {
+        "name": "Sydney",
+        "text": "Yep! Are you open now?"
+      },
+      {
+        "name": "Timmy",
+        "text": "...not yet. Please be patient. We'll make an announcement once everything is set up."
+      },
+      {
+        "name": "Sydney",
+        "text": "Oh, ok. See you later!"
+      },
+      {
+        "name": "Timmy",
+        "text": "Sure. Enjoy your day."
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Timmy",
+        "text": "Greetings! Thanks for calling Nook's Cranny!"
+      },
+      {
+        "name": "Timmy",
+        "text": "We apologize for the inconvenience but we're unable to take your call at the moment."
+      },
+      {
+        "name": "Timmy",
+        "text": "Please, leave your message after the tone."
+      },
+      {
+        "name": "Timmy",
+        "text": "*beep*"
+      },
+      {
+        "name": "Sydney",
+        "text": "Wait. They hung up right after the tone. I guess they're not open yet."
+      }
+    ]
+  }
+]

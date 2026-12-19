@@ -1,0 +1,38 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "Blathers",
+        "text": "Hoo! Good day, Sydney! Blathers speaking, curator of the Museum."
+      },
+      {
+        "name": "Sydney",
+        "text": "Hi Blathers! How are the museum exhibits coming along?"
+      },
+      {
+        "name": "Blathers",
+        "text": "Splendidly, thank you! Though our botanical wing could always use more local flowers and produce."
+      },
+      {
+        "name": "Blathers",
+        "text": "If you ever gather any specimens while strolling around town, do give me a ring via Donate to Museum!"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "Blathers",
+        "text": "Hoo-hoo! Welcome back to the Museum hotline, Sydney!"
+      },
+      {
+        "name": "Blathers",
+        "text": "I was just polishing the display cases. Fortunately, no bugs wandered in today... *shudder*"
+      },
+      {
+        "name": "Blathers",
+        "text": "Let me know anytime you'd like to donate flowers or fruits for our town archive!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miscellaneous content related to my Pokémon shrine, including Trainer Card, useful links, minigames and more!">
+    <meta name="keywords" content="shrines, pokemon, misc, todo, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Misc.</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/to-do.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/misc/scripts/controls.js?v=area-links"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="header-title">
+        <h1>Miscellaneous</h1>
+      </div>
+    </div>
+    <div id="theme">
+      <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+        <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+      </button>
+      <div id="theme-menu">
+      </div>
+    </div>
+    <div id="content">
+      <div id="pages">
+        <a href="/shrines/monster-catching/pokemon">← Back Home</a>
+      </div>
+      <div id="page-content">
+        <h2>Team Base To-Dos</h2>
+        <p>
+          This is a game that hasn't been published yet, but I'm already developing it. If you've 
+          played Pokémon Ruby/Sapphire/Emerald, you'll know about Secret Bases, which you could 
+          decorate with various pieces of furniture. It's a similar idea, but extended beyond what 
+          was available in those games. I'm just going to share a few ideas I have in mind. If 
+          anything, they'll be useful for my future self... and to get some of the excitement out 
+          of my system haha. They will probably change as I develop the game.
+        </p>
+        <h3>Features</h3>
+        <ul>
+          <li>
+            <p>
+              Allowing the selection of the Team Base shape. This will probably be something bought
+              in the Shop or similar. Possibly a new NPC.
+            </p>
+          </li>
+          <li>
+            <p>
+              Having Team Base expansions (rooms). A bit like Animal Crossing where you buy new
+              pieces and floors connecting to the central one.
+            </p>
+          </li>
+          <li>
+            <p>
+              Adding the option to buy decorations from the Shop. Also, trying to increase the
+              options available by including sprites from different generations, colouring them,
+              etc. And, if they belong to multiple generations, making it clear which one they 
+              belong to so it's easier to have matching sets.
+            </p>
+          </li>
+          <li>
+            <p>
+              Having a demo mode. This allows to experiment with different decor without buying 
+              anything. It's also useful for people that aren't interested in the Berry Garden.
+            </p>
+          </li>
+          <li>
+            <p>
+              Allowing to decorate the Team Base with the items bought. And having the means to
+              manage the items bought.
+            </p>
+          </li>
+          <li>
+            <p>
+              Possibly adding different kinds of shops or new ways to create furniture other
+              than just buying them. Maybe berries for painting them, an NPC that sews
+              plushies (Leavanny?), an NPC that creates paintings (Smeargle?), rewarding them
+              after a mission, etc.
+            </p>
+          </li>
+          <li>
+            <p>
+              Having some sort of music player furniture that allows selecting the music of the
+              Team Base.
+            </p>
+          </li>
+          <li>
+            <p>
+              Shared audio state. This means that, if you activate the audio in one page, it'll
+              remain active as you navigate through pages.
+            </p>
+          </li>
+          <li>
+            <p>
+              Achievements. Stuff related to owning sets of furniture, a certain amount of them,
+              having unlocked rooms, etc. The Achievements will probably be a separate thing 
+              that can be completed from different games.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initMisc();
+  </script>
+</html>

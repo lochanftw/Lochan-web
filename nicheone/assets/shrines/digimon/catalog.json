@@ -1,0 +1,106 @@
+[
+  {
+    "id": "agumon",
+    "name": "Agumon",
+    "level": "Child",
+    "type": "Reptile",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/agumon.png"
+  },
+  {
+    "id": "gabumon",
+    "name": "Gabumon",
+    "level": "Child",
+    "type": "Reptile",
+    "attribute": "Data",
+    "src": "/assets/shrines/digimon/partners/gabumon.png"
+  },
+  {
+    "id": "patamon",
+    "name": "Patamon",
+    "level": "Child",
+    "type": "Mammal",
+    "attribute": "Data",
+    "src": "/assets/shrines/digimon/partners/patamon.png"
+  },
+  {
+    "id": "tentomon",
+    "name": "Tentomon",
+    "level": "Child",
+    "type": "Insect",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/tentomon.png"
+  },
+  {
+    "id": "gomamon",
+    "name": "Gomamon",
+    "level": "Child",
+    "type": "Marine Beast",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/gomamon.png"
+  },
+  {
+    "id": "palmon",
+    "name": "Palmon",
+    "level": "Child",
+    "type": "Plant",
+    "attribute": "Data",
+    "src": "/assets/shrines/digimon/partners/palmon.png"
+  },
+  {
+    "id": "koromon",
+    "name": "Koromon",
+    "level": "Baby II",
+    "type": "Lesser",
+    "attribute": "Data",
+    "src": "/assets/shrines/digimon/partners/koromon.png"
+  },
+  {
+    "id": "tokomon",
+    "name": "Tokomon",
+    "level": "Baby II",
+    "type": "Lesser",
+    "attribute": "Data",
+    "src": "/assets/shrines/digimon/partners/tokomon.png"
+  },
+  {
+    "id": "greymon",
+    "name": "Greymon",
+    "level": "Adult",
+    "type": "Dinosaur",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/greymon.png"
+  },
+  {
+    "id": "garurumon",
+    "name": "Garurumon",
+    "level": "Adult",
+    "type": "Beast",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/garurumon.png"
+  },
+  {
+    "id": "angemon",
+    "name": "Angemon",
+    "level": "Adult",
+    "type": "Angel",
+    "attribute": "Vaccine",
+    "src": "/assets/shrines/digimon/partners/angemon.png"
+  },
+  {
+    "id": "angewomon",
+    "name": "Angewomon",
+    "level": "Perfect",
+    "type": "Angel",
+    "attribute": "Free",
+    "src": "/assets/shrines/digimon/partners/angewomon.png"
+  },
+  {
+    "id": "guilmon",
+    "name": "Guilmon",
+    "level": "Child",
+    "type": "Reptile",
+    "attribute": "Virus",
+    "src": "/assets/shrines/digimon/partners/guilmon.png"
+  }
+]

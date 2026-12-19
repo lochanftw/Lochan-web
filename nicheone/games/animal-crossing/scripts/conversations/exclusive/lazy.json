@@ -1,0 +1,14 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hey {{playerName}}... between you and me, I hid an extra apple behind a tree earlier and forgot which one, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "lazy" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  }
+]

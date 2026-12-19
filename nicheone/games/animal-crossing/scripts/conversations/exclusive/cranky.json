@@ -1,0 +1,142 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You know, I was having trouble fitting in with the other villagers, but talking to you is...acceptable."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Don't tell anyone I said that though! I have to maintain an image!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "npcName",
+        "comparison": "equals",
+        "value": "marlo"
+      },
+      {
+        "condition": "friendshipLevel",
+        "comparison": "equals",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You know what, kid? I've just realized we don't know that much about eachother."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Me? Well, I'm an old man with boring interest I guess. Talking walks, reading books and delving into the mysteries of the past!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Wait, does that sound interesting? Huh."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "npcName",
+        "comparison": "equals",
+        "value": "marlo"
+      },
+      {
+        "condition": "friendshipLevel",
+        "comparison": "equals",
+        "value": 2
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever found giroids? They're one of my favorite things!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Shrouded by mystery, nobody know what they're truly for or why they appear after rainy days!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "If you ever find yourself with too many of them, feel free to give me some! Can't get enough of them!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "npcName",
+        "comparison": "equals",
+        "value": "marlo"
+      },
+      {
+        "condition": "friendshipLevel",
+        "comparison": "equals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You know...I've been hearing some rumours about me going around."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Do people really think I lead an underground organization? Do I look THAT shady?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "All I've ever led was a small company that dug out ancient artifacts."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "...I guess we were underground sometimes, but not in the way people seem to think."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Not that I'm complaining. At my age, those rumours sound way more interesting than anything I might be actually doing."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Unless..."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "npcName",
+        "comparison": "equals",
+        "value": "marlo"
+      },
+      {
+        "condition": "friendshipLevel",
+        "comparison": "equals",
+        "value": 3
+      }
+    ]
+  }
+]

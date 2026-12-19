@@ -1,0 +1,14 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "OMG, {{playerName}}! You're officially my number-one fan club member! Don't tell the others, {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "peppy" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  }
+]

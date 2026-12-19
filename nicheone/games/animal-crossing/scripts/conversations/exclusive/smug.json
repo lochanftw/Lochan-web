@@ -1,0 +1,14 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You know, {{playerName}}, every town needs someone with good taste. Good thing we're both here, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "smug" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  }
+]

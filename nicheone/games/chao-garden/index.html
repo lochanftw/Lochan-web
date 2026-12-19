@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fanmade Chao Garden">
+    <meta name="keywords" content="chao, sonic, garden, tiny, chao garden, game">
+    <meta name="author" content="Kolala">
+    <title>Niche - Chao Garden</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/games/chao-garden.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script type="text/javascript" src="chao-garden.js"></script>
+    <link rel="stylesheet" href="/stylesheets/games/mobile-console.css">
+    <script defer src="/scripts/mobile-console.js"></script>
+  </head>
+  <body>
+    <div id="latest-change-container">
+      <p><b>Interactive Garden</b></p>
+      <p>Tap the garden or use the arrows to move. Tap Pet to care for your Chao.</p>
+    </div>
+    <div id="switch">
+      <img
+        id="switch-frame"
+        alt="Nintendo Switch frame that simulates as if the game was being played on said console."
+        src="/assets/games/switch-frame.png"
+        width="850"
+      />
+      <a id="chao-garden-title" href="/games">
+        <img
+          alt="Link to Games. The image presents a hero and a dark chao on each side of a title that reads 'Games'. Standing atop the title, there's a little sprite of my own custom chao, which I used for the Chao Garden webring."
+          src="/assets/games/chao-garden-title.png"
+          width="300"
+        />
+      </a>
+      <div id="switch-screen">
+        <div id="chao-game" class="game-container">
+          <div id="splash-screen">
+            <button class="menu-button" type="button" onclick="startGame()">Click to Play!</button>
+          </div>
+          <div id="shop">
+            <button id="shop-trigger" title="Shop" onclick="window.ChaoGarden.toggleShop()">
+              <img id="shop-icon" class="right" src="/assets/games/chao-garden-game/ui/arrow_shop_icon.png" />
+            </button>
+            <div id="shop-menu" class="closed"></div>
+          </div>
+          <div id="stats">
+            <button id="stats-trigger" title="Chao Stats" onclick="window.ChaoGarden.toggleStats()">
+              <img id="stats-icon" class="left" src="/assets/games/chao-garden-game/ui/arrow_stats_icon.png" />
+            </button>
+            <div id="stats-menu" class="closed">
+              <div class="stats-border"></div>
+              <div class="stats-content">
+                <div id="stats-name">
+                  <div class="name-row">
+                    <p id="chao-name"></p>
+                    <button id="rename-chao-btn" type="button" title="Rename Chao" onclick="window.ChaoGarden.openRenameModal()">✎</button>
+                  </div>
+                  <div>
+                    <img src="/assets/games/chao-garden-game/ui/chao_icon.png" />
+                    <p id="chao-age"></p>
+                  </div>
+                </div>
+                <div id="stats-data"></div>
+                <div id="stats-actions">
+                  <button id="release-chao-btn" type="button" class="mini-btn hidden" onclick="window.ChaoGarden.releaseChao()">Release Chao</button>
+                </div>
+                <div id="stats-rings">
+                  <div>
+                    <img src="/assets/games/chao-garden-game/ui/ring_icon.png" />
+                    <p>x</p>
+                  </div>
+                  <p id="total-rings"></p>
+                </div>
+              </div>
+              <div class="stats-border"></div>
+            </div>
+          </div>
+          <div id="top-actions">
+            <button id="audio-trigger" class="hud-icon-btn" type="button" title="Toggle Sound" onclick="window.ChaoGarden.toggleAudio()">🔊</button>
+            <button id="help-trigger" class="hud-icon-btn" type="button" title="Guide &amp; Save Data" onclick="window.ChaoGarden.toggleHelpModal(true)">?</button>
+            <button id="rps-trigger" type="button" title="Play GBA Minigames" onclick="window.ChaoGarden.openMinigameMenu()">
+              <img src="/assets/games/chao-garden-game/ui/gba_white_icon.png" alt="Minigames" />
+            </button>
+          </div>
+          <div id="chao-toast" class="hidden"></div>
+          <div id="chao-dialogue-bubble" class="hidden"></div>
+
+          <!-- GBA Minigames Overlay -->
+          <div id="minigame-overlay" class="cg-overlay hidden">
+            <div class="cg-panel">
+              <div class="cg-panel-header">
+                <p id="minigame-title">GBA Minigames</p>
+                <button type="button" class="cg-close-btn" onclick="window.ChaoGarden.closeMinigameMenu()">X</button>
+              </div>
+              <div id="minigame-menu-view" class="cg-view">
+                <p>Play minigames with your Chao to earn Rings!</p>
+                <div class="cg-btn-col">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.startRpsGame()">✊ Rock-Paper-Scissors (+100 Rings)</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.startMemoryGame()">🃏 Memory Chao (+150 Rings)</button>
+                </div>
+              </div>
+              <div id="minigame-rps-view" class="cg-view hidden">
+                <p id="rps-score">You 0 - 0 Chao (Round 1/3)</p>
+                <div id="rps-arena">
+                  <div class="rps-slot">
+                    <p>You</p>
+                    <p id="rps-player-pick" class="rps-pick">❔</p>
+                  </div>
+                  <p class="rps-vs">VS</p>
+                  <div class="rps-slot">
+                    <p id="rps-chao-label">Chao</p>
+                    <p id="rps-chao-pick" class="rps-pick">❔</p>
+                  </div>
+                </div>
+                <p id="rps-result">Pick your move!</p>
+                <div id="rps-controls" class="cg-btn-row">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.playRpsRound('rock')">✊ Rock</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.playRpsRound('paper')">✋ Paper</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.playRpsRound('scissors')">✌️ Scissors</button>
+                </div>
+                <div class="cg-btn-row">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.startRpsGame()">Restart</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.showMinigameSelect()">Back</button>
+                </div>
+              </div>
+              <div id="minigame-memory-view" class="cg-view hidden">
+                <p id="memory-status">Pairs: 0/6 | Moves: 0</p>
+                <div id="memory-grid"></div>
+                <div class="cg-btn-row">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.startMemoryGame()">Restart</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.showMinigameSelect()">Back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rename / Hatch Name Modal -->
+          <div id="name-overlay" class="cg-overlay hidden">
+            <div class="cg-panel cg-panel-sm">
+              <div class="cg-panel-header">
+                <p id="name-modal-title">Name your Chao</p>
+                <button type="button" class="cg-close-btn" onclick="window.ChaoGarden.closeNameModal()">X</button>
+              </div>
+              <div class="cg-view">
+                <input id="chao-name-input" type="text" maxlength="12" placeholder="Cheese" />
+                <div class="cg-btn-row">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.confirmNameModal()">Save</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.closeNameModal()">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guide & Save Data Modal -->
+          <div id="help-overlay" class="cg-overlay hidden">
+            <div class="cg-panel">
+              <div class="cg-panel-header">
+                <p>Chao Garden Guide &amp; Save</p>
+                <button type="button" class="cg-close-btn" onclick="window.ChaoGarden.toggleHelpModal(false)">X</button>
+              </div>
+              <div class="cg-view cg-help-list">
+                <p>• Click Chao to pet (+Mood). Buy fruit to feed (+Stats).</p>
+                <p>• Drag toys/eggs in the garden; drop toys on Chao or click them to play.</p>
+                <p>• Click bought eggs 3 times to hatch &amp; name a new Chao.</p>
+                <p>• Click weeds to pull them (+5 Rings). Play GBA minigames for Rings!</p>
+                <p>• Raise total stat levels to 5+ to evolve into an Adult Chao.</p>
+                <div class="cg-btn-row">
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.exportSave()">Export Save</button>
+                  <button type="button" class="cg-btn" onclick="document.getElementById('import-save-input').click()">Import Save</button>
+                  <button type="button" class="cg-btn" onclick="window.ChaoGarden.resetSave()">Reset</button>
+                  <input id="import-save-input" type="file" accept=".json" class="hidden" onchange="window.ChaoGarden.importSave(event)" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <canvas id="canvas-0" width="512" height="320"></canvas>
+          <canvas
+            id="canvas-1"
+            width="512"
+            height="320"
+          ></canvas>
+          <div id="cg-touch-controls" aria-label="Chao movement and pet controls">
+            <div class="cg-dpad">
+              <button type="button" class="cg-pad-btn cg-pad-up" onpointerdown="window.ChaoGarden.setVirtualKey('arrowup',true)" onpointerup="window.ChaoGarden.setVirtualKey('arrowup',false)" onpointerleave="window.ChaoGarden.setVirtualKey('arrowup',false)" aria-label="Move up">▲</button>
+              <button type="button" class="cg-pad-btn cg-pad-left" onpointerdown="window.ChaoGarden.setVirtualKey('arrowleft',true)" onpointerup="window.ChaoGarden.setVirtualKey('arrowleft',false)" onpointerleave="window.ChaoGarden.setVirtualKey('arrowleft',false)" aria-label="Move left">◀</button>
+              <button type="button" class="cg-pad-btn cg-pad-right" onpointerdown="window.ChaoGarden.setVirtualKey('arrowright',true)" onpointerup="window.ChaoGarden.setVirtualKey('arrowright',false)" onpointerleave="window.ChaoGarden.setVirtualKey('arrowright',false)" aria-label="Move right">▶</button>
+              <button type="button" class="cg-pad-btn cg-pad-down" onpointerdown="window.ChaoGarden.setVirtualKey('arrowdown',true)" onpointerup="window.ChaoGarden.setVirtualKey('arrowdown',false)" onpointerleave="window.ChaoGarden.setVirtualKey('arrowdown',false)" aria-label="Move down">▼</button>
+            </div>
+            <button type="button" class="cg-pet-fab" onclick="window.ChaoGarden.triggerPetChao()" title="Pet Chao (Space)">♥ Pet</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img
+      id="chao-chat"
+      alt="A normal chao, smiling happily, stands at the bottom-left corner. He is positioned in a way that the nearby text bubble comes from them, simulating that they're speaking."
+      src="/assets/games/chao-chat.png"
+      width="120"
+    />
+
+    <script>
+      function startGame () {
+        const splashScreen = document.getElementById('splash-screen');
+        splashScreen.style.display = 'none';
+        window.ChaoGarden.playMusic();
+      }
+      window.ChaoGarden.initGame();
+    </script>
+  </body>
+  <script>
+    initPage();
+  </script>
+</html>

@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Bob",
+    "species": "cat",
+    "gender": "male",
+    "personality": "lazy",
+    "description": "Bob is an easygoing kind of guy. He doesn't worry too much about what he does or says, which doesn't always end well.",
+    "birthday": "01/01",
+    "theme": "hip",
+    "catchphrase": "pthhpth",
+    "hobbies": ["videogames", "aliens", "comics"],
+    "comments": []
+  },
+  {
+    "name": "Kiki",
+    "species": "cat",
+    "gender": "female",
+    "personality": "normal",
+    "description": "Bad things have a habit of happening to Kiki. Maybe black cats can jinx themselves.",
+    "birthday": "08/10",
+    "theme": "harmonious",
+    "catchphrase": "kitty cat",
+    "hobbies": ["reading", "esoteric", "walking"],
+    "comments": []
+  },
+  {
+    "name": "Mitzi",
+    "species": "cat",
+    "gender": "female",
+    "personality": "normal",
+    "description": "Everybody knows Mitzi! Many an awkward meeting between two strangers has turned delightful at the mere mention of her name.",
+    "birthday": "25/09",
+    "theme": "rustic",
+    "catchphrase": "mew",
+    "hobbies": ["nature", "reading", "art"],
+    "comments": [
+      "If I keep telling myself I love the bugs on this island, maybe one day I'll believe it."
+    ]
+  }
+]

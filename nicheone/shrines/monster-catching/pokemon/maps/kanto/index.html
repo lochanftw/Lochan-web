@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shrine dedicated to Pokémon">
+    <meta name="keywords" content="shrines, pokemon, pokemon maps, kanto, interactive map, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/maps/kanto.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/locations.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/scripts/controls.js"></script>
+  </head>
+  <body>
+    <div class="content">
+      <div class="left-column">
+        <div>
+          <div class="title">
+            <h1>Kanto</h1>
+            <p>
+              The classic industrial and urban starting point of the franchise with the original 
+              151 Pokémon.
+            </p>
+          </div>
+          <div class="horizontal-divider"></div>
+          <div class="modes">
+            <p>What do you want to do?</p>
+            <button id="tourism-mode" class="mode active" onclick="onChangeModeClick('tourism')">
+              <span class="mode-decor"><p>»</p></span>
+              <p class="mode-name">Tourism</p>
+            </button>
+            <button id="catchemall-mode" class="mode" onclick="onChangeModeClick('catchemall')">
+              <span class="mode-decor"><p>»</p></span>
+              <p class="mode-name">Catch 'Em All!</p>
+            </button>
+          </div>
+        </div>
+        <a href="/shrines/monster-catching/pokemon/maps" class="back-button">← Return to Maps</a>
+      </div>
+      <div class="central-column">
+        <div id="map-container" class="map-container">
+          <button title="Music" id="play-music-btn" onclick="playStopMusic()">
+            <div>
+              <span id="play-music-text">Play</span>
+              <img id="play-music-icon" alt="" src="/assets/shrines/pokemon/ui/chatot-stop.png" />
+            </div>
+          </button>
+          <img id="map-img" class="map" width="384" alt="" src="/assets/shrines/pokemon/kanto/map.png" />
+        </div>
+        <div class="map-page-switcher">
+          <button title="Previous map" class="map-selection-btn prev" onclick="onChangeSelectedMap('prev')">
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+              </svg>
+            </span>
+          </button>
+          <button title="Next map" class="map-selection-btn next" onclick="onChangeSelectedMap('next')">
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+        <label class="map-location-select">Map location
+          <select id="map-location-picker" onchange="if (this.value) showLocationData(this.value)"></select>
+        </label>
+        <div class="hovered-location-data">
+          <p id="hovered-name"></p>
+          <p id="hovered-description"></p>
+        </div>
+      </div>
+      <div class="right-column">
+        <div id="modetip-content" class="mode-content active">
+          <p>Welcome to my Kanto map!</p>
+          <p>
+            Click on any location to see its data. I'm still adding them, so please be patient if
+            something is not available yet.
+          </p>
+        </div>
+        <div id="tourism-content" class="mode-content">
+          <div class="tourism-location-overview">
+            <div class="tourism-location-image-container">
+              <button id="tourism-prev-btn" title="Previous place" class="location-image-button prev" onclick="onTourismLocationChangeClick('prev')">
+                <span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                    <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                  </svg>
+                </span>
+              </button>
+              <img id="tourism-location-image" alt="" width="320" src="/assets/shrines/pokemon/kanto/locations/pallet_town.png" />
+              <button id="tourism-next-btn" title="Next place" class="location-image-button next" onclick="onTourismLocationChangeClick('next')">
+                <span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                    <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <div class="tourism-location-image-caption">
+              <h2 id="tourism-location-name"></h2>
+              <p id="tourism-location-description"></p>
+            </div>
+          </div>
+          <div class="tourism-location-notes-container">
+            <div id="tourism-location-notes">
+              <p class="notes-tag">Notes:</p>
+            </div>
+          </div>
+        </div>
+        <div id="catchemall-content" class="mode-content">
+          <div class="catchemall-location-image-container">
+            <div id="encounter-sprite" class="encounter-sprite"></div>
+            <span id="encounter-owned" class="encounter-owned" title="Already in a Friend Area">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-patch-check-fill" viewBox="0 0 16 16">
+                <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"/>
+              </svg>
+            </span>
+            <img id="catchemall-location-image" alt="" width="320" src="/assets/shrines/pokemon/kanto/locations/route_1.png" />
+          </div>
+          <div class="catchemall-location-overview">
+            <h2 id="catchemall-location-name"></h2>
+            <div class="tabs">
+              <button id="actions-tab" class="tab" onclick="onCatchemallTabClicked('actions')">Actions</button>
+              <button id="encounters-tab" class="tab" onclick="onCatchemallTabClicked('encounters')">Encounters</button>
+            </div>
+          </div>
+          <div class="tab-content">
+            <div id="catchemall-check" class="actions-details">
+              <p id="areas-intro"></p>
+              <div id="areas" class="areas"></div>
+            </div>
+            <div id="catchemall-actions" class="actions-details">
+              <p>What would you like to do?</p>
+              <div class="actions">
+                <button id="look-action" class="action" onclick="onCatchemallActionClicked('look')">Look around</button>
+                <!-- <button id="berry-action" class="action" onclick="onCatchemallActionClicked('berry')">Leave berry</button> -->
+              </div>
+            </div>
+            <div id="catchemall-berry" class="actions-details">
+              <p>What berry would you like to leave? You will not recover it.</p>
+              <div id="leave-berry-list" class="berry-list"></div>
+            </div>
+            <div id="catchemall-berry-result" class="actions-details">
+              <p id="berry-result-text"></p>
+              <div id="berry-result-actions" class="berry-result-actions">
+                <button id="berry-result-ok" class="berry-result-action" onclick="onResetAfterAction()">Ok</button>
+              </div>
+            </div>
+            <div id="catchemall-look" class="actions-details">
+              <p id="look-intro"></p>
+            </div>
+            <div id="catchemall-encounter-actions" class="actions-details">
+              <p id="encounter-actions-text"></p>
+              <div id="encounter-actions" class="encounter-actions">
+                <button id="berry-encounter-action" class="encounter-action" onclick="onEncounterActionClicked('berry')">Give berry</button>
+                <button id="leave-encounter-action" class="encounter-action" onclick="onEncounterActionClicked('leave')">Leave</button>
+              </div>
+            </div>
+            <div id="catchemall-encounter-berry" class="actions-details">
+              <p id="catchemall-encounter-berry-text"></p>
+              <div id="encounter-berry-list" class="berry-list"></div>
+            </div>
+            <div id="catchemall-encounter-result" class="actions-details">
+              <p id="encounter-result-text"></p>
+              <div id="encounter-result-actions" class="encounter-result-actions">
+                <button id="encounter-result-ok" class="encounter-result-action" onclick="onResetAfterAction()">Great!</button>
+              </div>
+            </div>
+            <div id="catchemall-leave" class="actions-details">
+              <p>Are you sure you want to leave?</p>
+              <div id="leave-actions" class="leave-actions">
+                <button id="yes-leave-action" class="leave-action" onclick="onEncounterLeaveAction(true)">Yes</button>
+                <button id="no-leave-action" class="leave-action" onclick="onEncounterLeaveAction(false)">No</button>
+              </div>
+            </div>
+            <div id="catchemall-leave-result" class="actions-details">
+              <p id="leave-result-text"></p>
+              <div id="leave-result-actions" class="leave-result-actions">
+                <button id="leave-result-ok" class="leave-result-action" onclick="onResetAfterAction()">Ok</button>
+              </div>
+            </div>
+            <div id="catchemall-encounters" class="encounter-details"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img id="region-background" alt="" src="/assets/shrines/pokemon/maps/kanto-map.webp" />
+  </body>
+  <script>
+    const REGIONAL_MAPS = ['map', 'map-isles-1_3', 'map-isles-4_5', 'map-isles-6_7'];
+    selectedRegion = 'kanto';
+    selectedMapIndex = 0;
+    encounteredPokemon = 'pidgey';
+    availablePokemon = KANTO_POKEMON;
+    initPage();
+    initMap();
+  </script>
+</html>

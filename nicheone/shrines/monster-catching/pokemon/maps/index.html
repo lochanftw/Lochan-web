@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shrine dedicated to Pokémon">
+    <meta name="keywords" content="shrines, pokemon, pokemon maps, kanto hoenn, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/maps/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/scripts/controls.js"></script>
+  </head>
+  <body>
+    <div class="content">
+      <div class="title">
+        <h1>Maps</h1>
+      </div>
+      <p class="intro">
+        Welcome, dear traveller!
+      </p>
+      <p class="intro">
+        Eager to discover the world of Pokémon? Or just taking a trip down memory lane? Either way, 
+        you're in the right place. I'm creating these maps for others to explore the routes and main 
+        locations of various regions. They're focused on the things I liked the most, but I've tried 
+        to also share factual information about them. Enjoy!
+      </p>
+      <div class="regions">
+        <a id="kanto" class="region" href="kanto/" onmouseenter="onRegionLinkHoverEffect('kanto', true)" onmouseleave="onRegionLinkHoverEffect('kanto', false)">
+          <div>
+            <p class="region-name">Kanto</p>
+          </div>
+        </a>
+        <a id="hoenn" class="region" href="hoenn/" onmouseenter="onRegionLinkHoverEffect('hoenn', true)" onmouseleave="onRegionLinkHoverEffect('hoenn', false)">
+          <div>
+            <p class="region-name">Hoenn</p>
+          </div>
+        </a>
+      </div>
+      <div class="links">
+        <a href="/shrines/monster-catching/pokemon">Home</a>
+        <a href="/shrines/monster-catching/pokemon/berry-garden">Berry Garden</a>
+        <a href="/shrines/monster-catching/pokemon/friend-areas">Friend Areas</a>
+        <a href="/shrines/monster-catching/pokemon/team-base">Team Base</a>
+      </div>
+    </div>
+    <img id="default-background" alt="" src="/assets/shrines/pokemon/maps/camp-map.webp" />
+    <img id="region-background" alt="" src="/assets/shrines/pokemon/maps/kanto-map.webp" />
+  </body>
+  <script>
+    initPage();
+  </script>
+</html>

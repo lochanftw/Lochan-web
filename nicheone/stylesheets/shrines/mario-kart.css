@@ -1,0 +1,159 @@
+@keyframes mkFloat {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -8px, 0); }
+}
+
+@keyframes mkPrism {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+body.shrine-universe.mk-page {
+  --shrine-accent: #FF1E56;
+  --shrine-accent-2: #FACC15;
+  --shrine-bg-top: #101948;
+  --shrine-bg-bottom: #060919;
+  --shrine-card: rgba(15, 22, 52, 0.94);
+}
+
+.mk-rainbow-rail {
+  height: 7px;
+  width: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff1e56, #facc15, #4ade80, #38bdf8, #a855f7, #ff1e56);
+}
+
+.mk-checkered-bar {
+  height: 12px;
+  width: 100%;
+  border-radius: 99px;
+  opacity: 0.85;
+  background-image: conic-gradient(#fff 90deg, #0D0E12 90deg 180deg, #fff 180deg 270deg, #0D0E12 270deg);
+  background-size: 16px 16px;
+}
+
+/* Machined Paddock Bento */
+.mk-paddock-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 22px;
+  align-items: start;
+
+  @media screen and (max-width: 860px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mk-bezel-shell {
+  padding: 6px;
+  border-radius: 26px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03));
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.mk-bezel-core {
+  background: radial-gradient(circle at 50% 24%, rgba(56, 189, 248, 0.22), rgba(9, 13, 34, 0.96) 72%);
+  border-radius: 20px;
+  padding: 24px 22px;
+  color: #F8FAFC;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.mk-stage-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.mk-stage-img {
+  height: 185px;
+  width: auto;
+  max-width: 90%;
+  object-fit: contain;
+  animation: mkFloat 3.4s ease-in-out infinite;
+}
+
+.mk-racer-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 10px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  color: #F8FAFC;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 200ms var(--ease-expo), border-color 180ms var(--ease-expo), background-color 180ms var(--ease-expo);
+}
+
+.mk-racer-tile:hover {
+  transform: translate3d(0, -4px, 0);
+  background: rgba(255, 255, 255, 0.11);
+  border-color: var(--shrine-accent-2);
+}
+
+.mk-racer-tile.selected {
+  background: rgba(255, 30, 86, 0.22);
+  border-color: var(--shrine-accent-2);
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.35);
+}
+
+.mk-racer-tile img {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+}
+
+.mk-bezel-core .shrine-panel-head {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.mk-bezel-core .shrine-panel-head h2,
+.mk-bezel-core .roster-name {
+  color: #FFFFFF;
+}
+
+.mk-bezel-core .roster-meta {
+  color: rgba(226, 232, 240, 0.78);
+}
+
+.mk-bezel-core .stat-row {
+  color: #E2E8F0;
+}
+
+.mk-bezel-core .stat-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.mk-bezel-core .stat-fill {
+  background: linear-gradient(90deg, #ff1e56, #facc15, #38bdf8);
+}
+
+.mk-item-cube {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 26px 20px;
+  border-radius: 22px;
+  background: radial-gradient(circle at 50% 30%, rgba(250, 204, 21, 0.25), rgba(15, 23, 62, 0.92));
+  border: 2px solid var(--shrine-accent-2);
+}
+
+.mk-cup-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+

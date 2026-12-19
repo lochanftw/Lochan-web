@@ -1,0 +1,82 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Leaving already? I get it. I'm also in a rush to have lunch at this time of the day. Bye!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["noon", "evening"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "*yawn* ...alright, see ya after a good nap {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["early morning", "morning", "noon", "afternoon", "evening", "early night", "night", "late night"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Aww, leaving so soon? Oh well, I hope we can play sometime later {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["early morning", "morning", "noon", "afternoon", "evening", "early night", "night", "late night"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Yeeeeeah, it's kind of late. We should both go to bed."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["night", "late night"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  }
+]

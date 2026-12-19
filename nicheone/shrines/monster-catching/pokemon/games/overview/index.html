@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Memories about the Pokémon games I've played">
+    <meta name="keywords" content="shrines, pokemon, games, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Games</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/games/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/games/overview.css?v=game-links" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/games/scripts/controls.js?v=game-links"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="header-title">
+        <h1>Games</h1>
+      </div>
+    </div>
+    <div id="theme">
+      <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+        <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+      </button>
+      <div id="theme-menu">
+      </div>
+    </div>
+    <div id="content">
+      <div id="pages">
+        <a href="/shrines/monster-catching/pokemon/">← Back Home</a>
+      </div>
+      <div id="page-content">
+        <h2 id="overview" tabindex="-1">Overview</h2>
+        <p>
+          Pokémon has accompanied me since I was 6. My first game was Pokémon Yellow. I guess my parents 
+          bought it because they saw I liked the anime, so they chose the one that had Pikachu on the 
+          box art. I was so young that I often didn't understand what I had to do, so they had to help 
+          me. But even then, I loved it.
+        </p>
+        <p>
+          Seeing that, they kept buying me Pokémon games. Sometimes they were the latest releases, while 
+          other times they were second-hand games from previous generations. To be honest, I was happy 
+          to get as many as possible because that way I could complete the Pokédex. It was also a great 
+          way of replaying the "same game" without having to delete my save from my main game of each 
+          generation.
+        </p>
+        <p>
+          The last games they bought for me were some of the Nintendo DS releases: Pokémon Diamond, 
+          Pokémon Mystery Dungeon: Blue Rescue Team, Pokémon Ranger and Pokémon Dash. To me, that was a 
+          golden age, as the franchise explored many different ways of presenting the same world. But 
+          it was also my last one, given that my parents decided I was too old for that. Too old for 
+          playing games, but not old enough to have my own money to keep buying them. That age.
+        </p>
+        <p>
+          Regardless, my sister, who knew I still liked gaming, bought me a flash cartridge so I could 
+          play them. Is it bad? Maybe. But it also kept my love for the franchise alive and well, besides 
+          getting me hooked on many others (Animal Crossing, Zelda, etc.). So, as soon as I started 
+          earning my own money, I went back to buying Pokémon games, starting with Pokémon X. And I 
+          still do.
+        </p>
+        <p>
+          Lately, I haven't been following the latest news as closely. In part because it feels like 
+          they don't put as much love into the games as they used to. It's not that they've changed or 
+          that the graphics aren't realistic. It's about the final result feeling janky or not adding 
+          many new mechanics. I still like playing them, but now I pick them more carefully. That said, 
+          I'd love to play PokéPark. If I ever buy a Switch 2, it'll probably be because of it.
+        </p>
+        <p>
+          With so many years of playing Pokémon and so many opportunities to try different games, I 
+          have a pretty long list I could write about. Instead, I'll dedicate separate pages to the 
+          specific installments that are special to me.
+        </p>
+        <p>
+          These lists collect the other main-series games and spin-offs I've played.
+        </p>
+        <h3>Main Series</h3>
+        <ul>
+          <li>Pokémon Blue.</li>
+          <li id="pokemon-yellow" tabindex="-1">Pokémon Yellow.</li>
+          <li>Pokémon Gold/Silver.</li>
+          <li id="pokemon-crystal" tabindex="-1">Pokémon Crystal.</li>
+          <li id="pokemon-ruby" tabindex="-1">Pokémon Ruby.</li>
+          <li>Pokémon Emerald.</li>
+          <li>Pokémon FireRed.</li>
+          <li>Pokémon HeartGold.</li>
+          <li>Pokémon Diamond.</li>
+          <li>Pokémon Platinum.</li>
+          <li>Pokémon Black.</li>
+          <li>Pokémon X.</li>
+          <li>Pokémon Moon.</li>
+          <li>Pokémon Alpha Sapphire.</li>
+          <li>Pokémon Let's Go Eevee.</li>
+          <li>Pokémon Sword.</li>
+          <li>Pokémon Violet.</li>
+        </ul>
+        <h3>Spin-offs</h3>
+        <ul>
+          <li>Pokémon Snap.</li>
+          <li>Pokémon Pinball.</li>
+          <li>Pokémon Pinball: Ruby & Sapphire.</li>
+          <li>Pokémon Dash.</li>
+          <li>Pokémon Link.</li>
+          <li>Pokémon Conquest.</li>
+          <li id="pmd-blue-rescue-team" tabindex="-1">Pokémon Mystery Dungeon: Blue Rescue Team.</li>
+          <li>Pokémon Mystery Dungeon: Explorers of Time.</li>
+          <li>Pokémon Mystery Dungeon: Explorers of Sky.</li>
+          <li>Pokémon Mystery Dungeon: Gates to Infinity.</li>
+          <li>Pokémon Mystery Dungeon: Rescue Team DX.</li>
+          <li>Pokémon Ranger.</li>
+          <li>Pokémon Ranger: Shadows of Almia.</li>
+          <li>Pokémon Ranger: Guardian Signs.</li>
+          <li>Pokken Tournament.</li>
+          <li>Pokémon GO.</li>
+          <li>Pokémon Café Mix.</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initMisc();
+  </script>
+</html>

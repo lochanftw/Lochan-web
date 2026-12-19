@@ -1,0 +1,557 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever tried to dip fries in ice cream {{catchphrase}}?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Why would I do that? Sounds a bit weird..."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Well, you know, the logic is that if you like fries and you also like ice cream, wouldn't mixing both taste great?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Oh I see, and how did it go?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "You could say it left me with mixed feelings."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I'm surprised you're out here so late!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Isn't it late for you too?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh, you know, it's never too late for a snack {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["night", "late night"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I've recently discovered that I'm what you might call a \"sleepeater\".",
+        "options": [
+          {
+            "label": "Huh?",
+            "conversation": [
+              {
+                "name": "{{playerName}}",
+                "text": "What's that supposed to mean?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Well, I fell asleep on a bench the other day, and when I woke up it had bite marks all over it, {{catchphrase}}."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "So there, sleepeating."
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "..."
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "You're just built different."
+              }
+            ]
+          },
+          {
+            "label": "I get it",
+            "conversation": [
+              {
+                "name": "{{playerName}}",
+                "text": "Oh, sorry to hear."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "You know about it? Aw, it's such a rare condition and nobody gets how tough it is {{catchphrase}}!"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "But I'm staying positive. Think of all the snacks I can get as a full-time eater!"
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "Yep, that's the spirit!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Say, {{playerName}}, what's your favorite summer treat? Mine used to be popsicles, but I had a bad experience with one..."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I wasn't paying attention, and I accidentally ate the stick too. No wonder it was so crunchy!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Huh. Usually people just munch on wrapping papers by accident. This is a new level."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Ah yes, pretty much the same thing, I assure you {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "These days I had been thinking...what if we're all able to fly and it's just that we've never tried?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "This conversation can go terribly wrong."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Huh? What do you mean? I tried it the other day."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Oh. And how did it go?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "No idea. I woke up, so I never got to see the result."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And it's not like I'm going to try it in real life, you know?"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "comics"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Say, {{playerName}}, if you had a superpower, what would it be?",
+        "options": [
+          {
+            "label": "Invisibility",
+            "value": "invisibility",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Super cool! You'd be able to eat all the sweets and no one would ever catch you!"
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "Wouldn't that make me a villain?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Ah, true. But hey, if that's your dream, I won't be judging you."
+              }
+            ]
+          },
+          {
+            "label": "X-ray vision",
+            "value": "x-ray_vision",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Oh, I see, I see. You'd be able to find where you've left your snacks."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "And no sock pairs would go missing on your watch!"
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "That...sounds anticlicmatic."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Huh? Seems great to me {{catchphrase}}!"
+              }
+            ]
+          },
+          {
+            "label": "Flying",
+            "value": "flying",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Oooh...to soar the skies all the way up to the clouds!"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "And then taking a nap in them! Now that's the dream!"
+              },
+              {
+                "name": "{{playerName}}",
+                "text": "That sounds pretty nice, yes. But how about tasting them too?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Even better!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "comics"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you tried fishing before?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "No, I haven't had the chance. What with the lack of water around these parts."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "True. It's a shame that we can't do that yet in here. It was one of my favorite activies in my previous village!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "The best part of it it's that you can just sit there and take a nap while waiting for the fish to bite."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Don't they escape while you sleep?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Most of the time, yes. But you have to focus on the ones you catch!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "fishing"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Aw maaan...I can't wait to get some fishing spots."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Hey, how about we have a competition once that happens?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Sounds interesting! I might surprise you with my skill!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "fishing"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Nothing like a sunny day to take a nap under a tree!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "The sound of the wind is so relaxing...zzz"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Don't you love it when it's rainy and you're in your home, all warm and cozy?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I like to bundle up and fall asleep to the soft drumming of the rain...zzz"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh! I got too into the feeling, my bad."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "There is SO much variety of fruits around these parts. Do you think it'll stay around in the future?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "I doubt it. But I suppose we'll be able to plant them somehow."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I hope so! For now, I'll be saving as much as I can."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh! You know what I've herar? We'll be getting lemons next!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Nice! Not a single yellow fruit around!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I wonder when will we get seasons around here. I'd love making snowmen and running through piles of leaves {{catchphrase}}!"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "You're right. We seem to live in a permanent winter, but with no snow."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Yeeeah, what's the point of that?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Anyways, I've heard that changing the season is easy, but the problem is having nature changing with it."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "As in, having snow on the ground and trees, cherry blossoms...all that stuff."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "We'll have to wait!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "outdoor_activities"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Do you like playing hide-and-seek, {{playerName}}?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I love it, but once I fell asleep while hiding and when I woke up, everyone else had already left..."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Pretty sad, but at least I got a good nap."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "outdoor_activities"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever tried foraging? It's one of the best things to do while in the forest."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Fruits, berries, mushrooms...there is so much to eat if you know where to look!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I love falling asleep while taking a stroll through the forest."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Every time I do, I dream of the best adventures! You should try it sometime, {{playerName}}."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "nature"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "lazy"
+      }
+    ]
+  }
+]

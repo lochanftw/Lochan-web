@@ -1,0 +1,117 @@
+body.shrine-universe.sf-page {
+  --shrine-accent: #DC2626;
+  --shrine-accent-2: #FACC15;
+  --shrine-bg-top: #450A0A;
+  --shrine-bg-bottom: #080406;
+  --shrine-card: rgba(15, 7, 10, 0.94);
+}
+
+.sf-scroll-shell {
+  padding: 6px;
+  border-radius: 26px;
+  background: linear-gradient(145deg, rgba(220, 38, 38, 0.35), rgba(255, 255, 255, 0.05));
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+}
+
+.sf-scroll-core {
+  background: radial-gradient(circle at 72% 24%, rgba(220, 38, 38, 0.18), rgba(10, 5, 8, 0.96) 72%);
+  border-radius: 20px;
+  padding: 24px;
+  color: #F8FAFC;
+  border: 1px solid rgba(220, 38, 38, 0.25);
+}
+
+.sf-scroll-core .shrine-panel-head {
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.sf-scroll-core .shrine-panel-head h2,
+.sf-scroll-core .roster-name {
+  color: #FFFFFF;
+}
+
+.sf-scroll-core .roster-meta {
+  color: rgba(248, 250, 252, 0.72);
+}
+
+.sf-scroll-core .stat-row {
+  color: #F1F5F9;
+}
+
+.sf-scroll-core .stat-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.sf-scroll-core .stat-fill {
+  background: linear-gradient(90deg, #DC2626, #FACC15);
+}
+
+.sf-dojo-canvas {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 680 / 260;
+  border-radius: 18px;
+  border: 2px solid rgba(220, 38, 38, 0.55);
+  background: linear-gradient(180deg, #270710 0%, #520D19 62%, #080406 62%);
+  display: block;
+}
+
+.sf-command-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sf-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  color: #F8FAFC;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 200ms var(--ease-expo), border-color 180ms var(--ease-expo), background-color 180ms var(--ease-expo);
+}
+
+.sf-tile:hover {
+  transform: translate3d(0, -4px, 0);
+  border-color: var(--shrine-accent-2);
+  background: rgba(220, 38, 38, 0.14);
+}
+
+.sf-tile.selected {
+  background: rgba(220, 38, 38, 0.24);
+  border-color: var(--shrine-accent-2);
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.35);
+}
+
+.sf-tile-thumb {
+  width: 100%;
+  height: 112px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sf-tile-thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+

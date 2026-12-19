@@ -1,0 +1,585 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Oh my gosh {{playerName}}! Have you heard!?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's gonna be possible to change our look with new patterns!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Although, you know what? I'm not sure if I want to change mine THAT much."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "After all, my fans love me as I am!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "fashion"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You know what I could use around here? Some shops! Especially for clothes {{catchphrase}}."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's been ages since the last time I got myself something nice."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And I can't possibly give my fans good fashion advice if I'm SO out of the loop!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "fashion"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Nook's Cranny is cool and all, but you know what would be great? Able Sisters!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "People in the city might have lots of stores, but they can't compete with their style!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I'd never change the uniqueness of their outfits with some brand's samey-ness, you know what I mean?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "That's right! I have to shine brighter than ANY star {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "fashion"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hey, {{playerName}}! SURPRISE POP QUIZ!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "What do you think is the cutest fruit around?",
+        "options": [
+          {
+            "label": "Cherries",
+            "value": "cherries",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "YAAAS! Nothing like the cherry on top! And they look great for dress patterns too!"
+              }
+            ]
+          },
+          {
+            "label": "Apples",
+            "value": "apples",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "A true classic! You really know what's up {{catchphrase}}!"
+              }
+            ]
+          },
+          {
+            "label": "Peaches",
+            "value": "peaches",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "So fuzzy, so juicy, SO PINK! Truly the fruit of a princess!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Someday, I'm gonna headline my own concert! It's gonna be GREAT!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "There will be confetti cannons, dancers and a suprise trampoline finale!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Don't worry! You'll be invited with your own extra sparkly VIP pass!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "music"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Rain makes me feel like I'm living in my own music video!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Like, look at me!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I'm definitely walking in slow motion with tears and wind machines and sparkles!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "...except it's just rain. And wind. And ME!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "music"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Did you notice any changes in my skin? Yesterday night I put on a cucumber face mask and today I'm GLOWING!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "You should totally try it {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you ever tried positive affirmations to start your day?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "They're part of my daily morning routine {{catchphrase}}!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "\"You're amazing. You're glowing. You deserve snacks AND success!\""
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And then I eat, like, five cookies. But it's part of the process, trust me!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Anyways, I think everyone should try it!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Sun's out! Time for some free serotonin!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "No, for real! People should try it more."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's part of what makes me such a sparkly diva, can't recommend it enough!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Days like these are great for some tea-and-blankie time, don't you agree?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Even divas like me need to slow down from time to time, and that's fine."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Sometimes I like to take a sip from my teacup while dramatically staring out the window. SO cinematic."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You forgot your umbrella? Oh my gosh, me too!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Usually I'd say \"don't forget to stay hydrated!\", but I guess today that's not going to be a problem for us."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Hey! That's the bright side right there! I truly make everything shine {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Recently I started a \"feel-good\" jar!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Every time something makes me smile, I write it down and pop it in."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Whenever I'm feeling a bit down, I open the jar and check them out. It never fails to make me SHINE again!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Today, I'm going to add \"talking with {{playerName}}\", {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "self_care"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I read my horoscope this morning and it said \"you may find joy in unexpected places\"."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "So naturally, I checked under the couch cushions and guess what I found!?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Lots of glitter and a jellybean! SO LUCKY!!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "esoteric"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I read on a magazine about feng-shui and rearranged my whole house to try it out."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And you know what? It ABSOLUTELY worked!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "My soul feels so hydrated, my energy is flowing and I've bumped three times into the same table! YAAAS!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "esoteric"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Mercury isn't in retrograde right now, but like...I can feel SOMETHING cosmic is off!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I tripped over a pile of clothes in my bedroom and found out the cupcake I left out the fridge had gone bad."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "THAT can't be a coincidence!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "esoteric"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "This morning I shuffled my tarot deck and asked the universe: will today be a good day?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And it went like \"duh, it's YOU, of course it'll be!\""
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "esoteric"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You didn't learn this from me...but I've heard the developer is learning pixel art."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "That's why things have slowed down recently, aparently."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh! That, and some new self-care routines she's trying out. Just a rumor though!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "gossip"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you heard the rumors?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Our next villager is going to be a hamster! I wonder who they'll be!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "gossip"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Some people say gossip is bad, but I say it's storytelling with FLAIR!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "As long as nobody gets sad and someone gets all the love, it's a win-win rumor {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "peppy"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "gossip"
+      }
+    ]
+  }
+]

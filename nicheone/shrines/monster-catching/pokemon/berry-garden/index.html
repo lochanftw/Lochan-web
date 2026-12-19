@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pokémon minigame that simulates a berry garden where you can grow berry trees and collect all types!">
+    <meta name="keywords" content="shrines, pokemon, berry garden, pokemon berries, pokemon fangame, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Berry Garden</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/berry-garden.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/fieldGuides.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/mulches.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/dialogues.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/johto/scripts/pokemon.js"></script>
+    <script src="/shrines/monster-catching/pokemon/maps/hoenn/scripts/pokemon.js"></script>
+    <script src="/shrines/monster-catching/pokemon/friend-areas/area/scripts/pokemon.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/keyboardHandlers.js"></script>
+    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/controls.js"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/berry-garden.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/berry-trees.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/background.jpg">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/shop-background.webp">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/kecleon-green.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/kecleon-purple.png">
+  </head>
+  <body>
+    <div id="content">
+      <div class="game-content">
+        <div id="page-title">
+          <h1>
+            <span class="screw"></span>
+            <span class="screw"></span>
+            <span class="screw"></span>
+            <span class="screw"></span>
+            Berry Garden
+          </h1>
+        </div>
+        <div id="main-container">
+          <div id="berry-garden-container">
+            <button title="Music" id="play-music-btn" onclick="playStopMusic()">
+              <div>
+                <span id="play-music-text">Play</span>
+                <img id="play-music-icon" alt="" src="/assets/shrines/pokemon/ui/chatot-stop.png" />
+              </div>
+            </button>
+            <img id="berry-garden" alt="" src="/assets/shrines/pokemon/berry-garden/berry-garden.png" />
+            <button id="shop-btn" onclick="onActionTriggered('openshopmenu')"></button>
+            <div id="dialogue-container" class="closed">
+              <button id="pokemon-dialogue" class="dialogue closed" role="button">
+                <div class="dialogue-image-container">
+                  <img id="dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
+                </div>
+                <div class="dialogue-text-container">
+                  <div class="conversation-roll">
+                    <p id="pokemon-text" class="conversation-text"></p>
+                  </div>
+                  <span class="arrow"></span>
+                </div>
+              </button>
+              <button id="generic-dialogue" class="dialogue closed" role="button">
+                <div class="dialogue-text-container">
+                  <div class="conversation-roll">
+                    <p id="generic-text" class="conversation-text"></p>
+                  </div>
+                  <span class="arrow"></span>
+                </div>
+              </button>
+              <div id="options-menu" class="options-menu closed">
+                <div id="dialogue-options"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menus-list">
+        <div class="menu-sections">
+          <div class="menu-section">
+            <div id="menus-title">
+              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+              <h2>Menu</h2>
+              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+            </div>
+            <button id="bag-btn" onclick="onActionTriggered('openbag')" class="menu-btn">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Bag
+            </button>
+            <button id="encyclopedia-btn" onclick="onActionTriggered('openencyclopediamenu')" class="menu-btn">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Encyclopedia
+            </button>
+            <button id="field-guide-btn" class="menu-btn" onclick="onActionTriggered('openfieldguidemenu')">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Field Guide
+            </button>
+          </div>
+          <div class="menu-section">
+            <div id="menus-title">
+              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
+              <h2>Travel</h2>
+              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
+            </div>
+            <a id="home-btn" class="menu-btn" href="/shrines/monster-catching/pokemon">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Home
+            </a>
+            <a id="maps-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/maps">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Maps
+            </a>
+            <a id="friend-areas-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/friend-areas">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Friend Areas
+            </a>
+            <a id="team-base-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/team-base">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Team Base
+            </a>
+          </div>
+          <div class="menu-section">
+            <div id="menus-title">
+              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
+              <h2>Data</h2>
+              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
+            </div>
+            <button class="menu-btn" onclick="onActionTriggered('exportsave')">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Export Save
+            </button>
+            <button class="menu-btn">
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              <span class="screw"></span>
+              Import Save
+              <input id="import-input" type="file" title="" onchange="onActionTriggered('importsave')" />
+            </button>
+          </div>
+        </div>
+        <div id="news-container" class="tip-container">
+          <p><b>NEWS</b></p>
+          <p><b>06/12/26:</b> Fixed bug by which the "Evolve" button didn't show when clicking for the first time a Pokémon that could evolve.</p>
+          <p><b>01/12/26:</b> I'm redesigning my site, so the Berry Garden will be on hiatus for a while. For anyone reading: if the "Evolve" button doesn't appear for a Pokémon that can evolve in the Friend Areas, click the Pokémon again. It's a known bug that I'll fix.</p>
+          <p><b>12/11/26:</b> Completed the map of Kanto (Sevii Islands included).</p>
+          <p><b>08/11/26:</b> Fixed bug that broke the helper rendering if it was the last Pokémon caught/evolved.</p>
+          <p><b>29/10/26:</b> Completed the base map of Kanto.</p>
+          <p><b>26/10/26:</b> Improved behaviour when playing with multiple tabs open. Before this change, actions done in one tab could overwrite the data from parallel tabs, causing data to be lost (e.g. losing caught Pokémon). I recommend exporting your save before playing.</p>
+          <p><b>20/10/26:</b> Fixed bug that broke interacting with Zigzagoon.</p>
+          <p><b>18/10/26:</b> It's now possible to evolve by Experience and Friendship. Also, two bugfixes in Maps. Check the dev logs for details.</p>
+          <p><b>17/10/26:</b> Implemented Experience and Friendship points. After this update, they increase every hour for your garden helper Pokémon. If you already had a helper, visit the Friend Areas, dismiss them and take them again as your helper.</p>
+          <p><b>16/10/26:</b> Added this News section. If you see an update here, I recommend exporting your data before playing, just in case it breaks. I test everything, but you never know!</p>
+        </div>
+        <div id="tip-container" class="tip-container">
+          <p><b>TIPS</b></p>
+          <p id="tip-text">
+            This is a browser-based game about growing berries. It can't be installed on your device and requires an internet connection to play. Your saved data will be stored in your browser unless you're using an incognito window.
+          </p>
+          <button class="tip-btn" onclick="onActionTriggered('changetip')">
+            Next tip »
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="field-guide-menu" class="overlay-menu closed">
+      <h1>Field Guide</h1>
+      <div class="field-guide container">
+        <button id="field-guide-close-btn" class="close-btn" onclick="onActionTriggered('closefieldguidemenu')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="scale: 1.5;" fill="currentColor" stroke="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+          </svg>
+        </button>
+        <div class="content">
+          <div class="content-left">
+            <div class="list-container">
+              <div id="guides-list" class="list"></div>
+            </div>
+          </div>
+          <div class="content-right">
+            <div class="guide-image-container">
+              <img id="guide-image" alt="" src="/assets/shrines/pokemon/berry-garden/field-guides/berries.webp" />
+            </div>
+            <div id="guide-info" class="guide-info"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="encyclopedia-menu" class="overlay-menu closed">
+      <h1>Encyclopedia</h1>
+      <div class="encyclopedia container">
+        <button id="encyclopedia-close-btn" class="close-btn" onclick="onActionTriggered('closeencyclopediamenu')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="scale: 1.5;" fill="currentColor" stroke="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+          </svg>
+        </button>
+        <div class="content">
+          <div class="content-left">
+            <div class="list-container">
+              <div id="encyclopedia-berries-list" class="list"></div>
+            </div>
+          </div>
+          <div class="content-right">
+            <div id="overview">
+              <div id="selected-berry-container">
+                <img id="selected-berry-image" alt="" src="/assets/shrines/pokemon/berry-garden/inventory-berries/pecha.webp" />
+              </div>
+              <div id="basic">
+                <div id="berry-name-rarity-container">
+                  <label id="berry-name-text"></label>
+                  <span id="berry-rarity-badge" class="rarity-badge"></span>
+                </div>
+                <div id="berry-description-container">
+                  <p id="berry-description-text"></p>
+                </div>
+              </div>
+            </div>
+            <div id="details" class="bottom-container">
+              <div id="characteristics" class="data-container">
+                <div class="data-content">
+                  <h3>Characteristics</h3>
+                  <div id="flavour-details-container"></div>
+                  <div class="horizontal-divider"></div>
+                  <div id="likedby-container">
+                    <label class="likedby-label" title="Pokémon types that like this berry">Liked by:</label>
+                    <div id="likedby-badges"></div>
+                  </div>
+                </div>
+              </div>
+              <div id="growth" class="data-container">
+                <div class="data-content">
+                  <h3>Growth</h3>
+                  <div id="stages-container"></div>
+                  <div class="horizontal-divider"></div>
+                  <div id="additional-care-container">
+                    <div class="split-care-container">
+                      <div class="care-content">
+                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/water.png" />
+                        <label title="Time before it can be watered again">Water in:</label>
+                        <p id="water-text"></p>
+                      </div>
+                      <div class="vertical-subdivider"></div>
+                      <div class="care-content">
+                        <img id="yield-icon" alt="" width="20" src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+                        <label title="Berries that can be harvested (varies depending on the care received)">Yield:</label>
+                        <p id="yield-text"></p>
+                      </div>
+                    </div>
+                    <div class="horizontal-subdivider"></div>
+                    <div class="split-care-container">
+                      <div class="care-content">
+                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/planted.png" />
+                        <label title="Times this berry has been planted">Planted:</label>
+                        <p id="planted-text"></p>
+                      </div>
+                      <div class="vertical-subdivider"></div>
+                      <div class="care-content">
+                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/harvested.png" />
+                        <label title="Number of berries harvested">Harvested:</label>
+                        <p id="harvested-text"></p>
+                      </div>
+                    </div>
+                    <div class="horizontal-subdivider"></div>
+                    <div class="single-care-container">
+                      <div class="care-content">
+                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/acquisition.png" />
+                        <label title="Ways in which this berry has been obtained">Acquisition:</label>
+                      </div>
+                      <ul id="acquisition-methods"></ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="locked" class="bottom-container closed">
+              <div>
+                <p>Entry data locked.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="shop-menu" class="full-menu closed">
+      <div class="shop container">
+        <div class="entrance">
+          <div class="curtain">
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+            <div class="curtain-piece"></div>
+          </div>
+          <div class="beam left"></div>
+          <div class="beam right"></div>
+          <div class="countertop"></div>
+          <div class="counter"></div>
+          <div class="banner">
+            <h1>Shop</h1>
+            <span class="screw"></span>
+            <span class="screw"></span>
+            <span class="screw"></span>
+            <span class="screw"></span>
+          </div>
+          <div id="shop-options" class="menu">
+            <button id="buy-option" class="option" onclick="onActionTriggered('openbuymenu')">Buy</button>
+            <button id="sell-option" class="option" onclick="onActionTriggered('opensellmenu')">Sell</button>
+            <button id="talk-option" class="option" onclick="onActionTriggered('startdialogue-shop')">Talk</button>
+            <button id="leave-option" class="option" onclick="onActionTriggered('closeshopmenu')">Leave</button>
+          </div>
+          <div class="shopkeepers">
+            <img id="shopkeep-left" class="shopkeep left" alt="" height="200" src="/assets/shrines/pokemon/berry-garden/kecleon-green.png" />
+            <img id="shopkeep-right" class="shopkeep right" alt="" height="200" src="/assets/shrines/pokemon/berry-garden/kecleon-purple.png" />
+          </div>
+          <div id="shop-dialogue-container">
+            <button id="shop-pokemon-dialogue" class="dialogue closed" role="button">
+              <div class="dialogue-image-container">
+                <img id="shop-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
+              </div>
+              <div class="dialogue-text-container">
+                <div class="conversation-roll">
+                  <p id="shop-pokemon-text" class="conversation-text"></p>
+                </div>
+                <span class="arrow"></span>
+              </div>
+            </button>
+            <button id="shop-generic-dialogue" class="dialogue" role="button">
+              <div class="dialogue-text-container">
+                <div class="conversation-roll">
+                  <p id="shop-generic-text" class="conversation-text">Welcome to our shop! How may we help you today?</p>
+                </div>
+                <span class="arrow closed"></span>
+              </div>
+            </button>
+            <div id="shop-options-menu" class="options-menu closed">
+              <div id="shop-dialogue-options" class="dialogue-options"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="buy-sell-menu" class="buy-sell transparent-overlay-menu closed">
+      <h1 id="shop-mode">Buy</h1>
+      <div class="container">
+        <button id="buy-sell-close-btn" class="close-btn" onclick="onActionTriggered('closebuysellmenu')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="scale: 1.5;" fill="currentColor" stroke="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+          </svg>
+        </button>
+        <div class="content">
+          <div class="content-left">
+            <div class="sections desktop">
+              <span class="auxiliary-border"></span>
+              <button id="shop-prev-section" class="section-btn" onclick="onActionTriggered('nextshopsection-buy')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                  <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                </svg>
+              </button>
+              <h2 id="shop-current-section">Berries</h2>
+              <button id="shop-next-section" class="section-btn" onclick="onActionTriggered('prevshopsection-buy')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                  <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+                </svg>
+              </button>
+            </div>
+            <div class="item-image-container">
+              <img id="shop-item-image" class="item-image" alt="" width="100" src="/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
+              <span class="item-shadow"></span>
+            </div>
+          </div>
+          <div class="content-right">
+            <div class="sections mobile">
+              <span class="auxiliary-border"></span>
+              <button id="shop-prev-section-mobile" class="section-btn" onclick="onActionTriggered('nextshopsection-buy')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                  <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                </svg>
+              </button>
+              <h2 id="shop-current-section-mobile">Berries</h2>
+              <button id="shop-next-section-mobile" class="section-btn" onclick="onActionTriggered('prevshopsection-buy')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                  <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+                </svg>
+              </button>
+            </div>
+            <div id="items-list-container">
+              <div id="shop-berries-list" class="items-list"></div>
+              <div id="shop-mulches-list" class="items-list closed"></div>
+              <div id="shop-friendareas-list" class="items-list closed"></div>
+            </div>
+          </div>
+        </div>
+        <div class="content-bottom">
+          <div class="bag-status-container">
+            <div class="status">
+              <label>Money:</label>
+              <p id="shop-inventory-money"></p>
+            </div>
+            <div class="status">
+              <label>In bag:</label>
+              <p id="shop-inventory-amount"></p>
+            </div>
+          </div>
+          <div id="shop-item-description-container" class="item-description-container">
+            <p id="shop-item-description"></p>
+            <button id="shop-item-description-btn" class="shop-item-description-btn" onclick="onActionTriggered('showfriendareapokemon')">See Pokémon »</button>
+          </div>
+          <button id="transaction-comment" class="dialogue closed">
+            <div class="dialogue-image-container">
+              <img id="transaction-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/kecleon/normal.png" />
+            </div>
+            <div class="dialogue-text-container">
+              <div class="conversation-roll">
+                <p id="transaction-text" class="conversation-text"></p>
+              </div>
+              <span id="transaction-arrow" class="arrow"></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="inventory-menu" class="overlay-menu closed">
+      <h1>Inventory</h1>
+      <div id="inventory-container">
+        <button id="inventory-close-btn" class="close-btn" onclick="onActionTriggered('closeinventorymenu')">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="scale: 1.5;" fill="currentColor" stroke="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+          </svg>
+        </button>
+        <div id="inventory-content">
+          <div id="inventory-content-left">
+            <div class="inventory-sections desktop">
+              <span id="auxiliary-border"></span>
+              <button id="prev-section" class="section-btn" onclick="onActionTriggered('previnventorysection')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                  <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                </svg>
+              </button>
+              <h2 id="current-section" class="current-section">Berries</h2>
+              <button id="next-section" class="section-btn" onclick="onActionTriggered('nextinventorysection')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                  <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+                </svg>
+              </button>
+            </div>
+            <div id="item-image-container">
+              <img id="item-image" class="item-image" alt="" width="100" src="/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
+              <span class="item-shadow"></span>
+            </div>
+          </div>
+          <div id="inventory-content-right">
+            <div class="inventory-sections mobile">
+              <span id="auxiliary-border"></span>
+              <button id="prev-section-mobile" class="section-btn" onclick="onActionTriggered('previnventorysection')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-left" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8.354 1.646a.5.5 0 0 1 0 .708L2.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                  <path fill-rule="evenodd" d="M12.354 1.646a.5.5 0 0 1 0 .708L6.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                </svg>
+              </button>
+              <h2 id="current-section-mobile" class="current-section">Berries</h2>
+              <button id="next-section-mobile" class="section-btn" onclick="onActionTriggered('nextinventorysection')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M3.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L9.293 8 3.646 2.354a.5.5 0 0 1 0-.708"/>
+                  <path fill-rule="evenodd" d="M7.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L13.293 8 7.646 2.354a.5.5 0 0 1 0-.708"/>
+                </svg>
+              </button>
+            </div>
+            <div id="items-list-container">
+              <div id="berries-list" class="items-list"></div>
+              <div id="mulches-list" class="items-list closed"></div>
+            </div>
+          </div>
+        </div>
+        <div id="item-description-container">
+          <p id="item-description"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initBerryGarden();
+  </script>
+</html>

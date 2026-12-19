@@ -1,0 +1,304 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hello, {{playerName}}! Big plans tonight?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["night"]
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What do you need now, hmm?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires" : [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 2
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ah, there's nothing like lying outside with a cool glass of lemonade in your hand... Yes, this is a perfect Saturday... Wait-what day is it?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["morning", "noon", "afternoon"]
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What's going on? {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ahh...I just love the fresh air out here. I feel 10 years younger!",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hmm? Did you need something?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Having fun today? {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Oh, hello, {{playerName}} It's a wonderful day out here, isn't it?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Just recently I went to the beach and found it very inspiring."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I like to think of myself as the ocean- timeless, grand, life-giving."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Don't you dare say \"salty\".",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hmm? Did we have business today? {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You're here to see me? Hah. Of course you are. {{catchphrase}}!",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "snooty"
+      }
+    ]
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Phew! Hot days like this call for eating sno-cones and ice cream all day, don't you think?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Seems like any food in a cone is pretty good when the sun's out..."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Oh! But don't eat too much!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Trust me. You'll get a wicked case of brain freeze and have to lie on the floor for three whole days."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "That's a true story from my life...The worst part was, I was still hot even WITH a frozen brain!"
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      },
+      {
+        "condition": "currentSeason",
+        "comparison": "equals",
+        "value": "summer"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What's that? You'd like me to share the lyrics of my upcoming hits, eh?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I hate to disappoint you, but I've gotta save my creative juices for my next album."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "music"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hey, {{playerName}}, you wouldn't happen to have a music player that I can borrow?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It's not like I've misplaced mine...I just want to try a new one! A cool dude like me doesn't lose things."
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "Riiiight...no, I don't have any."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Aw, shucks. And Nook's Cranny is not open yet. How am I going to listen to the latest K.K. hits now {{catchphrase}}?"
+      },
+      {
+        "name": "{{playerName}}",
+        "text": "You could use yours. You know, that music player you definitely didn't misplace."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Ah...right! I'll do that."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "music"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I'm currently working on my new single, \"Only me\"."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "It'll be one of the greatest hits of all time, I just know it."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Now I only need to come up with the right lyrics and beat."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "music"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Not many people know this, {{playerName}}, but I almost became a professional football player."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "However, as I couldn't decide to which team I should send my application to, they didn't get to meet me."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Sometimes I think how much they've missed and it saddens me."
+      }
+    ],
+    "requires": [
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "sports"
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Have you checked my blog already?",
+        "options": [
+          {
+            "label": "Yes",
+            "value": "yes",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Ah, I see you're a true connoisseur when it comes to quality content {{catchphrase}}!"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "I update it every day. It's hard for my fans when they get no news about me."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "So don't forget to take a look as part of your daily routine."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "...who am I kidding? I know you won't forget."
+              }
+            ]
+          },
+          {
+            "label": "No",
+            "value": "no",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Really? It's ok, not everyone manages to keep up with the latest as much as I do."
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Just put a little more effort next time, okay?"
+              }
+            ]
+          },
+          {
+            "label": "What blog?",
+            "value": "what",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "I...what? How could you not know?"
+              },
+              {
+                "name": "{{npcName}}",
+                "text": "Man, it's impressive how out of the loop some people can be {{catchphrase}}."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      },
+      {
+        "condition": "hobbies",
+        "comparison": "includes",
+        "value": "blogging"
+      }
+    ]
+  }
+]

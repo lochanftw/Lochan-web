@@ -1,0 +1,93 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hey! Working out much? {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "jock"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Yo! What's happening, brosephine?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "jock"
+      },
+      {
+        "condition": "playerGender",
+        "comparison": "includes",
+        "value": ["female", "neutral"]
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Yo! What's happening, bro?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "jock"
+      },
+      {
+        "condition": "playerGender",
+        "comparison": "equals",
+        "value": "male"
+      }
+    ]
+  }
+]

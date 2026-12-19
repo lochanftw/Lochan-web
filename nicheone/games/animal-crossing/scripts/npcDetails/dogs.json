@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Biskit",
+    "species": "dog",
+    "gender": "male",
+    "personality": "lazy",
+    "description": "Biskit always seems to be stuck in a daydream. What he's dreaming about, no one really knows. Probably something of the dessert variety.",
+    "birthday": "13/05",
+    "theme": "hip",
+    "catchphrase": "dawg",
+    "hobbies": ["outdoor_activities", "fishing", "comics"],
+    "comments": []
+  },
+  {
+    "name": "Cookie",
+    "species": "dog",
+    "gender": "female",
+    "personality": "peppy",
+    "description": "The one thing you can say about Cookie is that she is relentlessly cheerful. Even when you're really not in the mood for it.",
+    "birthday": "18/06",
+    "theme": "cute",
+    "catchphrase": "arfer",
+    "hobbies": ["fashion", "gossip", "self_care"],
+    "comments": []
+  }
+]

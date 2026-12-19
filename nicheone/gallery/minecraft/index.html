@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Screenshots from my Minecraft forever world, Limbo.">
+    <meta name="keywords" content="minecraft, screenshots, forever world">
+    <meta name="author" content="Kolala">
+    <title>Niche - Minecraft Gallery</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/gallery/minecraft.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/gallery/minecraft/scripts/loadContent.js"></script>
+    <script src="/scripts/common.js"></script>
+    <link rel="stylesheet" href="/stylesheets/gallery/mobile-viewer.css">
+  </head>
+  <body>
+    <dialog id="image-viewer" class="image-viewer">
+      <div class="image-container">
+        <img id="image-viewed" class="image-viewer-image" alt="Minecraft Gallery" src="/assets/gallery/minecraft/amethyst.webp" width="70%" height="auto" />
+        <div class="image-description">
+          <p id="image-title"></p>
+          <p id="image-description"></p>
+        </div>
+        <button type="button" onclick="toggleImageViewer('-1', false)" class="close-button" aria-label="Close photo">X</button>
+        <button type="button" onclick="changeViewedImage('next')" class="right-arrow" aria-label="Next photo" >❥</button>
+        <button type="button" onclick="changeViewedImage('prev')" class="left-arrow" aria-label="Previous photo" >❥</button>
+      </div>
+    </dialog>
+
+    <div id="gallery-container">
+      <img
+        id="title"
+        alt="Minecraft"
+        src="/assets/gallery/minecraft/ui/title.webp"
+        width="400"
+      />
+      <p>
+        A few months ago a started to play Minecraft again. After what, ten years or so?
+        There's so much new stuff that I barely know how to do anything, so it feels like
+        I'm playing a brand new game. I started a new world called Limbo (my go-to name tbh)
+        and I'm enjoying creating small buildings. Maybe not the fanciest out there, but I like
+        chilling in them and wanted to keep some sort of album of the stuff I've built. Maybe
+        some of it is inspiring for other people too!
+      </p>
+      <p>I'm playing without mods, but I'm using the following shader/texture packs:</p>
+      <ul>
+        <li>Solas Shaders (V2.6)</li>
+        <li>Flower Armour</li>
+        <li>Cinnamoroll Hotbar GUI</li>
+        <li>Jehkoba's Villagers</li>
+        <li>Pop of color</li>
+        <li>Vocallay V2</li>
+      </ul>
+      <p>
+        I think one of them breaks treasure maps, but not sure which one. Also, I'm playing
+        on version 1.21.4. I need to learn how to upgrade one of these days because I really
+        want the latest stuff added haha
+      </p>
+      <div id="gallery"></div>
+    </div>
+
+    <img alt="" src="/assets/gallery/minecraft/ui/phantom.webp" width="50" id="bee-back" />
+    <img alt="" src="/assets/gallery/minecraft/ui/phantom.webp" width="150" id="bee-middle" />
+    <img alt="" src="/assets/gallery/minecraft/ui/phantom.webp" width="250" id="bee-front" />
+
+    <img alt="" src="/assets/gallery/minecraft/ui/jackolantern.png" width="300" id="jackolantern"/>
+    
+    <img alt="" src="/assets/gallery/minecraft/ui/cloud.webp" width="350" id="cloud-front"/>
+    <img alt="" src="/assets/gallery/minecraft/ui/cloud.webp" width="350" id="cloud-back"/>
+  </body>
+  <script>
+    toggleImageViewer('-1', false);
+    renderGallery();
+    initPage();
+  </script>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shrine dedicated to Pokémon">
+    <meta name="keywords" content="shrines, pokemon, secret base, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/team-base.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/team-base/scripts/layouts.js"></script>
+    <script src="/shrines/monster-catching/pokemon/team-base/scripts/decorations.js"></script>
+    <script src="/shrines/monster-catching/pokemon/team-base/scripts/controls.js"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/team-base/secret_base_tiles.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="theme">
+        <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+          <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+        </button>
+        <div id="theme-menu">
+        </div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="preview">
+        <div class="room-details">
+          <h1 id="room-name" class="room-name"></h1>
+          <div id="room-controls" class="room-controls">
+            <div class="room-control">
+              <button onclick="onRemoveDecorationClick()">Remove</button>
+            </div>
+            <div class="room-control">
+              <button onclick="onClearRoomClick()">Clear Room</button>
+            </div>
+          </div>
+        </div>
+        <div id="base-container" class="base-container">
+          <canvas id="team-base-layout" class="team-base-layout"></canvas>
+        </div>
+        <div class="links desktop">
+          <a href="/shrines/monster-catching/pokemon">Home</a>
+          <a href="/shrines/monster-catching/pokemon/berry-garden">Berry Garden</a>
+          <a href="/shrines/monster-catching/pokemon/maps">Maps</a>
+          <a href="/shrines/monster-catching/pokemon/friend-areas">Friend Areas</a>
+        </div>
+      </div>
+      <div class="sidebar">
+        <div class="mode-controls">
+          <div id="edit-control" class="mode-control">
+            <button onclick="onEditClick()">Edit</button>
+          </div>
+          <div id="save-control" class="mode-control">
+            <button onclick="onSaveClick()">Save</button>
+          </div>
+          <div id="cancel-control" class="mode-control">
+            <button onclick="onCancelClick()">Cancel</button>
+          </div>
+        </div>
+        <div id="interaction-controls" class="interaction-controls">
+          <h2>Comment</h2>
+          <p id="interaction-text" class="interaction-text"></p>
+          <div class="button-control">
+            <button onclick="onActionTriggered('close_interaction')">Look away</button>
+          </div>
+        </div>
+        <div id="view-controls" class="view-controls">
+          <p>
+            Welcome to your Team Base!
+          </p>
+          <p>
+            Click the Edit button above to get started. Once you're done decorating your Team
+            Base, click the Save button. If you want to undo your latest changes, click the
+            Cancel button. But be careful as it won't warn you before reverting everything.
+          </p>
+          <p>
+            After editing your room and saving it, you can interact with the items placed by
+            clicking on them.
+          </p>
+          <p>
+            This a web game, so your decoration will be saved in your browser and it will
+            be recovered the next time you visit. It's also a demo: I'll be adding new items
+            and connecting it with other games in the future.
+          </p>
+          <p>
+            If you want to export your saved data, you'll have to use the Export Data function
+            from the Berry Garden.
+          </p>
+        </div>
+        <div id="edit-controls" class="edit-controls">
+          <h2>Controls</h2>
+          <p>
+            Warning! Changing the Layout will remove all your decoration.
+            If you do it by accident, you can click the Cancel button to revert to your previously
+            saved decoration.
+          </p>
+          <div class="select-control">
+            <label for="scale">Scale:</label>
+            <select id="scale" onchange="onScaleChange(this)"></select>
+          </div>
+          <div class="select-control">
+            <label for="layout">Layout:</label>
+            <select id="layout" onchange="onLayoutChange(this)"></select>
+          </div>
+          <div class="select-control">
+            <label for="wall-material">Wall Material:</label>
+            <select id="wall-material" onchange="onWallMaterialChange(this)"></select>
+          </div>
+          <div class="select-control">
+            <label for="floor-material">Floor Material:</label>
+            <select id="floor-material" onchange="onFloorMaterialChange(this)"></select>
+          </div>
+          <div class="separator"></div>
+          <h2>Furniture</h2>
+          <p>
+            Choose a decoration item and click Add to place it in the room. Then, you can drag
+            it to where you want it to be.
+          </p>
+          <div class="select-control">
+            <label for="decoration-type">Decoration type:</label>
+            <select id="decoration-type" onchange="onDecorationTypeChange(this)"></select>
+          </div>
+          <div id="desk-control" class="decoration-control active">
+            <label for="desk-decoration">Item name:</label>
+            <select id="desk-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="chair-control" class="decoration-control">
+            <label for="chair-decoration">Item name:</label>
+            <select id="chair-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="ornament-control" class="decoration-control">
+            <label for="ornament-decoration">Item name:</label>
+            <select id="ornament-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="mat-control" class="decoration-control">
+            <label for="mat-decoration">Item name:</label>
+            <select id="mat-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="poster-control" class="decoration-control">
+            <label for="poster-decoration">Item name:</label>
+            <select id="poster-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="doll-control" class="decoration-control">
+            <label for="doll-decoration">Item name:</label>
+            <select id="doll-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="cushion-control" class="decoration-control">
+            <label for="cushion-decoration">Item name:</label>
+            <select id="cushion-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="plant-control" class="decoration-control">
+            <label for="plant-decoration">Item name:</label>
+            <select id="plant-decoration" onchange="onDecorationChange(this)"></select>
+          </div>
+          <div id="preview-control" class="preview-control">
+            <label>Preview:</label>
+            <div>
+              <div id="decoration-preview" class="decoration-preview"></div>
+            </div>
+          </div>
+          <div class="button-control">
+            <button onclick="onAddDecorationClick()">Add</button>
+          </div>
+        </div>
+        <div class="links mobile">
+          <div class="separator"></div>
+          <a href="/shrines/monster-catching/pokemon">Home</a>
+          <a href="/shrines/monster-catching/pokemon/berry-garden">Berry Garden</a>
+          <a href="/shrines/monster-catching/pokemon/maps">Maps</a>
+          <a href="/shrines/monster-catching/pokemon/friend-areas">Friend Areas</a>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initHome();
+    onInitBase();
+  </script>
+</html>

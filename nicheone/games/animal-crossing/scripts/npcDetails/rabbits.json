@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Dotty",
+    "species": "rabbit",
+    "gender": "female",
+    "personality": "peppy",
+    "description": "She wants to be a star, and she's not particular about what field she makes it big in. Singing, acting, sports-the imaportant thing is that everyone knows her name!",
+    "birthday": "14/03",
+    "theme": "natural",
+    "catchphrase": "wee one",
+    "hobbies": ["fashion", "esoteric", "music"],
+    "comments": []
+  },
+  {
+    "name": "Coco",
+    "species": "rabbit",
+    "gender": "female",
+    "personality": "normal",
+    "description": "She's very zen for a rabbit. There's nothing that jumps out at her as something she wants to change...except for her weird catchphrase. Maybe you can help!",
+    "birthday": "01/03",
+    "theme": "harmonious",
+    "catchphrase": "doyoing",
+    "hobbies": ["gardening", "cooking", "antiquities"],
+    "comments": []
+  }
+]

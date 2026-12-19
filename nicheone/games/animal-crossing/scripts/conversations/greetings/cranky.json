@@ -1,0 +1,611 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Huh, you young'uns now wake up this early? I thought it was just me."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Whatever, you wanted something?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "early_morning"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ah, the cool morning air makes me feel young again."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "And I hate it."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "What's in it for you?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["early_morning", "morning"]
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Got nothing better to do? Cause I certainly do and you won't stop yapping.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 4
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Geez, it's almost as if no one else lived around here!"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Except they do, and you're choosing to pester me again.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 4
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I guess it's a joy to see you again. What do you want?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "lowerOrEquals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I see you never run out of energy. Wish I could say the same about myself.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "lowerOrEquals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You sure are shining today, or something."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Did I say that right? It's not my thing to be this nice, so I hope you appreciate the effort.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "lowerOrEquals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Back again? You sure have plenty of free time.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "lowerOrEquals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Seeing you run around all day reminds me of my younger years. Did you want something?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 1
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "lowerOrEquals",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Lunchtime is coming and I'm already hangry."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Yes, that's right. Hangry. Both hungry and angry."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Got any news?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "noon"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "It's about time to have lunch and I don't know what to eat."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I guess I'll just get whatever, it's all the same."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Did you want to talk to me?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "noon"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ugh, it's already that time of the day when I have to prepare dinner."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Do you ever feel like just eating rocks to avoid the hassle?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Whatever, I do. What did you want?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "evening"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Isn't it a bit late for you to be up, kid?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Me? I'm old enough for it, can't you see? Anyways, let's get to the point of this conversation.",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentDayTime",
+        "comparison": "equals",
+        "value": "late_night"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "It's a nice day we're having today. Not the best I've seen, but not the worst either."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "You wouldn't know, you're just a pup and haven't lived long enough."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Did you want something?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "sunny"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "The best part of rainy days is that everyone gets to suffer them as much as I do."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Except my knees are aching and yours probably aren't."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Got anything to share?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "cranky"
+      },
+      {
+        "condition": "currentWeather",
+        "comparison": "equals",
+        "value": "rain"
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+#page-content img {
+  float: left;
+  margin: 0 20px 20px 0;
+  width: 245px;
+  height: 171px;
+}
+
+#page-content p, #page-content h2 {
+  text-align: justify;
+  padding-bottom: 1rem;
+}
+
+#page-content :target {
+  scroll-margin-top: 24px;
+}
+
+#page-content li:target {
+  background: #fff2b8;
+  color: #21190d;
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Marlo",
+    "species": "hamster",
+    "gender": "male",
+    "personality": "cranky",
+    "description": "Rumor has it that Marlo runs some sort of underground organization. No one knows for sure because everyone is too afraid to ask.",
+    "birthday": "26/06",
+    "theme": "elegant",
+    "catchphrase": "gabeesh",
+    "hobbies": ["reading", "antiquities", "walking"],
+    "comments": []
+  }
+]

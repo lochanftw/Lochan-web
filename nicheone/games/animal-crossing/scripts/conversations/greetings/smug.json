@@ -1,0 +1,254 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "How does a nice bowl of fruit sound for breakfast? {{catchphrase}}, right?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "Great. Let me know when you've got that for me, OK?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "In the meantime, got any news?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "currentDayTime",
+        "comparison": "includes",
+        "value": ["early morning", "morning"]
+      },
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "{{playerName}}! Here for the latest gossip?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What? Do I look lonely or something, {{playerName}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "greaterOrEquals",
+        "value": 2
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "So what's the latest, {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "How's it going, {{playerName}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "What's up, {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Got a question for me, {{catchphrase}}? Shoot!",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Hold up...It's {{playerName}}, right?"
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "I knew it! I should really add \"being awesome at remembering names\" to my résumé, {{catchphrase}}."
+      },
+      {
+        "name": "{{npcName}}",
+        "text": "With that out of the way, got anything for me?",
+        "options": [
+          {
+            "label": "Talk",
+            "value": "talk",
+            "conversation": []
+          },
+          {
+            "label": "Leave",
+            "value": "leave",
+            "conversation": []
+          }
+        ]
+      }
+    ],
+    "requires": [
+      {
+        "condition": "timesSpokenToday",
+        "comparison": "equals",
+        "value": 0
+      },
+      {
+        "condition": "personality",
+        "comparison": "equals",
+        "value": "smug"
+      }
+    ]
+  }
+]

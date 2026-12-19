@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Raised Digimon Partners</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/digimon.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/scripts/showcase.js"></script>
+  </head>
+  <body class="shrine-universe digi-page">
+    <main id="shrine-wrap">
+      <header class="shrine-topbar">
+        <div class="shrine-brand">
+          <img class="shrine-logo-img" src="/assets/shrines/digimon/logo.png" alt="Digimon" />
+          <div class="shrine-title-group">
+            <span class="shrine-eyebrow">DIGIMON ARCHIVE // RAISED PARTNERS</span>
+            <h1>Raised Partners</h1>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="shrine-tab-btn" href="/shrines/virtual-pets/digimon/studio">Open Photobooth ↗</a>
+          <a class="shrine-tab-btn" href="/gallery">← All Galleries</a>
+        </div>
+      </header>
+
+      <section class="digi-shell" id="saved-snaps-wrap" style="display:none;">
+        <div class="digi-core">
+          <div class="shrine-panel-head">
+            <h2>Saved Studio Snapshots</h2>
+            <span class="shrine-pill">From Photobooth</span>
+          </div>
+          <div id="saved-snaps-grid" class="roster-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));"></div>
+        </div>
+      </section>
+
+      <section class="digi-shell">
+        <div class="digi-core">
+          <div class="shrine-panel-head">
+            <h2>Partner Roster &amp; Evolutions</h2>
+            <span class="shrine-pill" id="partner-count-pill">17 Raised</span>
+          </div>
+          <div id="partners-grid" class="roster-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const ROSTER = [
+        { name: 'Koromon', stage: 'Baby II', attr: 'Free', src: '/assets/shrines/digimon/partners/koromon.png' },
+        { name: 'Tokomon', stage: 'Baby II', attr: 'Free', src: '/assets/shrines/digimon/partners/tokomon.png' },
+        { name: 'Agumon', stage: 'Rookie', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/agumon.png' },
+        { name: 'Gabumon', stage: 'Rookie', attr: 'Data', src: '/assets/shrines/digimon/partners/gabumon.png' },
+        { name: 'Patamon', stage: 'Rookie', attr: 'Data', src: '/assets/shrines/digimon/partners/patamon.png' },
+        { name: 'Biyomon', stage: 'Rookie', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/biyomon.png' },
+        { name: 'Tentomon', stage: 'Rookie', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/tentomon.png' },
+        { name: 'Gomamon', stage: 'Rookie', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/gomamon.png' },
+        { name: 'Palmon', stage: 'Rookie', attr: 'Data', src: '/assets/shrines/digimon/partners/palmon.png' },
+        { name: 'Veemon', stage: 'Rookie', attr: 'Free', src: '/assets/shrines/digimon/partners/veemon.png' },
+        { name: 'Guilmon', stage: 'Rookie', attr: 'Virus', src: '/assets/shrines/digimon/partners/guilmon.png' },
+        { name: 'Gatomon', stage: 'Champion', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/tailmon.png' },
+        { name: 'Greymon', stage: 'Champion', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/greymon.png' },
+        { name: 'Garurumon', stage: 'Champion', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/garurumon.png' },
+        { name: 'Angemon', stage: 'Champion', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/angemon.png' },
+        { name: 'Angewomon', stage: 'Ultimate', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/angewomon.png' },
+        { name: 'WarGreymon', stage: 'Mega', attr: 'Vaccine', src: '/assets/shrines/digimon/partners/wargreymon.png' },
+      ];
+
+      function renderPartners () {
+        document.getElementById('partner-count-pill').innerText = `${ROSTER.length} Partners`;
+        const grid = document.getElementById('partners-grid');
+        ROSTER.forEach((p) => {
+          const card = document.createElement('div');
+          card.className = 'digi-tile';
+          card.style.cursor = 'default';
+          card.innerHTML = `
+            <div class="digi-sprite-box"><img src="${p.src}" alt="${p.name}" decoding="async" /></div>
+            <p class="roster-name">${p.name}</p>
+            <p class="roster-meta">${p.stage} · ${p.attr}</p>
+          `;
+          grid.appendChild(card);
+        });
+
+        try {
+          const saved = JSON.parse(localStorage.getItem('digimon-snaps-v1') || '[]');
+          if (saved.length) {
+            document.getElementById('saved-snaps-wrap').style.display = 'block';
+            const sg = document.getElementById('saved-snaps-grid');
+            saved.forEach((s) => {
+              const card = document.createElement('div');
+              card.className = 'digi-tile';
+              card.style.cursor = 'default';
+              card.innerHTML = `<img src="${s.dataUrl}" alt="${s.name}" style="width:100%;border-radius:10px;" /><p class="roster-name">${s.name}</p><span class="shrine-pill">${s.badge}</span>`;
+              sg.appendChild(card);
+            });
+          }
+        } catch {}
+      }
+
+      initPage();
+      renderPartners();
+    </script>
+  </body>
+</html>
+

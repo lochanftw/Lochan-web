@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14101e">
+  <title>Afterimage — Niche Arcade</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="game.css">
+  <link rel="stylesheet" href="/stylesheets/cursor.css">
+  <script defer src="/scripts/common.js"></script>
+  <script type="module" src="game.js"></script>
+</head>
+<body>
+  <main class="arcade">
+    <header class="masthead">
+      <a href="/games/">← Games</a>
+      <div>
+        <h1>Afterimage<span>.</span></h1>
+      </div>
+      <a href="/Home/#cover">Home ↗</a>
+    </header>
+
+    <section class="cabinet" aria-label="Afterimage game">
+      <div class="hud">
+        <div>
+          <strong id="player-name">Akari</strong>
+          <meter id="player-health" aria-label="Player health" max="100" value="100"></meter>
+        </div>
+        <span id="clock" aria-label="Seconds remaining">60</span>
+        <div class="cpu">
+          <strong id="cpu-name">CPU</strong>
+          <meter id="cpu-health" aria-label="CPU health" max="100" value="100"></meter>
+        </div>
+      </div>
+      <div class="screen">
+        <canvas id="arena" width="960" height="440" tabindex="0" aria-label="Afterimage fighting arena" aria-describedby="instructions">Your browser needs Canvas to play.</canvas>
+        <div class="overlay" id="overlay">
+          <p id="match-message" role="status">Choose your fighter</p>
+          <button id="start" type="button">Fight</button>
+        </div>
+      </div>
+      <div class="command-bar">
+        <p id="instructions"><span class="keyboard-instructions">A/D or ←/→ move · W/↑ jump · J strike · K guard · L special · Esc pause</span><span class="touch-instructions">Hold the arrows to move. Tap Strike or Special to attack.</span></p>
+        <button id="pause" type="button" disabled>Pause</button>
+      </div>
+      <div class="controls" aria-label="Game controls">
+        <div>
+          <button type="button" data-input="left" aria-label="Move left">←</button>
+          <button type="button" data-input="right" aria-label="Move right">→</button>
+          <button type="button" data-input="jump" aria-label="Jump">↑</button>
+        </div>
+        <div>
+          <button type="button" data-input="strike">Strike</button>
+          <button type="button" data-input="guard">Guard</button>
+          <button type="button" data-input="special">Special</button>
+        </div>
+      </div>
+    </section>
+
+    <fieldset id="roster" class="roster">
+      <legend>Choose your fighter</legend>
+      <label style="--accent:#ff7898"><input type="radio" name="fighter" value="akari" checked><span><strong>Akari</strong><small>Fast strikes · Ember Bolt</small></span></label>
+      <label style="--accent:#68e4eb"><input type="radio" name="fighter" value="ren"><span><strong>Ren</strong><small>Long reach · Frost Arc</small></span></label>
+      <label style="--accent:#ffd17e"><input type="radio" name="fighter" value="goro"><span><strong>Goro</strong><small>Heavy hits · Shock Ring</small></span></label>
+    </fieldset>
+  </main>
+</body>
+</html>

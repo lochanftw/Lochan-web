@@ -1,0 +1,14 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "You're my #1 training buddy, {{playerName}}! Together we're gonna make this the fittest island ever, {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "jock" },
+      { "condition": "friendshipLevel", "comparison": "greaterOrEquals", "value": 1 }
+    ]
+  }
+]

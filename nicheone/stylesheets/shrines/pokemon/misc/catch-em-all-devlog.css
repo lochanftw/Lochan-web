@@ -1,0 +1,14 @@
+#content img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+#page-content p, #page-content h2, #page-content h3 {
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+#page-content li p {
+  display: inline;
+}

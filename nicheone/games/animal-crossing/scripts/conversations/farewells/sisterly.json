@@ -1,0 +1,13 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Take care out there, {{playerName}}! Catch you later, {{catchphrase}}!"
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "sisterly" }
+    ]
+  }
+]

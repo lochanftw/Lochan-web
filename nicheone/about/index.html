@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page about the author of this site and her cats">
+    <meta name="keywords" content="about, kolala, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - About</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/about.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/about/scripts/loadContent.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+  <body>
+    <div id="content">
+      <div id="page-title-container">
+        <img
+          alt="About"
+          src="/assets/about/about.png"
+          width="200"
+        />
+        <div class="mobile">
+          <button id="sections-button" class="collapsed" type="button" onclick="toggleSections()">Sections</button>
+          <div>
+            <div id="sections-menu-container" class="collapsed">
+              <div>
+                <button type="button" onclick="changeActiveTab('about-me')">Webmaster</button>
+                <button type="button" onclick="changeActiveTab('about-reena')">Reena</button>
+                <button type="button" onclick="changeActiveTab('about-gaudy')">Gaudy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="about-tabs">
+        <button type="button" onclick="changeActiveTab('about-me')">Webmaster</button>
+        <button type="button" onclick="changeActiveTab('about-reena')">Reena</button>
+        <button type="button" onclick="changeActiveTab('about-gaudy')">Gaudy</button>
+      </div>
+      <div id="about-me" class="tab-content">
+        <div class="section">
+          <h2>Current</h2>
+          <button type="button" id="load-garden">
+            <img alt="" width="86" src="/assets/landing/witchy_chao_blue.webp">
+            Load Chao Garden
+            <small>chaogarden.netlify.app</small>
+          </button>
+          <template id="garden-embed">
+            <iframe title="Chao Garden" referrerpolicy="no-referrer"
+              src="https://chaogarden.netlify.app/?site=https://kolala.neocities.org"
+              width="198" height="198" scrolling="no"
+              sandbox="allow-scripts allow-same-origin allow-popups"
+              style="border:none; overflow:hidden;">
+            </iframe>
+          </template>
+          <div id="status-container">
+            <p><b>Mood:</b> Creative<img alt="" src="/assets/common/emojis/laugh.png" height="16" /></p>
+            <p><b>Listening to:</b> Animal Crossing New Horizons OST</p>
+            <p><b>Playing:</b> <a href="https://store.nintendo.com/es-es/tomodachi-life-una-vida-de-ensueo-70010000116664" target="_blank" rel="noopener noreferrer">Tomodachi Life</a> and <a href="https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/Hello-Kitty-Island-Adventure-2720061.html" target="_blank" rel="noopener noreferrer">Hello Kitty Island Adventure</a></p>
+            <p><b>Reading:</b> <a href="https://www.casadellibro.com/libro-pequeno-libro-de-la-naturaleza-dinosaurios/9791388023439/18586743" target="_blank" rel="noopener noreferrer">Pequeño Libro de la Naturaleza - Dinosaurios</a> (Spanish)</p>
+            <p><b>Current Fixation:</b> all my previous hobbies and interests at once (drawing, Japanese, journaling...)</p>
+            <p><b>Latest News! (16/12/26)</b>
+              I was on vacation last week and also took some strong antibiotics (no serious illness, don't worry). So, while I got some stuff done for the
+              site's redesign, it's a bit less than I expected. Still, I managed to migrate the entire Blog section, which contains 18 subpages in total.
+              That was a lot! In the future, I'll review the written content, but that's not really redesign, is it? Anyways, I'm working on the Gallery
+              pages now.They're only 4, but since they contain images, it's probably going to be a bit harder. I might manage to have the whole site ready
+              for New Year (ง •̀_•́)ง
+            </p>
+            <img alt="" title="This is the landing page of the Blog section. It's not too different from my previous screenshot, but there are a lot of subpages within this one" src="/assets/about/redesign.webp" width="100%" />
+          </div>
+        </div>
+        <div class="profile section">
+          <h2>Profile</h2>
+          <div class="column overview">
+            <div>
+              <div class="card">
+                <div class="card-inner">
+                  <div class="card-front">
+                    <div class="foil">
+                      <img width="250" src="/assets/about/acpc_card_front.webp" />
+                    </div>
+                  </div>
+                  <div class="card-back">
+                    <div class="foil">
+                      <img width="250" src="/assets/about/acpc_card_back.webp" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p>^ My AC Pocket Camp QR</p>
+            </div>
+            <div>
+              <div>
+                <h3>Link me & Neocities</h3>
+                <a href="https://neocities.org/site/kolala" target="_blank" rel="noopener noreferrer">
+                  <img alt="Button to link to this site." src="/assets/about/kolala-button.gif" />
+                </a>
+              </div>
+              <div>
+                <h3>Badges</h3>
+                <img title="By me" alt="It's a small clique that reads 'She/Her'" height="15" src="/assets/toys/cliques/she-her-badge.png">
+                <a href="https://dust.kuchiki.net/cliques.php" target="_blank" rel="noopener noreferrer">
+                  <img alt="Link to the creator. The image is a pixel art star inside a button that reads 'Libra'" height="15" src="/assets/toys/cliques/libra-by-dust-kuchiki.gif">
+                </a>
+                <a href="https://dust.kuchiki.net/cliques.php" target="_blank" rel="noopener noreferrer">
+                  <img alt="Link to the creator. The image is a pixel art cat inside a button that reads 'I love cats'" height="16" src="/assets/toys/cliques/cats-by-dust-kuchiki.gif">
+                </a>
+                <a href="https://web.archive.org/web/20120827101340/http://dyke.web.fc2.com:80" target="_blank" rel="noopener noreferrer">
+                  <img alt="Link to the creator. It's a small clique that reads 'LGBT-friendly'" height="15" src="/assets/toys/cliques/lgbt-friendly.gif">
+                </a>
+                <img title="By me. Not sure lol" alt="It's a small clique that reads 'Maybi' with the bisexual flag next to it" height="15" src="/assets/toys/cliques/maybi-badge.png">
+              </div>
+              <div>
+                <h3>ACNH Dream Address</h3>
+                <p><b>DA-6102-4564-5274</b></p>
+                <p>(I think it works even though I no longer have Nintendo Online)</p>
+              </div>
+            </div>
+          </div>
+          <div class="column">
+            <p>
+              Hi there! My name's Kolala and welcome to my site! I'm an actual web dev, but TBH that only means I can code anything fairly easily. On the other hand, design
+              might be my passion but it's certainly not my specialty, so I try to learn from the cool sites that other people have.
+            </p>
+            <p>
+              When I created this place, I didn't have much in mind for it. It was just an attempt to go back to simpler times, when I could just visit creative sites and
+              enjoy the internet without constant rage bait, AI and all that noise.
+            </p>
+            <p>
+              As I started to tinker with it, I decided I wanted to use it as a code and design challenge, so I created some <a href="/games" target="_blank" rel="noopener noreferrer">games</a> and
+              went bananas with the layouts. Now it has evolved into a place where I just drop anything. Eventually I might even post some of my drawings, it's been years
+              since I last did it.
+            </p>
+            <p>
+              I've deleted all my socials except Tumblr, Pinterest and YouTube. And I only use those to keep tabs on very specific artists so this is the only place where
+              I can be reached.
+            </p>
+            <div>
+              <div>
+                <h3>STUFF I ENJOY</h3>
+                <ul>
+                  <li>Walking and taking pics of plants during sunny spring days.</li>
+                  <li>Reading on rainy autumn days with a soft blankie and hot cocoa-milk.</li>
+                  <li>Visiting other people's sites and learning about their interests, OCs, art, etc.</li>
+                  <li>Learning new stuff, mostly by reading (botany, mythology, astronomy, etc.).</li>
+                </ul>
+                <h3>FAV GAME GENRES/TITLES</h3>
+                <ul>
+                  <li>Cute & cozy, mainly Animal Crossing and Stardew Valley.</li>
+                  <li>Monster-taming, with fond memories of Pokémon.</li>
+                  <li>Platforming, with Sonic and Spyro at the top.</li>
+                  <li>Some sandboxes like Minecraft and No Man's Sky.</li>
+                </ul>
+                <h3>FAV SHOWS/MOVIES</h3>
+                <ul>
+                  <li>Cardcaptor Sakura. Never fails to make me feel better.</li>
+                  <li>Nightmare Before Christmas. It's also a family tradition to watch it that day!</li>
+                </ul>
+                <h3>FAV MUSIC GENRES</h3>
+                <ul>
+                  <li>Heavy Metal. I know, weird with this aesthetic but such is life.</li>
+                  <li>Electro Swing. So peppy! Great for drawing too.</li>
+                  <li>OSTs from games. For when I want to play but can't.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tests section">
+          <h2>Random Tests</h2>
+          <div class="column">
+            <a title="I am Peaches, the normal horse villager, neighbor!" href="https://dog-house.neocities.org/quiz/ac/villager_quiz" target="_blank" rel="noopener noreferrer">
+              <img
+                src="/assets/about/peaches-ac-test.png"
+                alt="An image of Peaches, one of the villages from Animal Crossing. It's the result of a test and it says: I am Peaches, the normal horse villager, neighbor!"
+              />
+            </a>
+            <a
+              title="An image of a Togetic from a test result that reads: 'You are kind-hearted and sympathetic with a natural desire to help others in need. You have a tendency to act on impulse without thinking first, but your impulses tend to be good. Most people like you."
+              href="https://www.dragonflycave.com/quizzes/what-pokemon-are-you" target="_blank" rel="noopener noreferrer"
+            >
+              <img
+                src="/assets/about/togetic-pokemon-test.gif"
+                alt="An image of a Togetic from a test result that reads: 'You are kind-hearted and sympathetic with a natural desire to help others in need. You have a tendency to act on impulse without thinking first, but your impulses tend to be good. Most people like you.'"
+              />
+            </a>
+            <a
+              title="Your type is... Normal! Normal-types are quiet and reserved, and they prefer to keep themselves invisible and out of the way, but they're kind-hearted souls deep down - they're just kind of shy about it."
+              href="https://www.dragonflycave.com/quizzes/what-type-are-you" target="_blank" rel="noopener noreferrer"
+            >
+              <img
+                src="/assets/about/normal-type.png"
+                alt="An image of Buneary next to a text that reads 'Normal'."
+              />
+            </a>
+          </div>
+          <div class="column">
+            <a
+              title="Auguste clowns are innocent, and rather clumsy. They're social chameleons, able to easily blend in with any social environment. They are often artistic and are great empaths."
+              href="https://clownfred.zone/clownquiz" target="_blank" rel="noopener noreferrer"
+            >
+              <img
+                src="/assets/about/auguste-clown-test.png"
+                alt="An image of a clown from a test result that reads: 'Auguste clowns are innocent, and rather clumsy. They're social chameleons, able to easily blend in with any social environment. They are often artistic and are great empaths.'"
+              />
+            </a>
+            <a
+              title="The flower that suits you best is the rose! In the language of flowers the rose means 'love'. You put the needs of others ahead of your own, while spreading love to those around you. People are drawn to you and can't help but love you back."
+              href="https://quiz.pikminbloom.com/#/" target="_blank" rel="noopener noreferrer"
+            >
+              <img
+                src="/assets/about/result_pikmin_bloom.webp"
+                alt="An image of a yellow Pikmin with a red rose blooming on its tip."
+                width="250"
+              />
+            </a>
+          </div>
+          <a
+            title="I am a Flower Fairy. I'm in charge of looking after the flowers. Keep your eyes open when you're outside in the spring or summer, and you might see me."
+            href="https://www.springhole.net/quizzes/fairyquiz/" target="_blank" rel="noopener noreferrer"
+          >
+            <img
+              src="/assets/about/whatfairy_flowerfairy.gif"
+              alt="An image of a dark-skinned fairy in pixel-art. She has middle-length black hair and is wearing a green, yellow and red dress. Her wings are light green."
+            />
+          </a>
+        </div>
+      </div>
+      <div id="about-reena" class="tab-content">
+        <div class="profile section">
+          <h2>Profile</h2>
+          <div class="column overview">
+            <div>
+              <div class="card">
+                <div class="card-inner">
+                  <div class="card-front">
+                    <div class="foil">
+                      <img width="250" src="/assets/about/reena_profile.jpg" />
+                    </div>
+                  </div>
+                  <div class="card-back">
+                    <div class="foil">
+                      <div>
+                        <h3>Reena</h3>
+                        <p>
+                          <b>Color:</b> siamese, but with hidden tabby stripes in the dark areas.
+                        </p>
+                        <p><b>Size:</b> small girl (short hair doesn't help!)</p>
+                        <p><b>Birthday:</b> 15/04/2023</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p>^ Flattened bread</p>
+            </div>
+          </div>
+          <div class="column">
+            <p>
+              <b>This is Reena!</b> She's a smol girl and a scaredy cat. Sometimes she even runs
+              away from us if she suspects we want to do something that she won't like. Most
+              of the time she's wrong, but since we sometimes need to do stuff like clipping her
+              nails or cleaning her eyes, she's not always wrong, so she keeps escaping at random
+              times.
+            </p>
+            <p>
+              Other than those weird dashes, she's very loving. Every morning she greets both me
+              and my boyfriend, asking for pets and rolling on the floor in the cutest way! Not
+              gonna lie that sometimes she greets us and then leads us to the patio door so we
+              open it.
+            </p>
+            <p>
+              She spends most of the time outside napping under a bush. It's very convenient,
+              because she's always watching her brother Gaudy and snitches on him as soon as she
+              notices he's trying to find a new escape route. When that happens, she meows loudly
+              and stays near the spot he used to escape, so we also get to know what happened.
+            </p>
+            <p>
+              Sometimes she meows for no reason, just because she knows it gets her attention.
+              Then she just looks at us going downstairs and, when we reach her location, she leaves.
+              Other times she does it because of the zoomies, usually at dinner time, when she
+              hallucinates things.
+            </p>
+            <p>
+              Also, just because her brother is the usual suspect, doesn't mean that she doesn't
+              cause trouble. She's an expert thief. No matter how well-closed a container is, she finds
+              a way to open it if it contains chicken. She'll sneak into the kitchen and stay hidden
+              if there's some in there, and will wait for us to leave before trying to steal it.
+            </p>
+            <p>
+              <b>Note:</b> our patio has walls, high fences and several extra nets. The plants in there
+              aren't poisonous and they only go out if we can watch them. They're never unsupervised.
+              They're also vaccinated, deparasited, chipped and have ID plates with our phones.
+            </p>
+            <div>
+              <div>
+                <h3>FAV ACTIVITIES</h3>
+                <ul>
+                  <li>Snitching on his brother when he tries to jump the fencing.</li>
+                  <li>Sitting in dark places where she's hard to see and then not answering our calls.</li>
+                  <li>Giving mean looks or mewing dramatically for no reason.</li>
+                  <li>Asking for pets during breakfast or when we're eating something greasy.</li>
+                  <li>Finding new ways to steal chicken.</li>
+                </ul>
+                <h3>FAV SPOTS</h3>
+                <ul>
+                  <li>On mornings, in the greenhouse.</li>
+                  <li>On afternoons, under bushes and other dark places to hide.</li>
+                  <li>At night, in the bathroom window if it's hot; otherwise, her bed.</li>
+                </ul>
+                <h3>HATES</h3>
+                <ul>
+                  <li>Being picked up. She'll push you away while whining.</li>
+                  <li>Strangers. She gets so scared she doesn't even move.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="about-gaudy" class="tab-content">
+        <div class="profile section">
+          <h2>Profile</h2>
+          <div class="column overview">
+            <div>
+              <div class="card">
+                <div class="card-inner">
+                  <div class="card-front">
+                    <div class="foil">
+                      <img width="250" src="/assets/about/gaudy_profile.jpg" />
+                    </div>
+                  </div>
+                  <div class="card-back">
+                    <div class="foil">
+                      <div>
+                        <h3>Gaudy</h3>
+                        <p>
+                          <b>Color:</b> tabby, but with the stripes on the same dark areas as his
+                          sister.
+                        </p>
+                        <p><b>Size:</b> big boy (mostly fluff)</p>
+                        <p><b>Birthday:</b> 15/04/2023</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p>^ Unfolded, annoyed donut</p>
+            </div>
+          </div>
+          <div class="column">
+            <p>
+              <b>This is Gaudy!</b> He's a big, fluffy boy. He doesn't have a good measure of his
+              strength, so he plays rough, especially with his sister. Make no mistake: she usually
+              provokes him only to hiss at him when he bites too hard. But he's still a brute.
+            </p>
+            <p>
+              He's very curious and seems brave. But all that bravery vanishes as soon as the people
+              and dogs he spies on aren't outside of a fence. Even if no one is doing anything to him.
+              In fact, we've tried to leash-train him and used a cat backpack, but the moment we cross
+              the gate of our house, he starts crying. No amount of treats gets him to like it.
+            </p>
+            <p>
+              Most of the time he seems clumsy, except for getting into places where he shouldn't be.
+              He has accessed every corner of the house, including our closets, which he has learned
+              how to open. He has the weirdest technique, but hey, it works. He's also intelligent
+              enough to know that he shouldn't be there so, if you catch him, he'll meow helplessly
+              and pretend he doesn't know how to get out. As soon as you turn your back, he'll get
+              out just fine.
+            </p>
+            <p>
+              He never goes far, but loves to test the security of our fences and nets. He has jumped
+              at the weirdest angles and given the middle finger to gravity. He has poked holes in our
+              nets. And when none of that works? He just jumps head-first to see if that pushes
+              something out of his way. That said, he climbs to the wall only to spy our neighbors.
+              He doesn't really escape and, as soon as we call him, he returns. We don't scold him
+              so he keeps coming on call. We keep an eye on the patio while he's out, and his sister
+              lurks in the shadows to snitch on him, so he rarely succeeds.
+            </p>
+            <p>
+              <b>Note:</b> our patio has walls, high fences and several extra nets. The plants in there
+              aren't poisonous and they only go out if we can watch them. They're never unsupervised.
+              They're also vaccinated, deparasited, chipped and have ID plates with our phones. Gaudy
+              is just a handful and spies on us to see if we're watching before trying. We've seen
+              him doing rounds to see where we are.
+            </p>
+            <div>
+              <div>
+                <h3>FAV ACTIVITIES</h3>
+                <ul>
+                  <li>Finding new ways to jump over our fencing.</li>
+                  <li>Annoying his sister and running after her until she slaps him.</li>
+                  <li>Having epic fights against the leaves in the patio.</li>
+                  <li>Asking for pets in the bathroom window. Usually, when you need to close it.</li>
+                  <li>Chirping angrily at birds.</li>
+                </ul>
+                <h3>FAV SPOTS</h3>
+                <ul>
+                  <li>On mornings, on any sunny spots he can find in the patio.</li>
+                  <li>On afternoons, under our bed if it's hot; atop if it's cold.</li>
+                  <li>At night, in the bathroom window if it's hot; otherwise, his bed.</li>
+                </ul>
+                <h3>HATES</h3>
+                <ul>
+                  <li>Getting more than two pets at a time. He'll melt and slide away if you try.</li>
+                  <li>Moving fans. He passes behind them with suspicion.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    document.getElementById('load-garden').addEventListener('click', event => {
+      const frame = document.getElementById('garden-embed').content.firstElementChild;
+      event.currentTarget.replaceWith(frame);
+      frame.focus();
+    });
+  </script>
+</html>

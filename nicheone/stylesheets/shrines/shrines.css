@@ -1,0 +1,54 @@
+body {
+  min-height: calc(100vh - 80px);
+  padding: 68px 4vw 64px;
+}
+
+h1 {
+  margin: 0 0 28px 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+  padding: 6px 24px;
+  border-bottom: 2px solid #D6FF2B;
+}
+
+#shrines-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: min(94vw, 1180px);
+}
+
+.shrines-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 26px 36px;
+  width: 100%;
+}
+
+.shrine-logo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 260ms var(--ease-expo);
+}
+
+.shrine-logo-link img {
+  width: min(260px, 72vw);
+  height: auto;
+  display: block;
+}
+
+.shrine-logo-link:hover {
+  transform: translate3d(0, -8px, 0) rotate(-3deg) scale(1.05);
+}
+
+.shrine-logo-link:nth-child(even):hover {
+  transform: translate3d(0, -8px, 0) rotate(2.5deg) scale(1.05);
+}

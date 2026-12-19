@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tutorial to create your own music player">
+    <meta name="keywords" content="coding tutorial, music player, music, coding, programming, tutorial">
+    <meta name="author" content="Kolala">
+    <title>Niche - Music Player Tutorial</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/blog/entry.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/blog/tutorials/music-player.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script type="text/javascript" src="/scripts/vendor/showdown.min.js"></script>
+    <link href="/scripts/vendor/prism.min.css" rel="stylesheet" />
+    <script src="/scripts/vendor/prism.min.js"></script>
+    <script src="/scripts/fetchContent.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+  <body>
+    <div id="content">
+      <div class="page-title-container">
+        <a id="title-tutorials" href="/blog/tutorials">
+          <img
+            alt="Tutorials"
+            src="/assets/blog/tutorials/ui/title.png"
+            width="300"
+          />
+        </a>
+      </div>
+
+      <div id="text-container">
+      </div>
+    </div>
+
+    <img
+      id="clippy"
+      alt="Decorative image of Clippy, the assistant from older Windows versions."
+      src="/assets/blog/ui/clippy.png"
+      width="200px"
+    />
+
+    <img
+      id="rover"
+      alt="Decorative image of Rover, the assistant from older Windows versions."
+      src="/assets/blog/ui/rover.png"
+      width="100px"
+    />
+
+    <img id="background-img" alt="" src="/assets/blog/ui/code-rain.webp"/>
+
+    <div id="music-player">
+      <div id="track-list"></div>
+      <div id="controls">
+        <button id="control-prev" onclick="onPrevClick()">
+          <img alt="Previous track" title="Previous track" src="/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+        </button>
+        <button id="control-play" onclick="onPlayPauseClick()">
+          <img alt="Play" title="Play" src="/assets/shrines/animal-crossing/icons/play-icon.svg" />
+        </button>
+        <button id="control-pause" style="display: none;" onclick="onPlayPauseClick()">
+          <img alt="Pause" title="Pause" src="/assets/shrines/animal-crossing/icons/pause-icon.svg" />
+        </button>
+        <button id="control-stop" onclick="onStopClick()">
+          <img alt="Stop" title="Stop" src="/assets/shrines/animal-crossing/icons/stop-icon.svg" />
+        </button>
+        <button id="control-next" onclick="onNextClick()">
+          <img alt="Next track" title="Next track" src="/assets/shrines/animal-crossing/icons/next-icon.svg" />
+        </button>
+      </div>
+      <div id="play-modes">
+        <button id="control-play-all" onclick="onPlayModeClick('playAll')">
+          All
+        </button>
+        <button id="control-loop" onclick="onPlayModeClick('loop')">
+          Loop
+        </button>
+        <button id="control-randomize" onclick="onPlayModeClick('randomize')">
+          Random
+        </button>
+      </div>
+      <p id="track-name">Playing: nothing!</p>
+    </div>
+  </body>
+  <script>
+    fetchContent('/blog/content/tutorials/site/music-player.md');
+    initPage();
+
+    const TRACKS = {
+      'K.K. Chorale': 'https://dl.dropboxusercontent.com/scl/fi/352eeeruala5iz985bwxp/280-Aircheck-K.K.-Chorale.mp3?rlkey=mux783zzebywpmz7h8jmyoqow&st=4kcibjv9&dl=0',
+      'K.K. March': 'https://dl.dropboxusercontent.com/scl/fi/yie4byfta6ls25g0w3auz/281-Aircheck-K.K.-March.mp3?rlkey=el905e0v35v8fnpl6zi6a8r08&st=rnwloixk&dl=0',
+      'K.K. Waltz': 'https://dl.dropboxusercontent.com/scl/fi/s0s8x09hpgbfcb4vroz1c/282-Aircheck-K.K.-Waltz.mp3?rlkey=w8qy6s66uxlu1jf7ilukz4dyq&st=7mn2rbp3&dl=0',
+      'K.K. Swing': 'https://dl.dropboxusercontent.com/scl/fi/wi6cilvfdr4qcdzqb3ruz/283-Aircheck-K.K.-Swing.mp3?rlkey=xwq41r0vsb9l7uwuol1wx1o3k&st=2ddx7fge&dl=0',
+      'K.K. Jazz': 'https://dl.dropboxusercontent.com/scl/fi/steh6h6582xvb1mvjr9b2/284-Aircheck-K.K.-Jazz.mp3?rlkey=u0rkfho10x818deilcnr478iz&st=06476gme&dl=0',
+    };
+    const TRACK_NAMES = Object.keys(TRACKS);
+    const DEFAULT_TRACK_NAME = 'K.K. Chorale';
+    var trackPlayingName = DEFAULT_TRACK_NAME;
+    var trackPlayingUrl = TRACKS[DEFAULT_TRACK_NAME];
+    var trackPlaying;
+    var playMode = 'playAll';
+
+    // Loads the track list in the UI
+    function showTrackList () {
+      const trackList = document.getElementById('track-list');
+      Object.keys(TRACKS).forEach((trackName) => {
+        const button = document.createElement('button');
+        button.setAttribute('onclick', `onTrackClicked('${trackName}')`);
+        button.innerText = trackName;
+        trackList.appendChild(button);
+      });
+    }
+
+    // Plays a track
+    function playTrack () {
+      // Stop the track playing
+      if (trackPlaying) {
+        trackPlaying.pause();
+        trackPlaying.currentTime = 0;
+      }
+
+      // Play the track
+      trackPlaying = new Audio(trackPlayingUrl);
+      trackPlaying.volume = 1;
+      trackPlaying.play();
+
+      // Play next song or loop, depending on the play mode
+      trackPlaying.loop = playMode === 'loop';
+      handleLooping(playMode !== 'loop');
+
+      // Show the track's name and pause button
+      const trackNameText = document.getElementById('track-name');
+      trackNameText.innerText = 'Playing: ' + trackPlayingName;
+      showPauseButton();
+    }
+
+    // Show the Play button in the UI (happens when stopped or paused)
+    function showPlayButton () {
+      const playButton = document.getElementById('control-play');
+      const pauseButton = document.getElementById('control-pause');
+      playButton.style.display = 'flex';
+      pauseButton.style.display = 'none';
+    }
+
+    // Show the Pause button in the UI (happens when playing)
+    function showPauseButton () {
+      const playButton = document.getElementById('control-play');
+      const pauseButton = document.getElementById('control-pause');
+      playButton.style.display = 'none';
+      pauseButton.style.display = 'flex';
+    }
+
+    // Triggered when clicking the Play or Pause buttons. Plays or Pauses the track
+    function onPlayPauseClick () {
+      if (!trackPlaying) {
+        playTrack(); // First time playing, initialize everything
+      } else {
+        if (trackPlaying.duration > 0 && !trackPlaying.paused) {
+          trackPlaying.pause(); // It was playing -> pause
+          showPlayButton();
+        } else {
+          trackPlaying.play(); // It was paused -> play
+          showPauseButton();
+        }
+      }
+    }
+
+    // Triggered when clicking the Stop button. Stops the track
+    function onStopClick () {
+      if (trackPlaying) {
+        trackPlaying.pause();
+        trackPlaying.currentTime = 0;
+        showPlayButton();
+      }
+    }
+
+    // Triggered when clicking the Next button or the song ends and it's not looping. Plays the next track
+    function onNextClick () {
+      var nextTrackIndex;
+
+      if (playMode === 'randomize') {
+        // Random track will play
+        nextTrackIndex = Math.floor(Math.random() * TRACK_NAMES.length);
+      } else {
+        // Next track in the list will play
+        const trackPlayingIndex = TRACK_NAMES.indexOf(trackPlayingName);
+        nextTrackIndex = trackPlayingIndex >= TRACK_NAMES.length - 1 ? 0 : trackPlayingIndex + 1;
+      }
+
+      trackPlayingName = TRACK_NAMES[nextTrackIndex];
+      trackPlayingUrl = TRACKS[trackPlayingName];
+      playTrack();
+    }
+
+    // Triggered when clicking the Prev button. Plays the previous track
+    function onPrevClick () {
+      const trackPlayingIndex = TRACK_NAMES.indexOf(trackPlayingName);
+      const prevTrackIndex = trackPlayingIndex === 0 ? TRACK_NAMES.length - 1 : trackPlayingIndex - 1;
+      trackPlayingName = TRACK_NAMES[prevTrackIndex];
+      trackPlayingUrl = TRACKS[trackPlayingName];
+      playTrack();
+    }
+
+    // Triggered when clicking a track from the list. Plays the track
+    function onTrackClicked (newTrackName) {
+      trackPlayingName = newTrackName;
+      trackPlayingUrl = TRACKS[trackPlayingName];
+      playTrack();
+    }
+
+    // Adds/removes the listener so the next track plays/doesn't play depeding on the play mode
+    function handleLooping (shouldAddListener) {
+      if (shouldAddListener) {
+        // Not looping, play the next track
+        trackPlaying.addEventListener('ended', onNextClick);
+      } else {
+        // Loop mode active, don't play the next track
+        trackPlaying.removeEventListener('ended', onNextClick);
+      }
+    }
+
+    // Plays the next track (in order or random) or loops the current depending on the play mode clicked
+    function onPlayModeClick (newPlayMode) {
+      if (trackPlaying) {
+        const playModeChanged = newPlayMode !== playMode;
+
+        // Play mode changed from anything to Loop - Remove listener
+        if (playModeChanged && newPlayMode === 'loop') {
+          handleLooping(false);
+        }
+
+        // Play mode changed from Loop to anything - Add listener
+        if (playModeChanged && playMode === 'loop') {
+          handleLooping(true);
+        }
+
+        // Play mode didn't change, but it's not Loop - Add listener
+        if (!playModeChanged && newPlayMode !== 'loop') {
+          handleLooping(true);
+        }
+
+        playMode = newPlayMode;
+        trackPlaying.loop = playMode === 'loop';
+      } else {
+        playMode = newPlayMode;
+        playTrack();
+      }
+    }
+
+    // When the page loads, execute the function that will render the list of tracks in the UI
+    showTrackList();
+  </script>
+</html>

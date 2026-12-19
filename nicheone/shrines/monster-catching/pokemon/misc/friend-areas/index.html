@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miscellaneous content related to my Pokémon shrine, including Trainer Card, useful links, minigames and more!">
+    <meta name="keywords" content="shrines, pokemon, misc, friend areas, devlog, indie web">
+    <meta name="author" content="Kolala">
+    <title>Niche - Pokémon Shrine Misc.</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/stylesheets/shrines/pokemon/misc/friend-areas-devlog.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/monster-catching/pokemon/scripts/controls.js"></script>
+    <script src="/shrines/monster-catching/pokemon/misc/scripts/controls.js?v=area-links"></script>
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/charmander.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cubone.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/eevee.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/machop.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/meowth.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/skitty.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/torchic.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/totodile.png">
+    <link rel="preload" as="image" href="/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+  </head>
+  <body>
+    <div id="header">
+      <div id="header-title">
+        <h1>Miscellaneous</h1>
+      </div>
+    </div>
+    <div id="theme">
+      <button id="theme-menu-btn" onclick="toggleThemeMenu()">
+        <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+      </button>
+      <div id="theme-menu">
+      </div>
+    </div>
+    <div id="content">
+      <div id="pages">
+        <a href="/shrines/monster-catching/pokemon">← Back Home</a>
+      </div>
+      <div id="page-content">
+        <h2>Friend Areas Dev Log</h2>
+        <p>
+          One of my favourite Pokémon games is Pokémon Mystery Dungeon: Blue Rescue Team. There are many 
+          reasons for this, but one of them is its Friend Areas. I always loved being able to visit the 
+          Pokémon that had joined my team in themed locations where they might live based on their species. 
+          And I'm still salty the DX remake didn't include them. I mean, they were there, but you couldn't 
+          visit your Pokémon!
+        </p>
+        <p>
+          I love creating interactive things on my site, so I decided to recreate them. The first instance 
+          of this was my
+          <a href="/shrines/monster-catching/pokemon/favourites/pokemon" target="_blank" rel="noopener noreferrer">Favourite Pokémon</a>
+          page, which served for testing the waters, figuring out any difficulties and coming up with ideas 
+          to make them more interesting.
+        </p>
+        <p>
+          Once I did that, I went on to create the real Friend Areas. They are a mix between the original 
+          ones (you can visit the Pokémon) and the new ones (they use modern backgrounds). This page is just 
+          the dev log to share my progress. While you can already visit the Demo mode of the
+          <a href="/shrines/monster-catching/pokemon/friend-areas" target="_blank" rel="noopener noreferrer">Friend Areas</a>, I plan 
+          on adding more stuff, and I'll be logging all my progress here. Enjoy!
+        </p>
+        <h3>18/10/2026</h3>
+        <p>
+          It's now possible to evolve Pokémon! Or, at least, some of them haha. As promised in my previous 
+          entry, I implemented those that evolve by experience and friendship first. Here's how they work.
+        </p>
+        <p>
+          First, evolution by friendship. When you choose a garden helper, their friendship points will 
+          increase over time. They will stop increasing if you choose a different helper, though. As there 
+          aren't many Pokémon that evolve this way, I probably won't implement an alternative method to 
+          increase their friendship. It should take somewhere between 2-5 days to earn enough points to 
+          evolve each one. Oh, one last thing: <b>if you already had a helper in your garden, you'll have 
+          to dismiss them and take them as your helper again</b>. Otherwise, it won't count the time 
+          because their saved data is not using my latest code.
+        </p>
+        <p>
+          Second, evolution by experience. The mechanic is the same as above, but they earn experience much 
+          faster. That said, you will soon notice that it takes too long to earn enough experience points, 
+          considering how many Pokémon evolve this way. That's because this won't be the main way to earn 
+          experience points. It's more like a passive method. In the future, I'll implement two other 
+          methods: missions (grant experience, money and/or items) and dojo training (costs money). Until 
+          then, you can use this passive method for Pokémon that don't require too many points to evolve. 
+          For example, those that require 1000-2000 points would take 4-8 days. I suggest you go for those 
+          that can't be found in the wild, but we all have favourites, so choose whichever you want!
+        </p>
+        <p>
+          To wrap things up, if you check the Friend Areas, you will now see that your helper's stats 
+          increase over time based on what I described above. Friendship and experience points update on 
+          an hourly basis (minutes aren't lost, don't worry), so please be patient. Once your Pokémon meets 
+          the requirements to evolve, an "Evolve" button will appear when you click on them. Try it!
+        </p>
+        <p>
+          For my next update, I'll probably go with Pokémon that require a specific time of day, such as 
+          Espeon or Umbreon. It should be fairly easy. Updates will slow down, though: the remaining 
+          evolution systems require the Plaza, and I need to prepare the sprites and UI for that, which 
+          will take time. The shops, mission board and dojo will be there. Oh, and don't expect something 
+          super complex for missions. It'll probably just be a set of requirements, not actual exploration 
+          like in the PMD games.
+        </p>
+        <h3>15/10/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/friend-areas-devlog/15-10-2026.webp" />
+        <p>
+          It's been a whole month since I last updated this part of my games, but here I am! The current 
+          changes are the first step towards implementing Pokémon evolutions. They're not very interesting 
+          visually, but it took quite some time to add all the evolution data. Here's what I've been doing 
+          with it.
+        </p>
+        <p>
+          First, the simple data. This is just meant to be useful, like the types if you're choosing a 
+          Berry Garden helper, or the nickname to distinguish Pokémon. It's not possible to 
+          nickname them yet, but the interface is ready for it lol. I'm also adding the sprite credits. 
+          These sprites belong to the PMD games, but were ripped and edited by various people. You can find 
+          them in the <a href="https://sprites.pmdcollab.org/" target="_blank" rel="noopener noreferrer">PMD Sprite Repository</a>. 
+          I just wanted to give visibility to their names.
+        </p>
+        <p>
+          Then, the evolution requirements. This is where it gets a bit more interesting. None of my games 
+          have a combat system like the franchise does, so I had to adapt them to the stuff you can do in 
+          my games. After going through all 418 Pokémon I have in the current Friend Areas (whew!), I have 
+          a solution for all of them. The result is that they can evolve through experience, friendship, 
+          using an item, completing missions, having a specific helper in your Berry Garden, or depending 
+          on your current time (day/night). There are a few more that I haven't included on purpose because 
+          their mechanics will take longer to implement: visiting certain locations (e.g. Magneton and Mt. 
+          Coronet) and learning certain moves (e.g. Bonsly and Mimic). But most cases are defined.
+        </p>
+        <p>
+          Last, your Pokémon stats. They're only visible in the Collection mode of the Friend Areas, since 
+          those are the Pokémon you've actually caught. Right now, they'll show zeroes for everything, but 
+          once I start implementing the evolution mechanics, they will start showing the real stats. There 
+          will be different ways of increasing each one, such as time spent as a helper, missions 
+          completed, etc. If it goes as expected, it should be simple and not too grindy. At least not once 
+          I have implemented the whole thing.
+        </p>
+        <p>
+          Next, I'll be starting the implementation of the simplest mechanics, which should be friendship 
+          and/or experience. Possibly both. After that, it'll be evolution through items, but that will 
+          require a bigger update because it involves a new page I haven't even started yet (the Plaza). 
+          For now, all you can do is look around the Friend Areas and get a feel for how the evolutions 
+          will work. See you in a week or so!
+        </p>
+        <h3>14/09/2026</h3>
+        <p>
+          While the main functionality of Friend Areas was completed after my last entry, I've added a couple 
+          of nice-to-haves, so just a little entry for them. The first one is that now it's possible to 
+          dismiss the helper Pokémon. This way, Zigzagoon will be your helper in the Berry Garden again. The 
+          second is that Friend Areas now show their maximum capacity, useful when you start getting new 
+          Pokémon from the Catch 'Em All game.
+        </p>
+        <h3>03/09/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/friend-areas-devlog/03-09-2026.gif" />
+        <p>
+          The Collection mode is ready! If you've read the previous entry, this name might sound confusing, 
+          but it's what I originally called the Player mode. Anyway, now it's possible to switch between the 
+          Demo and Collection modes. None of this will be published yet because it relates to the Berry 
+          Garden and Catch 'Em All games, so the Collection mode wouldn't work. But still worth logging.
+        </p>
+        <p>
+          In the hub page of the Friend Areas, there's a new option to select the mode. When the Demo mode is 
+          selected, it shows all the Friend Areas that exist. If you choose the Collection mode, you'll only 
+          see the ones you've bought from the Berry Garden shop. And, if you've bought none, then it'll tell 
+          you that you don't have any, giving you the link to go get some.
+        </p>
+        <p>
+          Once you select an area in the hub, it navigates and shows you the Pokémon that live in it. The 
+          difference with the published version is that now you either see all the Pokémon (Demo mode) or 
+          only the ones that have joined your team (Collection mode). The area page doesn't let you choose 
+          the mode to prevent weird scenarios, like changing the mode while visiting an area that you don't 
+          own. I also made some small improvements related to back navigation. In the published version, 
+          going back doesn't change the area to the previously selected one, but that's fixed now.
+        </p>
+        <p>
+          Last but not least, it's possible to interact with the Pokémon in the area. Both modes show the 
+          Pokémon dialogue, which is the same basic phrase that they had in the original games. If you're 
+          visiting the area in Collection mode, you'll be able to do a couple of extra things: take the 
+          Pokémon as your helper and release them. The former marks the Pokémon as your helper in the Berry 
+          Garden. The latter permanently removes them from the Friend Area. Don't worry, there's a 
+          confirmation request before you kick anyone out by accident lol.
+        </p>
+        <p>
+          I'll add more dialogues and nice stuff (particles, lighting, etc.) in the future, but probably not 
+          before I publish my games. This dev log will likely not get many updates for a while, but trust me, 
+          it'll eventually make sense given the TODO list I have. Also, I'm aware the preview GIF above looks 
+          less exciting with just two areas, but it's still exciting to know that they're yours IMO!
+        </p>
+        <p>
+          Next up, seeing our chosen helper in the Berry Garden! It has nothing to do with the Friend Areas, 
+          but that's where I'm moving to now.
+        </p>
+        <h3>26/08/2026</h3>
+        <img alt="" src="/assets/shrines/pokemon/misc/catch-em-all-devlog/26-08-2026.gif" />
+        <p>
+          This entry is just a migration from the one I wrote for the Catch 'Em All one. I'm copying it here 
+          to give the full context. So if it sounds a bit weird or you feel like you've read it before, that's 
+          why. Here you have it:
+        </p>
+        <p>
+          My original plan was to prepare the lists of which Pokémon live where and create some basic areas 
+          to start testing the full system. However, last Friday I realized I was close to hitting 100k 
+          visits on my site, so I decided to try to have something special ready for it. But there was no 
+          way I could finish the entire Berry Garden + Maps + Friend Areas. So instead, I switched to 
+          recreating the original Friend Areas from Pokémon Mystery Dungeon. This was something I had 
+          planned for the future, but it felt right to do it before everything else. The cool thing is that 
+          I can publish just that piece even if my games aren't ready yet.
+        </p>
+        <p>
+          The complete Friend Areas will eventually have two modes: Demo and Player. The "Demo" mode will 
+          show the complete collection of Pokémon from the PMD games. The "Player" mode will show the ones 
+          collected by playing my Berry Garden and Catch 'Em All minigames. Why? Because I know some people 
+          liked to chill in those areas, and I wanted to recreate that feeling without forcing anyone to 
+          play for weeks. That said, the "Demo" mode will have a fixed set of 418 Pokémon, while the "Player" 
+          mode will expand as I add new content. If I ever finish this, that means over 1000 Pokémon will 
+          be available.
+        </p>
+        <p>
+          What will I update soon? The "Demo" mode. I've spent the last week downloading the sprites for 
+          those 418 Pokémon and preparing all the data (both the Pokémon and the Friend Areas) to get it 
+          working. It took me days, but it's already done, and I'll probably publish it tomorrow or in 
+          a couple of days.
+        </p>
+        <p>
+          The main page has the complete map of Friend Areas, but uses the image of the Rescue Team Camps 
+          from the remake. The areas are scattered across it as buttons that show the area's name when 
+          hovered over. Upon clicking one, the selected Friend Area will load.
+        </p>
+        <p>
+          The area-specific page looks pretty similar to my 
+          <a href="/shrines/monster-catching/pokemon/favourites/pokemon" target="_blank" rel="noopener noreferrer">favourite Pokémon</a>
+          layout, but with different content and improved performance. It shows all the Pokémon that live in 
+          it, the area's description, and links to all the other areas so it's possible to navigate between 
+          them directly. Also, all the areas use the music from the original games.
+        </p>
+        <p>
+          For this first version, the areas might look rather static. I plan on adding interactions with 
+          the Pokémon as well as light/particle effects in the future, once I've implemented the rest of 
+          my minigames. I will also check if there's a way to make the page look less empty on larger 
+          screens. But hey, at least it works on all screen sizes, even mobile, so there's that.
+        </p>
+        <p>
+          Next up, I'll publish the Friend Areas! The Catch 'Em All and Berry Garden won't be there. I just 
+          wanted to share something nice for the 100k before going back to developing my games haha.
+        </p>
+      </div>
+    </div>
+  </body>
+  <script>
+    initPage();
+    initMisc();
+  </script>
+</html>

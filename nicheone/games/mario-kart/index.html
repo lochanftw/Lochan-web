@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Playable Mario Kart Arcade Grand Prix racing & obstacle dodging game" />
+    <title>Niche - Mario Kart Grand Prix</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/games/mario-kart.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script type="module" src="/games/mario-kart/mario-kart.js"></script>
+    <link rel="stylesheet" href="/stylesheets/games/mobile-console.css">
+    <script defer src="/scripts/mobile-console.js"></script>
+  </head>
+  <body>
+    <div id="switch">
+      <img
+        id="switch-frame"
+        alt="Nintendo Switch frame surrounding the Mario Kart arcade racer."
+        src="/assets/games/switch-frame.png"
+        width="850"
+      />
+      <a id="mk-title" href="/games" title="Back to Games Hub">
+        <img src="/assets/shrines/mario-kart/logo.png" alt="Mario Kart Grand Prix — Back to Games" />
+      </a>
+
+      <div id="switch-screen">
+        <div class="mk-game-container">
+          <canvas id="mk-canvas" width="500" height="288"></canvas>
+
+          <div class="mk-top-bar">
+            <button type="button" id="mk-sound-btn" class="mk-top-pill">SFX ON</button>
+            <button type="button" id="mk-menu-btn" class="mk-top-pill">DRIVERS</button>
+          </div>
+
+          <div class="mk-hud-controls">
+            <div class="mk-touch-group">
+              <button type="button" id="mk-left-btn" class="mk-touch-btn" aria-label="Steer Left">◀</button>
+              <button type="button" id="mk-right-btn" class="mk-touch-btn" aria-label="Steer Right">▶</button>
+            </div>
+            <div class="mk-touch-group">
+              <button type="button" id="mk-boost-btn" class="mk-touch-btn mk-touch-btn--boost">ITEM / SPACE</button>
+            </div>
+          </div>
+
+          <!-- Driver Selection Menu -->
+          <div id="mk-menu-overlay" class="mk-overlay">
+            <img class="mk-logo-badge" src="/assets/shrines/mario-kart/logo.png" alt="Mario Kart" />
+            <p class="mk-subtitle">Select Your Racer // 3-Lap Circuit</p>
+            <div id="mk-driver-grid" class="mk-driver-grid"></div>
+            <div class="mk-btn-row">
+              <button type="button" id="mk-start-btn" class="mk-btn">Start Race!</button>
+            </div>
+          </div>
+
+          <!-- Race Finish Screen -->
+          <div id="mk-finish-overlay" class="mk-overlay hidden">
+            <p class="mk-subtitle">Checkered Flag // Race Complete</p>
+            <div class="mk-finish-stats">
+              <div class="mk-stat-box">
+                <span class="mk-stat-label">Place</span>
+                <span id="mk-finish-place" class="mk-stat-val">1st</span>
+              </div>
+              <div class="mk-stat-box">
+                <span class="mk-stat-label">Time</span>
+                <span id="mk-finish-time" class="mk-stat-val">0:00.0</span>
+              </div>
+              <div class="mk-stat-box">
+                <span class="mk-stat-label">Score</span>
+                <span id="mk-finish-score" class="mk-stat-val">0</span>
+              </div>
+            </div>
+            <p id="mk-finish-best" class="mk-subtitle" style="color:#E2EDFF;"></p>
+            <div class="mk-btn-row">
+              <button type="button" id="mk-restart-btn" class="mk-btn">Race Again</button>
+              <button type="button" class="mk-btn mk-btn--secondary" onclick="window.location.href='/games'">Games Hub</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <details id="latest-change-container">
+      <summary>Race controls</summary>
+      <p>Tap or hold the arrows to steer. Tap Item to use a boost or power-up.</p>
+      <p>Keyboard: use ←/→ or A/D to steer and Space/Shift to use an item.</p>
+    </details>
+
+    <script>
+      initPage();
+    </script>
+  </body>
+</html>
+

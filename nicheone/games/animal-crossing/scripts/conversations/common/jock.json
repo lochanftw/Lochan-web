@@ -1,0 +1,46 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Whoa, {{playerName}}! You made it over here in record time! Have you been doing sprints, {{catchphrase}}?",
+        "options": [
+          {
+            "label": "Every morning!",
+            "value": "trained",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "YES! That's the spirit! Next time let's race from Kiki's house to the orchard, {{catchphrase}}!"
+              }
+            ]
+          },
+          {
+            "label": "Just strolling",
+            "value": "strolling",
+            "conversation": [
+              {
+                "name": "{{npcName}}",
+                "text": "Hey, active recovery counts too! Gotta let those muscles recharge, {{catchphrase}}!"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "jock" }
+    ]
+  },
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "I just finished 200 jumping jacks! Or maybe 20... I lost count looking at the clouds, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "jock" }
+    ]
+  }
+]

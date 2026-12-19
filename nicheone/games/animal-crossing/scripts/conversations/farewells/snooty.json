@@ -1,0 +1,13 @@
+[
+  {
+    "conversation": [
+      {
+        "name": "{{npcName}}",
+        "text": "Ta-ta for now, {{playerName}}! Do drop by again soon, {{catchphrase}}."
+      }
+    ],
+    "requires": [
+      { "condition": "personality", "comparison": "equals", "value": "snooty" }
+    ]
+  }
+]

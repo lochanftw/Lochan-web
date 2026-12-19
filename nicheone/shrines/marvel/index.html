@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche - Marvel Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/marvel.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/scripts/showcase.js"></script>
+  </head>
+  <body class="shrine-universe mv-page has-medallion-hub">
+    <section class="medallion-hub" aria-label="Marvel Shrine">
+      <h1>Marvel Shrine</h1>
+      <div class="medallion-list">
+        <a class="medallion-card" href="#tab-squad" data-open-tab="squad">
+          <img class="medallion-img-cover" src="/assets/shrines/marvel/spider-man.png" alt="Avengers Squad" />
+          <span class="medallion-name">Avengers</span>
+        </a>
+        <a class="medallion-card" href="#tab-squad" data-open-tab="squad">
+          <img class="medallion-img-cover" src="/assets/shrines/marvel/iron-man.png" alt="Iron Lab" />
+          <span class="medallion-name">Strike Squad</span>
+        </a>
+        <a class="medallion-card" href="#tab-stones" data-open-tab="stones">
+          <img src="/assets/shrines/marvel/avengers-a.png" alt="Infinity Stones Vault" />
+          <span class="medallion-name">Stones Vault</span>
+        </a>
+      </div>
+      <a class="medallion-back-link" href="/shrines">← All Shrines</a>
+    </section>
+
+    <main id="shrine-wrap">
+      <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Marvel Shrine</button>
+      <header class="shrine-topbar">
+        <div class="shrine-brand">
+          <img class="shrine-logo-img" src="/assets/shrines/marvel/avengers-logo.png" alt="Marvel Avengers" />
+          <div class="shrine-title-group">
+            <span class="shrine-eyebrow">SHRINE 07 // STARK MULTIVERSE CONSOLE</span>
+            <h1>Marvel Multiverse</h1>
+          </div>
+        </div>
+        <div class="shrine-theme-dock">
+          <span class="shrine-theme-label">HUD Theme:</span>
+          <div id="shrine-themes" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        </div>
+      </header>
+
+      <nav class="shrine-tabs" aria-label="Marvel shrine sections">
+        <button type="button" class="shrine-tab-btn active" data-tab="squad">Avengers Squad Base</button>
+        <button type="button" class="shrine-tab-btn" data-tab="stones">Infinity Stones Vault</button>
+        <a class="shrine-tab-btn" href="/shrines">← All Shrines</a>
+      </nav>
+
+      <!-- Tab 1: Squad Builder + Stark Telemetry -->
+      <section id="tab-squad" class="shrine-tab-panel active">
+        <div class="mv-shell">
+          <div class="mv-core">
+            <div class="shrine-panel-head">
+              <h2>Assemble 4-Hero Strike Squad</h2>
+              <span class="shrine-pill" id="mv-squad-count">0 / 4 Selected</span>
+            </div>
+            <div id="mv-hero-grid" class="roster-grid"></div>
+          </div>
+        </div>
+
+        <div class="mv-shell">
+          <div class="mv-core shrine-split">
+            <div>
+              <div class="shrine-panel-head">
+                <h2>SHIELD Alert Dispatch</h2>
+                <span class="shrine-pill">Mission Sim</span>
+              </div>
+              <p id="mv-squad-names" style="font-family:var(--font-poster);color:#FFFFFF;margin-top:0;"></p>
+              <button type="button" class="shrine-btn" id="mv-dispatch-btn">Launch SHIELD Dispatch</button>
+              <p id="mv-mission-log" style="margin-top:12px;font-family:var(--font-mono);color:#38BDF8;"></p>
+            </div>
+            <div>
+              <div class="shrine-panel-head">
+                <h2>Combined Squad Rating</h2>
+                <span class="shrine-pill">Stark HUD</span>
+              </div>
+              <div class="stat-bars" id="mv-squad-stats"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Infinity Stones -->
+      <section id="tab-stones" class="shrine-tab-panel">
+        <div class="mv-shell">
+          <div class="mv-core">
+            <div class="shrine-panel-head">
+              <h2>Six Singularities — Infinity Vault</h2>
+              <span class="shrine-pill" id="mv-stone-pill">Click any Stone</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;flex-wrap:wrap;">
+              <div class="mv-gauntlet-ring" aria-hidden="true">
+                <img src="/assets/shrines/marvel/avengers-a.png" alt="" />
+              </div>
+              <p style="margin:0;color:rgba(226,232,240,0.85);max-width:520px;line-height:1.5;">
+                Activate any of the six primordial Infinity Singularities below to inspect its cosmic resonance across Earth-616 and Earth-199999.
+              </p>
+            </div>
+            <div id="mv-stones-grid" class="roster-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const MV_THEMES = {
+        stark: { label: 'Stark Lab', accent: '#ED1D24', accent2: '#38BDF8', bgTop: '#7F1D1D', bgBottom: '#070E24' },
+        vibranium: { label: 'Vibranium Night', accent: '#7C3AED', accent2: '#D6FF2B', bgTop: '#4C1D95', bgBottom: '#090915' },
+        tower: { label: 'Avengers Blue', accent: '#2563EB', accent2: '#FACC15', bgTop: '#1D4ED8', bgBottom: '#061038' },
+      };
+
+      const HEROES = [
+        { key: 'spider-man', name: 'Spider-Man', alias: 'Peter Parker', img: '/assets/shrines/marvel/spider-man.png', stats: [74, 88, 60, 92] },
+        { key: 'iron-man', name: 'Iron Man', alias: 'Tony Stark', img: '/assets/shrines/marvel/iron-man.png', stats: [80, 99, 76, 94] },
+        { key: 'captain-america', name: 'Captain America', alias: 'Steve Rogers', img: '/assets/shrines/marvel/captain-america.jpg', stats: [82, 72, 54, 99] },
+        { key: 'thor', name: 'Thor', alias: 'God of Thunder', img: '/assets/shrines/marvel/thor.png', stats: [98, 65, 96, 80] },
+        { key: 'hulk', name: 'Hulk', alias: 'Bruce Banner', img: '/assets/shrines/marvel/hulk.png', stats: [100, 78, 72, 58] },
+        { key: 'black-panther', name: 'Black Panther', alias: 'T’Challa', img: '/assets/shrines/marvel/black-panther.png', stats: [84, 94, 68, 96] },
+        { key: 'doctor-strange', name: 'Doctor Strange', alias: 'Stephen Strange', img: '/assets/shrines/marvel/doctor-strange.jpg', stats: [58, 92, 100, 90] },
+        { key: 'scarlet-witch', name: 'Scarlet Witch', alias: 'Wanda Maximoff', img: '/assets/shrines/marvel/scarlet-witch.jpg', stats: [62, 76, 100, 78] },
+      ];
+
+      const STONES = [
+        { name: 'Space Stone', color: '#38BDF8', desc: 'Teleport instantly anywhere across the cosmos.' },
+        { name: 'Mind Stone', color: '#FACC15', desc: 'Amplifies psionic intelligence & telepathy.' },
+        { name: 'Reality Stone', color: '#EF4444', desc: 'Rewrites matter & physical laws at will.' },
+        { name: 'Power Stone', color: '#A855F7', desc: 'Unleashes raw cosmic destruction.' },
+        { name: 'Time Stone', color: '#22C55E', desc: 'Rewinds, loops, or pauses temporal streams.' },
+        { name: 'Soul Stone', color: '#F97316', desc: 'Governs life force & the Soulworld.' },
+      ];
+
+      let squad = [];
+      try { squad = JSON.parse(localStorage.getItem('marvel-squad-v1') || '["spider-man","iron-man"]'); } catch { squad = ['spider-man', 'iron-man']; }
+
+      function renderMarvel () {
+        document.getElementById('mv-squad-count').innerText = `${squad.length} / 4 Selected`;
+        const grid = document.getElementById('mv-hero-grid');
+        grid.innerHTML = '';
+        HEROES.forEach((h) => {
+          const inSquad = squad.includes(h.key);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `mv-hero-tile roster-card${inSquad ? ' selected' : ''}`;
+          btn.innerHTML = `<div class="mv-hero-frame"><img src="${h.img}" alt="${h.name}" decoding="async" /></div><p class="roster-name">${h.name}</p><p class="roster-meta">${h.alias}</p>`;
+          btn.addEventListener('click', () => {
+            if (inSquad) squad = squad.filter((x) => x !== h.key);
+            else if (squad.length < 4) squad.push(h.key);
+            else { squad.shift(); squad.push(h.key); }
+            try { localStorage.setItem('marvel-squad-v1', JSON.stringify(squad)); } catch {}
+            playShrineTone(inSquad ? 360 : 680, 0.07, 'triangle', 0.05);
+            renderMarvel();
+          });
+          grid.appendChild(btn);
+        });
+
+        const selectedObjs = HEROES.filter((h) => squad.includes(h.key));
+        document.getElementById('mv-squad-names').innerText = selectedObjs.length
+          ? `Active Squad: ${selectedObjs.map((x) => x.name).join(' + ')}`
+          : 'Select heroes above to form your Avengers squad.';
+
+        const statsEl = document.getElementById('mv-squad-stats');
+        statsEl.innerHTML = '';
+        ['Strength', 'Tech', 'Cosmic', 'Tactics'].forEach((lbl, i) => {
+          const avg = selectedObjs.length
+            ? Math.round(selectedObjs.reduce((s, h) => s + h.stats[i], 0) / selectedObjs.length)
+            : 0;
+          const row = document.createElement('div');
+          row.className = 'stat-row';
+          row.innerHTML = `<span>${lbl}</span><div class="stat-track"><div class="stat-fill" style="--pct:${(avg / 100).toFixed(2)}"></div></div><span>${avg}</span>`;
+          statsEl.appendChild(row);
+        });
+      }
+
+      function renderStones () {
+        const sg = document.getElementById('mv-stones-grid');
+        STONES.forEach((st) => {
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'mv-hero-tile roster-card';
+          card.innerHTML = `<div style="width:48px;height:48px;border-radius:99px;border:2px solid #FFFFFF;box-shadow:0 0 18px ${st.color};background:${st.color};"></div><p class="roster-name">${st.name}</p><p class="roster-meta">${st.desc}</p>`;
+          card.addEventListener('click', () => {
+            document.getElementById('mv-stone-pill').innerText = `${st.name} Activated`;
+            playShrineTone(780, 0.1, 'sine', 0.05);
+          });
+          sg.appendChild(card);
+        });
+      }
+
+      initPage();
+      initShrineTabs();
+      initShrineThemes('mv-shrine-theme', MV_THEMES, 'stark');
+      document.getElementById('mv-dispatch-btn').addEventListener('click', () => {
+        if (!squad.length) {
+          document.getElementById('mv-mission-log').innerText = 'Select at least 1 Avenger first!';
+          return;
+        }
+        const threats = ['Ultron Sentry Swarm in Sokovia', 'Chitauri Portal over Manhattan', 'Loki Illusion Heist', 'Kang Temporal Rift'];
+        const t = threats[Math.floor(Math.random() * threats.length)];
+        document.getElementById('mv-mission-log').innerText = `MISSION COMPLETE: Neutralized "${t}" with ${squad.length} heroes!`;
+        playShrineTone(860, 0.12, 'triangle', 0.05);
+      });
+      renderMarvel();
+      renderStones();
+    </script>
+  </body>
+</html>

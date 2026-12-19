@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Niche // Digimon Shrine</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/digimon.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/scripts/common.js"></script>
+    <script src="/shrines/scripts/showcase.js"></script>
+  </head>
+  <body class="shrine-universe digi-page has-medallion-hub">
+    <section class="medallion-hub" aria-label="Digimon Shrine">
+      <h1>Digimon Shrine</h1>
+      <div class="medallion-list">
+        <a class="medallion-card" href="#tab-evos" data-open-tab="evos">
+          <img src="/assets/shrines/digimon/partners/agumon.png" alt="Digivolution Lab" />
+          <span class="medallion-name">Digivolution</span>
+        </a>
+        <a class="medallion-card" href="/shrines/virtual-pets/digimon/studio">
+          <img src="/assets/shrines/digimon/partners/koromon.png" alt="Partner Photobooth" />
+          <span class="medallion-name">Photobooth</span>
+        </a>
+        <a class="medallion-card" href="/shrines/virtual-pets/digimon/partners">
+          <img src="/assets/shrines/digimon/partners/patamon.png" alt="Raised Partners" />
+          <span class="medallion-name">My Partners</span>
+        </a>
+      </div>
+      <a class="medallion-back-link" href="/shrines">← All Shrines</a>
+    </section>
+
+    <main id="shrine-wrap">
+      <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Digimon Shrine</button>
+      <header class="shrine-topbar">
+        <div class="shrine-brand">
+          <img class="shrine-logo-img" src="/assets/shrines/digimon/logo.png" alt="Digimon" />
+          <div class="shrine-title-group">
+            <span class="shrine-eyebrow">SHRINE 02 // DIGITAL WORLD V-PET ARCHIVE</span>
+            <h1>Digimon</h1>
+          </div>
+        </div>
+        <div class="shrine-theme-dock">
+          <span class="shrine-theme-label">Digivice Theme:</span>
+          <div id="shrine-themes" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+        </div>
+      </header>
+
+      <nav class="shrine-tabs" aria-label="Digimon shrine navigation">
+        <button type="button" class="shrine-tab-btn active" data-tab="evos">Digivolution Lab</button>
+        <button type="button" class="shrine-tab-btn" data-tab="history">V-Pet Hardware Log</button>
+        <a class="shrine-tab-btn" href="/shrines/virtual-pets/digimon/studio">Partner Photobooth ↗</a>
+        <a class="shrine-tab-btn" href="/shrines/virtual-pets/digimon/partners">Raised Partners ↗</a>
+        <a class="shrine-tab-btn" href="/shrines">← All Shrines</a>
+      </nav>
+
+      <!-- Tab 1: Interactive Evolution Line Explorer -->
+      <section id="tab-evos" class="shrine-tab-panel active">
+        <div class="digi-shell">
+          <div class="digi-core">
+            <div class="shrine-panel-head">
+              <h2>Digivolution Tree Explorer</h2>
+              <span class="shrine-pill" id="digi-line-pill">Line: Courage (Agumon)</span>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px;" id="digi-line-buttons"></div>
+            <div id="digi-evo-chain" class="digi-evo-chain"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Hardware Chronicle -->
+      <section id="tab-history" class="shrine-tab-panel">
+        <div class="digi-shell">
+          <div class="digi-core">
+            <div class="shrine-panel-head">
+              <h2>V-Pet &amp; Digivice Hardware Lineage</h2>
+              <span class="shrine-pill">1997 – PRESENT</span>
+            </div>
+            <div class="roster-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+              <div class="digi-tile" style="cursor:default;text-align:left;align-items:flex-start;">
+                <span class="shrine-pill">1997</span>
+                <p class="roster-name">Digital Monster Ver.1</p>
+                <p class="roster-meta">Brick LCD keychain V-Pet introducing battle link-prongs and branching training routes.</p>
+              </div>
+              <div class="digi-tile" style="cursor:default;text-align:left;align-items:flex-start;">
+                <span class="shrine-pill">1999</span>
+                <p class="roster-name">Digivice Adventure</p>
+                <p class="roster-meta">Pedometer quest device walking alongside File Island partners through step battles.</p>
+              </div>
+              <div class="digi-tile" style="cursor:default;text-align:left;align-items:flex-start;">
+                <span class="shrine-pill">2017</span>
+                <p class="roster-name">Digital Monster Ver.20th</p>
+                <p class="roster-meta">Anniversary dual-raising handheld supporting Jogress fusion &amp; Omegamon unlocks.</p>
+              </div>
+              <div class="digi-tile" style="cursor:default;text-align:left;align-items:flex-start;">
+                <span class="shrine-pill">2022</span>
+                <p class="roster-name">Vital Bracelet BE</p>
+                <p class="roster-meta">Full-color TFT wearable tracker powered by BEMemory cards and daily step training.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const DIGI_THEMES = {
+        file: { label: 'File Island', accent: '#2563EB', accent2: '#FACC15', bgTop: '#0C4A6E', bgBottom: '#060D28' },
+        crest: { label: 'Courage Flame', accent: '#EA580C', accent2: '#D6FF2B', bgTop: '#9A3412', bgBottom: '#140804' },
+        angel: { label: 'Holy Circuit', accent: '#EC4899', accent2: '#38BDF8', bgTop: '#831843', bgBottom: '#090D24' },
+      };
+
+      const LINES = [
+        {
+          id: 'courage',
+          label: 'Courage Line (Agumon)',
+          stages: [
+            { stage: 'Baby II', name: 'Koromon', img: '/assets/shrines/digimon/partners/koromon.png' },
+            { stage: 'Rookie', name: 'Agumon', img: '/assets/shrines/digimon/partners/agumon.png' },
+            { stage: 'Champion', name: 'Greymon', img: '/assets/shrines/digimon/partners/greymon.png' },
+            { stage: 'Mega', name: 'WarGreymon', img: '/assets/shrines/digimon/partners/wargreymon.png' },
+          ],
+        },
+        {
+          id: 'friendship',
+          label: 'Friendship Line (Gabumon)',
+          stages: [
+            { stage: 'Rookie', name: 'Gabumon', img: '/assets/shrines/digimon/partners/gabumon.png' },
+            { stage: 'Champion', name: 'Garurumon', img: '/assets/shrines/digimon/partners/garurumon.png' },
+          ],
+        },
+        {
+          id: 'hope',
+          label: 'Hope & Light (Patamon · Tailmon)',
+          stages: [
+            { stage: 'Baby II', name: 'Tokomon', img: '/assets/shrines/digimon/partners/tokomon.png' },
+            { stage: 'Rookie', name: 'Patamon', img: '/assets/shrines/digimon/partners/patamon.png' },
+            { stage: 'Champion', name: 'Angemon', img: '/assets/shrines/digimon/partners/angemon.png' },
+            { stage: 'Ultimate', name: 'Angewomon', img: '/assets/shrines/digimon/partners/angewomon.png' },
+          ],
+        },
+      ];
+
+      let activeLine = LINES[0];
+
+      function renderEvoLine () {
+        document.getElementById('digi-line-pill').innerText = `Line: ${activeLine.label}`;
+        const btnBox = document.getElementById('digi-line-buttons');
+        btnBox.innerHTML = '';
+        LINES.forEach((l) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = `shrine-btn${l.id === activeLine.id ? '' : ' shrine-btn--secondary'}`;
+          b.innerText = l.label;
+          b.addEventListener('click', () => {
+            activeLine = l;
+            playShrineTone(640, 0.08, 'triangle', 0.05);
+            renderEvoLine();
+          });
+          btnBox.appendChild(b);
+        });
+
+        const chain = document.getElementById('digi-evo-chain');
+        chain.innerHTML = '';
+        activeLine.stages.forEach((s) => {
+          const card = document.createElement('div');
+          card.className = 'digi-tile';
+          card.style.cursor = 'default';
+          card.innerHTML = `
+            <span class="shrine-pill">${s.stage}</span>
+            <div class="digi-sprite-box"><img src="${s.img}" alt="${s.name}" decoding="async" /></div>
+            <p class="roster-name">${s.name}</p>
+          `;
+          chain.appendChild(card);
+        });
+      }
+
+      initPage();
+      initShrineTabs();
+      initShrineThemes('digi-shrine-theme', DIGI_THEMES, 'file');
+      renderEvoLine();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,108 @@
+h1 {
+  margin: 0 0 32px 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 56px;
+  color: #FFFFFF;
+  text-shadow: 0 0 24px rgba(56, 189, 248, 0.45);
+  text-align: center;
+
+  @media screen and (max-width: 767px) {
+    margin-top: 68px;
+    font-size: 40px;
+  }
+}
+
+#pages-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  gap: 64px;
+
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    padding: 16px;
+    gap: 24px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    max-width: 991px;
+    max-height: 700px;
+  }
+
+  @media only screen and (min-width: 992px) {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    max-width: 992px;
+    max-height: 768px;
+  }
+
+  @media only screen and (min-width: 1200px) {
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    max-width: 992px;
+    max-height: 800px;
+  }
+}
+
+.page-link {
+  height: 300px;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--transparent-white-color);
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 8px var(--transparent-purple-color);
+}
+
+.page-link:hover {
+  box-shadow: 0 0 12px var(--transparent-purple-color);
+}
+
+.page-link img {
+  position: absolute;
+}
+
+.page-link:hover img {
+  filter: brightness(105%);
+  transform: rotate(-5deg);
+  transition: 200ms linear all;
+}
+
+.page-link:hover span {
+  text-shadow: 0 0 8px var(--transparent-purple-color);
+}
+
+.page-name {
+  position: absolute;
+  bottom: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  line-height: 1.1;
+  font-family: var(--font-poster);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #FFFFFF;
+  background: #060E2E;
+  border: 2px solid #D6FF2B;
+  border-radius: 999px;
+  padding: 6px 20px;
+  box-shadow: 0 6px 14px rgba(4, 10, 34, 0.38);
+}
+
+#radio img {
+  margin-left: 32px;
+}

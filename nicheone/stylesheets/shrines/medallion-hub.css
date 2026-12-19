@@ -1,0 +1,172 @@
+/* Shared Animal-Crossing-style 3-Medallion Shrine Hub */
+body.has-medallion-hub {
+  background: var(--bg-body, #155DFC);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px 56px;
+}
+
+/* Override heavy dark backdrop when on the clean hub landing view */
+body.has-medallion-hub:not(.shrine-section-open),
+body.shrine-universe.has-medallion-hub:not(.shrine-section-open) {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+body.has-medallion-hub:not(.shrine-section-open)::after {
+  display: none !important;
+}
+
+body.has-medallion-hub:not(.shrine-section-open) #shrine-wrap {
+  display: none;
+}
+
+body.has-medallion-hub.shrine-section-open .medallion-hub {
+  display: none;
+}
+
+.medallion-hub {
+  width: min(100%, 1080px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+}
+
+.medallion-hub h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: #FFFFFF;
+  text-shadow: 0 4px 24px rgba(4, 10, 34, 0.35);
+  text-align: center;
+}
+
+.medallion-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 54px;
+  width: 100%;
+
+  @media only screen and (max-width: 767px) {
+    gap: 34px;
+  }
+}
+
+.medallion-card {
+  position: relative;
+  width: 268px;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background: rgba(242, 246, 255, 0.94);
+  border: 3px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 18px 36px rgba(4, 10, 34, 0.28), 0 0 0 6px rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 28px;
+  transition: transform 220ms var(--ease-expo), box-shadow 220ms var(--ease-expo);
+}
+
+.medallion-card:hover {
+  transform: translate3d(0, -6px, 0) scale(1.03);
+  box-shadow: 0 24px 44px rgba(4, 10, 34, 0.36), 0 0 0 8px rgba(214, 255, 43, 0.38);
+}
+
+.medallion-card img {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  transition: transform 220ms var(--ease-expo);
+  filter: drop-shadow(0 6px 10px rgba(6, 14, 46, 0.22));
+}
+
+.medallion-card img.medallion-img-cover {
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  object-fit: cover;
+  object-position: top center;
+  filter: none;
+}
+
+.medallion-card:has(.medallion-img-cover) {
+  padding: 0;
+}
+
+.medallion-card:hover img {
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.medallion-name {
+  position: absolute;
+  bottom: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--font-poster);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #FFFFFF;
+  background: #060E2E;
+  border: 2px solid #D6FF2B;
+  border-radius: 999px;
+  padding: 6px 20px;
+  box-shadow: 0 6px 14px rgba(4, 10, 34, 0.38);
+}
+
+.medallion-back-link {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #E0F2FE;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(6, 14, 46, 0.55);
+  border: 1.5px solid rgba(191, 219, 254, 0.45);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.medallion-back-link:hover {
+  background: #D6FF2B;
+  border-color: #0D0E12;
+  color: #0D0E12;
+}
+
+.hub-return-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 2px solid #D6FF2B;
+  background: #060E2E;
+  color: #D6FF2B;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+
+.hub-return-btn:hover {
+  background: #D6FF2B;
+  color: #060E2E;
+}
