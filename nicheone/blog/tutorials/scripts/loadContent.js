@@ -64,7 +64,7 @@ function loadEntries() {
   tutorials.forEach((tutorial) => {
     // The link containing the CMD
     const a = document.createElement('a');
-    a.href = `/blog/tutorials/site/${tutorial.path}`;
+    a.href = `/Lochan-web/nicheone/blog/tutorials/site/${tutorial.path}`;
     a.title = tutorial.title;
 
     // Parent container of the whole CMD
@@ -79,7 +79,7 @@ function loadEntries() {
     const programName = document.createElement('div');
     programName.className = 'program-name';
     const img = document.createElement('img');
-    img.src = '/assets/blog/tutorials/ui/cmd-icon.svg';
+    img.src = '/Lochan-web/nicheone/assets/blog/tutorials/ui/cmd-icon.svg';
     img.height = 16;
     img.alt = '';
     programName.appendChild(img);
@@ -125,7 +125,7 @@ function loadEntries() {
     // Add the New highlight
     if (tutorial.isNew) {
       const newHighlight = document.createElement('img');
-      newHighlight.src = '/assets/common/chao-new.gif';
+      newHighlight.src = '/Lochan-web/nicheone/assets/common/chao-new.gif';
       newHighlight.className = 'new-highlight';
       a.appendChild(newHighlight);
     }

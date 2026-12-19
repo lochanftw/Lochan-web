@@ -1,7 +1,7 @@
 @font-face {
   font-family: 'AnimalCrossingFont';
   font-display: swap;
-  src: url('/assets/games/ac-game/fonts/dialog.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/games/ac-game/fonts/dialog.woff2') format('woff2');
 }
 
 @keyframes blinking {
@@ -19,7 +19,7 @@
 }
 
 #splash-screen {
-  background-image: url('/assets/games/ac-game/ui/splash.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/ac-game/ui/splash.png');
   background-color: #81C9A4;
   position: absolute;
   top: -16px;
@@ -260,7 +260,7 @@ canvas {
 }
 
 #dialog-name-container {
-  background-image: url('/assets/games/ac-game/ui/button.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/ac-game/ui/button.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: fit-content 20px;
@@ -282,7 +282,7 @@ canvas {
 }
 
 #dialog-text-container {
-  background-image: url('/assets/games/ac-game/ui/dialogue.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/ac-game/ui/dialogue.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: 328px 100px;
@@ -302,7 +302,7 @@ canvas {
 }
 
 #options-container {
-  background-image: url('/assets/games/ac-game/ui/options.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/ac-game/ui/options.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100% 100%;

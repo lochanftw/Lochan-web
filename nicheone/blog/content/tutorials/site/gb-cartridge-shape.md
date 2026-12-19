@@ -1,6 +1,6 @@
 # Gameboy Cartridge Shape
 
-For my <a href="/blog/reviews" target="_target">Reviews</a> page, I have a set of cartridge-looking links. Something like this:
+For my <a href="/Lochan-web/nicheone/blog/reviews" target="_target">Reviews</a> page, I have a set of cartridge-looking links. Something like this:
 
 <div class="cartridge">
   <span class="shadow"></span>
@@ -21,7 +21,7 @@ For my <a href="/blog/reviews" target="_target">Reviews</a> page, I have a set o
   </div>
   <div class="central-area">
     <div class="game-image">
-      <img src="/assets/blog/reviews/games/digimon-vital-bracelet/cartridge.webp" alt="Digimon Vital Bracelet cover">
+      <img src="/Lochan-web/nicheone/assets/blog/reviews/games/digimon-vital-bracelet/cartridge.webp" alt="Digimon Vital Bracelet cover">
     </div>
   </div>
   <div class="details">
@@ -219,7 +219,7 @@ And the following code within the `body` of your HTML. Make sure you're using th
   </div>
   <div class="central-area">
     <div class="game-image">
-      <img src="/assets/blog/reviews/games/digimon-vital-bracelet/cartridge.webp" alt="Digimon Vital Bracelet cover">
+      <img src="/Lochan-web/nicheone/assets/blog/reviews/games/digimon-vital-bracelet/cartridge.webp" alt="Digimon Vital Bracelet cover">
     </div>
   </div>
   <div class="details">

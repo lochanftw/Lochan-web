@@ -1,29 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+  <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Tutorial to create your own music player">
     <meta name="keywords" content="coding tutorial, music player, music, coding, programming, tutorial">
     <meta name="author" content="Kolala">
     <title>Niche - Music Player Tutorial</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/stylesheets/blog/entry.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/stylesheets/blog/tutorials/music-player.css" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script type="text/javascript" src="/scripts/vendor/showdown.min.js"></script>
-    <link href="/scripts/vendor/prism.min.css" rel="stylesheet" />
-    <script src="/scripts/vendor/prism.min.js"></script>
-    <script src="/scripts/fetchContent.js"></script>
-    <script src="/scripts/common.js"></script>
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/blog/entry.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/blog/tutorials/music-player.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script type="text/javascript" src="/Lochan-web/nicheone/scripts/vendor/showdown.min.js"></script>
+    <link href="/Lochan-web/nicheone/scripts/vendor/prism.min.css" rel="stylesheet" />
+    <script src="/Lochan-web/nicheone/scripts/vendor/prism.min.js"></script>
+    <script src="/Lochan-web/nicheone/scripts/fetchContent.js"></script>
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
   </head>
   <body>
     <div id="content">
       <div class="page-title-container">
-        <a id="title-tutorials" href="/blog/tutorials">
+        <a id="title-tutorials" href="/Lochan-web/nicheone/blog/tutorials">
           <img
             alt="Tutorials"
-            src="/assets/blog/tutorials/ui/title.png"
+            src="/Lochan-web/nicheone/assets/blog/tutorials/ui/title.png"
             width="300"
           />
         </a>
@@ -36,36 +36,36 @@
     <img
       id="clippy"
       alt="Decorative image of Clippy, the assistant from older Windows versions."
-      src="/assets/blog/ui/clippy.png"
+      src="/Lochan-web/nicheone/assets/blog/ui/clippy.png"
       width="200px"
     />
 
     <img
       id="rover"
       alt="Decorative image of Rover, the assistant from older Windows versions."
-      src="/assets/blog/ui/rover.png"
+      src="/Lochan-web/nicheone/assets/blog/ui/rover.png"
       width="100px"
     />
 
-    <img id="background-img" alt="" src="/assets/blog/ui/code-rain.webp"/>
+    <img id="background-img" alt="" src="/Lochan-web/nicheone/assets/blog/ui/code-rain.webp"/>
 
     <div id="music-player">
       <div id="track-list"></div>
       <div id="controls">
         <button id="control-prev" onclick="onPrevClick()">
-          <img alt="Previous track" title="Previous track" src="/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+          <img alt="Previous track" title="Previous track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
         </button>
         <button id="control-play" onclick="onPlayPauseClick()">
-          <img alt="Play" title="Play" src="/assets/shrines/animal-crossing/icons/play-icon.svg" />
+          <img alt="Play" title="Play" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/play-icon.svg" />
         </button>
         <button id="control-pause" style="display: none;" onclick="onPlayPauseClick()">
-          <img alt="Pause" title="Pause" src="/assets/shrines/animal-crossing/icons/pause-icon.svg" />
+          <img alt="Pause" title="Pause" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/pause-icon.svg" />
         </button>
         <button id="control-stop" onclick="onStopClick()">
-          <img alt="Stop" title="Stop" src="/assets/shrines/animal-crossing/icons/stop-icon.svg" />
+          <img alt="Stop" title="Stop" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/stop-icon.svg" />
         </button>
         <button id="control-next" onclick="onNextClick()">
-          <img alt="Next track" title="Next track" src="/assets/shrines/animal-crossing/icons/next-icon.svg" />
+          <img alt="Next track" title="Next track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/next-icon.svg" />
         </button>
       </div>
       <div id="play-modes">
@@ -83,7 +83,7 @@
     </div>
   </body>
   <script>
-    fetchContent('/blog/content/tutorials/site/music-player.md');
+    fetchContent('/Lochan-web/nicheone/blog/content/tutorials/site/music-player.md');
     initPage();
 
     const TRACKS = {

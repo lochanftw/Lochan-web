@@ -441,7 +441,7 @@ async function initStickersPage () {
 
   const stats = document.getElementById('sticker-stats');
   try {
-    const res = await fetch('/stickers/data/catalog.json');
+    const res = await fetch('/Lochan-web/nicheone/stickers/data/catalog.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const rawCats = data.categories || [];

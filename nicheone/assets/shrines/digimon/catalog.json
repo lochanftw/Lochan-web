@@ -5,7 +5,7 @@
     "level": "Child",
     "type": "Reptile",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/agumon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/agumon.png"
   },
   {
     "id": "gabumon",
@@ -13,7 +13,7 @@
     "level": "Child",
     "type": "Reptile",
     "attribute": "Data",
-    "src": "/assets/shrines/digimon/partners/gabumon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/gabumon.png"
   },
   {
     "id": "patamon",
@@ -21,7 +21,7 @@
     "level": "Child",
     "type": "Mammal",
     "attribute": "Data",
-    "src": "/assets/shrines/digimon/partners/patamon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/patamon.png"
   },
   {
     "id": "tentomon",
@@ -29,7 +29,7 @@
     "level": "Child",
     "type": "Insect",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/tentomon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/tentomon.png"
   },
   {
     "id": "gomamon",
@@ -37,7 +37,7 @@
     "level": "Child",
     "type": "Marine Beast",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/gomamon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/gomamon.png"
   },
   {
     "id": "palmon",
@@ -45,7 +45,7 @@
     "level": "Child",
     "type": "Plant",
     "attribute": "Data",
-    "src": "/assets/shrines/digimon/partners/palmon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/palmon.png"
   },
   {
     "id": "koromon",
@@ -53,7 +53,7 @@
     "level": "Baby II",
     "type": "Lesser",
     "attribute": "Data",
-    "src": "/assets/shrines/digimon/partners/koromon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/koromon.png"
   },
   {
     "id": "tokomon",
@@ -61,7 +61,7 @@
     "level": "Baby II",
     "type": "Lesser",
     "attribute": "Data",
-    "src": "/assets/shrines/digimon/partners/tokomon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/tokomon.png"
   },
   {
     "id": "greymon",
@@ -69,7 +69,7 @@
     "level": "Adult",
     "type": "Dinosaur",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/greymon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/greymon.png"
   },
   {
     "id": "garurumon",
@@ -77,7 +77,7 @@
     "level": "Adult",
     "type": "Beast",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/garurumon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/garurumon.png"
   },
   {
     "id": "angemon",
@@ -85,7 +85,7 @@
     "level": "Adult",
     "type": "Angel",
     "attribute": "Vaccine",
-    "src": "/assets/shrines/digimon/partners/angemon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/angemon.png"
   },
   {
     "id": "angewomon",
@@ -93,7 +93,7 @@
     "level": "Perfect",
     "type": "Angel",
     "attribute": "Free",
-    "src": "/assets/shrines/digimon/partners/angewomon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/angewomon.png"
   },
   {
     "id": "guilmon",
@@ -101,6 +101,6 @@
     "level": "Child",
     "type": "Reptile",
     "attribute": "Virus",
-    "src": "/assets/shrines/digimon/partners/guilmon.png"
+    "src": "/Lochan-web/nicheone/assets/shrines/digimon/partners/guilmon.png"
   }
 ]

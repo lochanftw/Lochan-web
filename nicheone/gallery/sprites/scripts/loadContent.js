@@ -6,15 +6,15 @@ const gallerySectionData = [
     title: 'Cat Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/bob.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/bob.png',
         alt: 'Bob spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/kiki.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/kiki.png',
         alt: 'Kiki spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/mitzi.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/mitzi.png',
         alt: 'Mitzi spritesheet',
       },
     ],
@@ -24,11 +24,11 @@ const gallerySectionData = [
     title: 'Dog Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/cookie.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/cookie.png',
         alt: 'Cookie spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/biskit.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/biskit.png',
         alt: 'Biskit spritesheet',
       },
     ],
@@ -38,15 +38,15 @@ const gallerySectionData = [
     title: 'Koala Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/lyman.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/lyman.png',
         alt: 'Lyman spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/melba.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/melba.png',
         alt: 'Melba spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/sydney.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/sydney.png',
         alt: 'Sydney spritesheet',
       },
     ],
@@ -56,11 +56,11 @@ const gallerySectionData = [
     title: 'Rabbit Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/dotty.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/dotty.png',
         alt: 'Dotty spritesheet',
       },
       {
-        src: '/assets/games/ac-game/npcs/coco.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/coco.png',
         alt: 'Coco spritesheet',
       },
     ],
@@ -70,7 +70,7 @@ const gallerySectionData = [
     title: 'Frog Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/henry.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/henry.png',
         alt: 'Henry spritesheet',
       },
     ],
@@ -80,7 +80,7 @@ const gallerySectionData = [
     title: 'Hamster Villagers',
     images: [
       {
-        src: '/assets/games/ac-game/npcs/marlo.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/npcs/marlo.png',
         alt: 'Marlo spritesheet',
       },
     ],
@@ -90,7 +90,7 @@ const gallerySectionData = [
     title: 'Trees',
     images: [
       {
-        src: '/assets/games/ac-game/trees/tree.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/trees/tree.png',
         alt: 'Tree spritesheet',
       },
     ],
@@ -100,35 +100,35 @@ const gallerySectionData = [
     title: 'Flowers',
     images: [
       {
-        src: '/assets/games/ac-game/background/bloom_dandelions.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/bloom_dandelions.png',
         alt: 'Bloom dandelions spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/young_dandelions.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/young_dandelions.png',
         alt: 'Young dandelions spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/red_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/red_pansies.png',
         alt: 'Red pansies spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/white_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/white_pansies.png',
         alt: 'White pansies spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/yellow_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/yellow_pansies.png',
         alt: 'Yellow pansies spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/red_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/red_tulips.png',
         alt: 'Red tulips spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/white_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/white_tulips.png',
         alt: 'White tulips spritesheet',
       },
       {
-        src: '/assets/games/ac-game/background/yellow_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/background/yellow_tulips.png',
         alt: 'Yellow tulips spritesheet',
       },
     ],
@@ -138,63 +138,63 @@ const gallerySectionData = [
     title: 'Items',
     images: [
       {
-        src: '/assets/games/ac-game/items/apple.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/apple.png',
         alt: 'Apple item icon',
       },
       {
-        src: '/assets/games/ac-game/items/cherry.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/cherry.png',
         alt: 'Cherry item icon',
       },
       {
-        src: '/assets/games/ac-game/items/lemon.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/lemon.png',
         alt: 'Lemon item icon',
       },
       {
-        src: '/assets/games/ac-game/items/orange.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/orange.png',
         alt: 'Orange item icon',
       },
       {
-        src: '/assets/games/ac-game/items/peach.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/peach.png',
         alt: 'Peach item icon',
       },
       {
-        src: '/assets/games/ac-game/items/persimmon.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/persimmon.png',
         alt: 'Persimmon item icon',
       },
       {
-        src: '/assets/games/ac-game/items/bloom_dandelions.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/bloom_dandelions.png',
         alt: 'Bloom dandelions item icon',
       },
       {
-        src: '/assets/games/ac-game/items/young_dandelions.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/young_dandelions.png',
         alt: 'Young dandelions item icon',
       },
       {
-        src: '/assets/games/ac-game/items/red_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/red_pansies.png',
         alt: 'Red pansies item icon',
       },
       {
-        src: '/assets/games/ac-game/items/white_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/white_pansies.png',
         alt: 'White pansies item icon',
       },
       {
-        src: '/assets/games/ac-game/items/yellow_pansies.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/yellow_pansies.png',
         alt: 'Yellow pansies item icon',
       },
       {
-        src: '/assets/games/ac-game/items/red_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/red_tulips.png',
         alt: 'Red tulips item icon',
       },
       {
-        src: '/assets/games/ac-game/items/white_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/white_tulips.png',
         alt: 'White tulips item icon',
       },
       {
-        src: '/assets/games/ac-game/items/yellow_tulips.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/yellow_tulips.png',
         alt: 'Yellow tulips item icon',
       },
       {
-        src: '/assets/games/ac-game/items/leaf.png',
+        src: '/Lochan-web/nicheone/assets/games/ac-game/items/leaf.png',
         alt: 'Leaf item icon',
       },
     ]

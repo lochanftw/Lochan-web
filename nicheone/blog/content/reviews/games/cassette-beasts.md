@@ -1,6 +1,6 @@
 # Cassette Beasts
 
-<img alt="Cassette Beasts Cover" class="banner" src="/assets/blog/reviews/games/cassette-beasts/cover.webp" />
+<img alt="Cassette Beasts Cover" class="banner" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/cover.webp" />
 
 I finally had the time to write this review, yay! It’s been a while since I played Cassette Beasts, but I received my copy of Hello Kitty Island Adventure right after I finished it, then Christmas came around and in the end here I am, writing this months later with the stuff I remember. Hopefully I don't forget anything!
 
@@ -10,9 +10,9 @@ The game mixes some sort of pixel art (kinda?) with effects that give it a moder
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Cherry Meadow" title="This is the Cherry Meadow area. Also, not me trying to reach this region super early in the game just because I thought it looked pretty and nearly dying in a fight lol" src="/assets/blog/reviews/games/cassette-beasts/cherry-meadow.webp" width="80%" />
-    <img alt="Autumn Hill" title="Kinda like the crunchy feel of Autumn Hill. It's my other favorite alongside the Cherry Meadow." src="/assets/blog/reviews/games/cassette-beasts/autumn-hill.webp" width="80%" />
-    <img alt="Team Menu" title="Stuff like this is what I mean with all the menus matching the general aesthetic rather than just being generic." src="/assets/blog/reviews/games/cassette-beasts/team-menu.webp" width="80%" />
+    <img alt="Cherry Meadow" title="This is the Cherry Meadow area. Also, not me trying to reach this region super early in the game just because I thought it looked pretty and nearly dying in a fight lol" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/cherry-meadow.webp" width="80%" />
+    <img alt="Autumn Hill" title="Kinda like the crunchy feel of Autumn Hill. It's my other favorite alongside the Cherry Meadow." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/autumn-hill.webp" width="80%" />
+    <img alt="Team Menu" title="Stuff like this is what I mean with all the menus matching the general aesthetic rather than just being generic." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/team-menu.webp" width="80%" />
   </div>
 </div>
 
@@ -22,11 +22,11 @@ The creatures themselves mix real-life concepts with animals for the most part. 
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Bansheep" title="My starter! But also, 'moody floating sheep' according to the official wiki lol It's such a vibe the way they float with their sleepy look" src="/assets/blog/reviews/games/cassette-beasts/bansheep.png" width="20%" />
-    <img alt="Dandylion" title="Just look at that silly face, with its tongue out and no functional braincells! Super cute :D" src="/assets/blog/reviews/games/cassette-beasts/dandylion.png" width="20%" />
-    <img alt="Jumpkin" title="It's always a good time for Halloween. I didn't know this guy was a thing but damn, are they cute!" src="/assets/blog/reviews/games/cassette-beasts/jumpkin.png" width="20%" />
-    <img alt="Spitzfyre" title="It seems like Pombomb, the pre-evo, gets all the attention, but personally I prefer the pilot version of the pomeranian with googles and silly tongue out" src="/assets/blog/reviews/games/cassette-beasts/spitzfyre.png" width="20%" />
-    <img alt="Djinn Entonic" title="This guy is just a dude serving drinks and I love it. But hey, family-friendly drinks, because this is a game for minors and they needed it to stay that way" src="/assets/blog/reviews/games/cassette-beasts/djinn_entonic.png" width="20%" />
+    <img alt="Bansheep" title="My starter! But also, 'moody floating sheep' according to the official wiki lol It's such a vibe the way they float with their sleepy look" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/bansheep.png" width="20%" />
+    <img alt="Dandylion" title="Just look at that silly face, with its tongue out and no functional braincells! Super cute :D" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/dandylion.png" width="20%" />
+    <img alt="Jumpkin" title="It's always a good time for Halloween. I didn't know this guy was a thing but damn, are they cute!" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/jumpkin.png" width="20%" />
+    <img alt="Spitzfyre" title="It seems like Pombomb, the pre-evo, gets all the attention, but personally I prefer the pilot version of the pomeranian with googles and silly tongue out" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/spitzfyre.png" width="20%" />
+    <img alt="Djinn Entonic" title="This guy is just a dude serving drinks and I love it. But hey, family-friendly drinks, because this is a game for minors and they needed it to stay that way" src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/djinn_entonic.png" width="20%" />
   </div>
 </div>
 
@@ -36,8 +36,8 @@ There were a couple of things that I particularly loved from the creatures and t
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Combat screen with two fusions fighting" title="Here, fusion vs. fusion during a raid. They mix two beasts of any kind, including their types, attacks and stats, making them stronger. Each has its own design." src="/assets/blog/reviews/games/cassette-beasts/fusion.webp" width="80%" />
-    <img alt="An entry from the bestiary" title="This would be a not-too-spoily entry of the bestiary with that second piece of info. In this case it's a pretty obvious one, but still like to see it." src="/assets/blog/reviews/games/cassette-beasts/bestiary.webp" width="80%" />
+    <img alt="Combat screen with two fusions fighting" title="Here, fusion vs. fusion during a raid. They mix two beasts of any kind, including their types, attacks and stats, making them stronger. Each has its own design." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/fusion.webp" width="80%" />
+    <img alt="An entry from the bestiary" title="This would be a not-too-spoily entry of the bestiary with that second piece of info. In this case it's a pretty obvious one, but still like to see it." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/bestiary.webp" width="80%" />
   </div>
 </div>
 
@@ -47,8 +47,8 @@ My personal favorite is Felix, with whom I loved to travel from the moment I met
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Some of the game's partners" title="These are some of the partners you'll have during the game. From this particular bunch, Meredith (center) is my favorite. She's only second to Felix TBH That upside-down smiley summarizes her very well." src="/assets/blog/reviews/games/cassette-beasts/partners.webp" width="80%" />
-    <img alt="Felix" title="And here's my guy saying hi :D Pity I didn't get screenshots during the game to show a better scenery. Such kind eyes and so laid back. I can also relate to some of the life experiences he mentions." src="/assets/blog/reviews/games/cassette-beasts/felix.webp" width="80%" />
+    <img alt="Some of the game's partners" title="These are some of the partners you'll have during the game. From this particular bunch, Meredith (center) is my favorite. She's only second to Felix TBH That upside-down smiley summarizes her very well." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/partners.webp" width="80%" />
+    <img alt="Felix" title="And here's my guy saying hi :D Pity I didn't get screenshots during the game to show a better scenery. Such kind eyes and so laid back. I can also relate to some of the life experiences he mentions." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/felix.webp" width="80%" />
   </div>
 </div>
 
@@ -60,8 +60,8 @@ On top of those new ways of relating types, the AP (action points, I think) limi
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Battle Menu" title="Here's the battle menu with its cassette aesthetic. The Passive skills happen automatically under different conditions (defeating an opponent, beginning of the fight, etc.). The orange dots are the AP necessary to be able to use an attack. And then the description can include how many opponents are affected, status effects, additional effects if the attack comes from a fancier sticker, etc. At first it looks like a lot, but you get used to it. I just can't mention everything in this review." src="/assets/blog/reviews/games/cassette-beasts/battle-menu.webp" width="80%" />
-    <img alt="Raid Menu" title="There are multiple types of fights as well. You get wild encounters, raids where you fight fusions, trainers, ranger captains (similar to gym leaders but not) and special monsters that I'm not going to spoil for the story's sake. I'm probably leaving something out." src="/assets/blog/reviews/games/cassette-beasts/raid.webp" width="80%" />
+    <img alt="Battle Menu" title="Here's the battle menu with its cassette aesthetic. The Passive skills happen automatically under different conditions (defeating an opponent, beginning of the fight, etc.). The orange dots are the AP necessary to be able to use an attack. And then the description can include how many opponents are affected, status effects, additional effects if the attack comes from a fancier sticker, etc. At first it looks like a lot, but you get used to it. I just can't mention everything in this review." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/battle-menu.webp" width="80%" />
+    <img alt="Raid Menu" title="There are multiple types of fights as well. You get wild encounters, raids where you fight fusions, trainers, ranger captains (similar to gym leaders but not) and special monsters that I'm not going to spoil for the story's sake. I'm probably leaving something out." src="/Lochan-web/nicheone/assets/blog/reviews/games/cassette-beasts/raid.webp" width="80%" />
   </div>
 </div>
 

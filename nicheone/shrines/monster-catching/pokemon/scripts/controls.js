@@ -435,7 +435,7 @@ function loadThemeList () {
     themeBtn.addEventListener('click', () => changeTheme(theme));
 
     const themeIcon = document.createElement('img');
-    themeIcon.src = `/assets/shrines/pokemon/landing/pokemon-icons/${theme}.png`;
+    themeIcon.src = `/Lochan-web/nicheone/assets/shrines/pokemon/landing/pokemon-icons/${theme}.png`;
     themeIcon.alt = '';
 
     const themeName = document.createElement('span');
@@ -472,7 +472,7 @@ function changeTheme (newTheme, isInit) {
 
   // Change the background
   const body = document.getElementsByTagName('body')[0];
-  body.style.backgroundImage = `url('/assets/shrines/pokemon/landing/backgrounds/${theme}.png')`;
+  body.style.backgroundImage = `url('/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/${theme}.png')`;
   switch (theme) {
     case 'squirtle':
       body.style.backgroundPositionY = '-124px';
@@ -517,13 +517,13 @@ function changeTheme (newTheme, isInit) {
     const linkIcons = document.getElementsByClassName(`${name}-icon`);
     for (var index = 0; index < linkIcons.length; index++) {
       const imageName = themeColors[`${name}_icon`];
-      linkIcons[index].src = `/assets/shrines/pokemon/landing/berry-icons/${imageName}.png`;
+      linkIcons[index].src = `/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/${imageName}.png`;
     }
   });
 
   // Change the icon of the selected theme
   const selectedThemeIcon = document.getElementById('selected-theme-icon');
-  selectedThemeIcon.src = `/assets/shrines/pokemon/landing/pokemon-icons/${theme}.png`;
+  selectedThemeIcon.src = `/Lochan-web/nicheone/assets/shrines/pokemon/landing/pokemon-icons/${theme}.png`;
   selectedThemeIcon.alt = `Selected theme: ${theme}`;
 
   // Highlight the selected theme in the list

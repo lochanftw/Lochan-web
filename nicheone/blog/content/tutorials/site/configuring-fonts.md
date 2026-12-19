@@ -52,7 +52,7 @@ When you select a font, you can see in the right side of the page a Download but
 ```css
 @font-face {
   font-family: 'UnownFont'; /* Name you want to give it */
-  src: url('/stylesheets/tutorials/unown.ttf') format('truetype'); /* Your file location, using the right format */
+  src: url('/Lochan-web/nicheone/stylesheets/tutorials/unown.ttf') format('truetype'); /* Your file location, using the right format */
 }
 
 .unown-example {
@@ -84,10 +84,10 @@ I just use <a href="https://cloudconvert.com/" target="_blank">cloudconvert</a> 
 ```css
 @font-face {
   font-family: 'UnownFont';
-  src: url('/stylesheets/tutorials/unown.eot');
-  src: url('/stylesheets/tutorials/unown.woff2') format('woff2'),
-       url('/stylesheets/tutorials/unown.woff') format('woff'),
-       url('/stylesheets/tutorials/unown.ttf') format('truetype');
+  src: url('/Lochan-web/nicheone/stylesheets/tutorials/unown.eot');
+  src: url('/Lochan-web/nicheone/stylesheets/tutorials/unown.woff2') format('woff2'),
+       url('/Lochan-web/nicheone/stylesheets/tutorials/unown.woff') format('woff'),
+       url('/Lochan-web/nicheone/stylesheets/tutorials/unown.ttf') format('truetype');
 }
 ```
 

@@ -1,6 +1,6 @@
 # Tiny Chao Garden Changelog
 
-These entries detail any updates I do for the <a href="/games/chao-garden" target="_blank">Tiny Chao Garden</a>. If you want to check how it works and what I plan on adding, check the blog entry <a href="/blog/site-notes/todos/chao-garden" target="_blank">here</a>.
+These entries detail any updates I do for the <a href="/Lochan-web/nicheone/games/chao-garden" target="_blank">Tiny Chao Garden</a>. If you want to check how it works and what I plan on adding, check the blog entry <a href="/Lochan-web/nicheone/blog/site-notes/todos/chao-garden" target="_blank">here</a>.
 
 ## Date: 27/08/2025
 
@@ -8,7 +8,7 @@ I started working on the rock-paper-scissors minigame. I have the necessary spri
 
 ## Date: 24/08/2025
 
-Small update today to reduce the size of the fruit as your chao eats it. It seems easier than it is, because I had to both reduce the size and redraw it in a new position closer to chao based on its new size. Otherwise it ends up looking like the chao is eating air <img alt="Laughing emoji" title="lol" src="/assets/common/emojis/laugh.png" height="16" />
+Small update today to reduce the size of the fruit as your chao eats it. It seems easier than it is, because I had to both reduce the size and redraw it in a new position closer to chao based on its new size. Otherwise it ends up looking like the chao is eating air <img alt="Laughing emoji" title="lol" src="/Lochan-web/nicheone/assets/common/emojis/laugh.png" height="16" />
 
 It still needs some tweaks to make it more precise but I'm leaving it as it is until I have more interactive items. I don't want to code something super complex only to realize that it doesn't work for toys.
 
@@ -20,7 +20,7 @@ Now buying fruit finally looks like feeding! Or almost. The chao animation is th
 
 ## Date: 20/08/2025
 
-I've added the Tiny Chao Garden music. To be honest, the hardest part was finding the tune, because I kept getting versions that were similar but not quite there. Maybe there were different ones and I just didn't know? I haven't been able to find the SFX though. I keep getting all the other effects in the game (rings, damage, etc.) but not the chao ones... <img alt="Crying emoji" title="crying" src="/assets/common/emojis/crying.png" height="16" />
+I've added the Tiny Chao Garden music. To be honest, the hardest part was finding the tune, because I kept getting versions that were similar but not quite there. Maybe there were different ones and I just didn't know? I haven't been able to find the SFX though. I keep getting all the other effects in the game (rings, damage, etc.) but not the chao ones... <img alt="Crying emoji" title="crying" src="/Lochan-web/nicheone/assets/common/emojis/crying.png" height="16" />
 
 ## Date: 17/08/2025
 
@@ -35,7 +35,7 @@ After today's update, the game can be considered "playable". There are a lot of 
 
 ## Date: 16/08/2025
 
-It's finally possible to buy food for the chao! When you buy something from the shop, it's "automatically fed" to the chao. The animation is not there yet, but if you have the stats menu open, you'll see they change <img alt="Proud emoji" title="proud" src="/assets/common/emojis/proud.png" height="16" />
+It's finally possible to buy food for the chao! When you buy something from the shop, it's "automatically fed" to the chao. The animation is not there yet, but if you have the stats menu open, you'll see they change <img alt="Proud emoji" title="proud" src="/Lochan-web/nicheone/assets/common/emojis/proud.png" height="16" />
 
 The stats and rings update regardless of whether you have the stats menu open or not, don't worry. Also, how they change depends on what fruit you buy.
 
@@ -47,7 +47,7 @@ The next update will implement changing the stats and rings when buying stuff fr
 
 ## Date: 14/08/2025
 
-This was just a small update to add a title screen to the landing page. I patched up something similar to the original game. I should probably work on a title screen for the <a href="/games/animal-crossing" target="_blank">Animal Crossing</a> game too... <img alt="Embarrassed emoji" title="embarrassed" src="/assets/common/emojis/embarrassed.png" height="16" />
+This was just a small update to add a title screen to the landing page. I patched up something similar to the original game. I should probably work on a title screen for the <a href="/Lochan-web/nicheone/games/animal-crossing" target="_blank">Animal Crossing</a> game too... <img alt="Embarrassed emoji" title="embarrassed" src="/Lochan-web/nicheone/assets/common/emojis/embarrassed.png" height="16" />
 
 ## Date: 13/08/2025
 

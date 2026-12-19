@@ -1,21 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head lang="en">
+  <head lang="en"><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Shrine dedicated to Pokémon">
     <meta name="keywords" content="shrines, pokemon, pokemon maps, kanto, interactive map, indie web">
     <meta name="author" content="Kolala">
     <title>Niche - Pokémon Shrine</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/stylesheets/shrines/pokemon/maps/kanto.css" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/locations.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/scripts/controls.js"></script>
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/pokemon/maps/kanto.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/kanto/scripts/locations.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/scripts/controls.js"></script>
   </head>
   <body>
     <div class="content">
@@ -41,17 +41,17 @@
             </button>
           </div>
         </div>
-        <a href="/shrines/monster-catching/pokemon/maps" class="back-button">← Return to Maps</a>
+        <a href="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps" class="back-button">← Return to Maps</a>
       </div>
       <div class="central-column">
         <div id="map-container" class="map-container">
           <button title="Music" id="play-music-btn" onclick="playStopMusic()">
             <div>
               <span id="play-music-text">Play</span>
-              <img id="play-music-icon" alt="" src="/assets/shrines/pokemon/ui/chatot-stop.png" />
+              <img id="play-music-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/ui/chatot-stop.png" />
             </div>
           </button>
-          <img id="map-img" class="map" width="384" alt="" src="/assets/shrines/pokemon/kanto/map.png" />
+          <img id="map-img" class="map" width="384" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/kanto/map.png" />
         </div>
         <div class="map-page-switcher">
           <button title="Previous map" class="map-selection-btn prev" onclick="onChangeSelectedMap('prev')">
@@ -98,7 +98,7 @@
                   </svg>
                 </span>
               </button>
-              <img id="tourism-location-image" alt="" width="320" src="/assets/shrines/pokemon/kanto/locations/pallet_town.png" />
+              <img id="tourism-location-image" alt="" width="320" src="/Lochan-web/nicheone/assets/shrines/pokemon/kanto/locations/pallet_town.png" />
               <button id="tourism-next-btn" title="Next place" class="location-image-button next" onclick="onTourismLocationChangeClick('next')">
                 <span>
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" stroke="currentColor" class="bi bi-chevron-double-right" viewBox="0 0 16 16">
@@ -127,7 +127,7 @@
                 <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"/>
               </svg>
             </span>
-            <img id="catchemall-location-image" alt="" width="320" src="/assets/shrines/pokemon/kanto/locations/route_1.png" />
+            <img id="catchemall-location-image" alt="" width="320" src="/Lochan-web/nicheone/assets/shrines/pokemon/kanto/locations/route_1.png" />
           </div>
           <div class="catchemall-location-overview">
             <h2 id="catchemall-location-name"></h2>
@@ -196,7 +196,7 @@
         </div>
       </div>
     </div>
-    <img id="region-background" alt="" src="/assets/shrines/pokemon/maps/kanto-map.webp" />
+    <img id="region-background" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/maps/kanto-map.webp" />
   </body>
   <script>
     const REGIONAL_MAPS = ['map', 'map-isles-1_3', 'map-isles-4_5', 'map-isles-6_7'];

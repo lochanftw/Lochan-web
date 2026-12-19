@@ -1,6 +1,6 @@
 # Nexomon and Nexomon: Extinction
 
-<img alt="Nexomon/Nexomon: Extinction Cover" class="banner" src="/assets/blog/reviews/games/nexomon/cover.webp" />
+<img alt="Nexomon/Nexomon: Extinction Cover" class="banner" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/cover.webp" />
 
 I had been looking for a new monster-catching game to replace Pokémon as I grew more disappointed with the quality of their latest installments. After checking out both Temtem and Nexomon, I decided to go with the latter since it didn't require to be online at all, and I think it was a great choice.
 
@@ -10,8 +10,8 @@ Visually, it uses the same top-down perspective from older Pokémon games but wi
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Nexomon Area" title="Nevermind the bear chilling there" src="/assets/blog/reviews/games/nexomon/nexomon-area.webp" width="80%" />
-    <img alt="Nexomon: Extinction Area" title="At first, the areas felt saturated, but now the Pokémon games just feel empty" src="/assets/blog/reviews/games/nexomon/nexomon-extinction-area.webp" width="80%" />
+    <img alt="Nexomon Area" title="Nevermind the bear chilling there" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/nexomon-area.webp" width="80%" />
+    <img alt="Nexomon: Extinction Area" title="At first, the areas felt saturated, but now the Pokémon games just feel empty" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/nexomon-extinction-area.webp" width="80%" />
   </div>
 </div>
 
@@ -21,10 +21,10 @@ If you're interested on checking them, there are databases in the wiki for <a hr
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Cosmic Moga" title="A cosmic (shiny) Moga. This Nexomon is based on lead dev's pomeranian" src="/assets/blog/reviews/games/nexomon/cosmic-moga.webp" height="150px" />
-    <img alt="Heifry" title="A Heifry. They just look so friendly!" src="/assets/blog/reviews/games/nexomon/heifry.webp" height="150px" />
-    <img alt="Arctivore" title="An Arctivore. These are just cool to me" src="/assets/blog/reviews/games/nexomon/arctivore.webp" height="150px" />
-    <img alt="Sorvian" title="A Sorvian. It wasn't as useful in combat as I thought but I liked the design so whatever" src="/assets/blog/reviews/games/nexomon/sorvian.webp" height="150px" />
+    <img alt="Cosmic Moga" title="A cosmic (shiny) Moga. This Nexomon is based on lead dev's pomeranian" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/cosmic-moga.webp" height="150px" />
+    <img alt="Heifry" title="A Heifry. They just look so friendly!" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/heifry.webp" height="150px" />
+    <img alt="Arctivore" title="An Arctivore. These are just cool to me" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/arctivore.webp" height="150px" />
+    <img alt="Sorvian" title="A Sorvian. It wasn't as useful in combat as I thought but I liked the design so whatever" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/sorvian.webp" height="150px" />
   </div>
 </div>
 
@@ -34,7 +34,7 @@ It really left me wanting for a continuation, so here I am, waiting for the thir
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Fenrir" title="His expression ranges from angry to angrier. No, for real, he has no portrait images where he isn't frowning like this" src="/assets/blog/reviews/games/nexomon/fenrir.webp" width="100%" />
+    <img alt="Fenrir" title="His expression ranges from angry to angrier. No, for real, he has no portrait images where he isn't frowning like this" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/fenrir.webp" width="100%" />
   </div>
 </div>
 
@@ -44,8 +44,8 @@ Nexomon: Extinction tried to compensate the stats bias and, as a result, the dif
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Nexomon Battle System" title="The UI in the first game didn't give much info. Sometimes it was hard to figure out the effect of an attack" src="/assets/blog/reviews/games/nexomon/nexomon-battle.webp" width="80%" />
-    <img alt="Nexomon: Extinction Battle System" title="The second game definitely improved it" src="/assets/blog/reviews/games/nexomon/nexomon-extinction-battle.webp" width="80%" />
+    <img alt="Nexomon Battle System" title="The UI in the first game didn't give much info. Sometimes it was hard to figure out the effect of an attack" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/nexomon-battle.webp" width="80%" />
+    <img alt="Nexomon: Extinction Battle System" title="The second game definitely improved it" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/nexomon-extinction-battle.webp" width="80%" />
   </div>
 </div>
 
@@ -55,6 +55,6 @@ In summary, this franchise was a great find, and I really hope the third game co
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Nexomon 3" title="They used to reveal new Nexomon designs weekly. And every now and then they upload videos to show ho the development is going" src="/assets/blog/reviews/games/nexomon/nexomon-3.webp" width="100%" />
+    <img alt="Nexomon 3" title="They used to reveal new Nexomon designs weekly. And every now and then they upload videos to show ho the development is going" src="/Lochan-web/nicheone/assets/blog/reviews/games/nexomon/nexomon-3.webp" width="100%" />
   </div>
 </div>

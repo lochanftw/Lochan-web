@@ -67,7 +67,7 @@ const MULCH_EFFECTS = {
   miracle: { mutation: 8 }, // Mutation chance multiplied by 8
 };
 const UNKONWN_DATA_BADGE = '<span class="unknown-data">???</span>';
-const COIN_IMG = '<img class="coin-icon" alt="" height="16" src="/assets/shrines/pokemon/berry-garden/icons/poke.png" />';
+const COIN_IMG = '<img class="coin-icon" alt="" height="16" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/icons/poke.png" />';
 const POKEMON_TYPES = ['normal', 'fighting', 'flying', 'poison', 'ground', 'rock', 'bug', 'ghost', 'steel', 'fire', 'water', 'grass', 'electric', 'psychic', 'ice', 'dragon', 'dark', 'fairy'];
 const PLOT_GROUPS = ['1-2-3', '4-5-6', '7-8-9'];
 const DEFAULT_PLOT_CONTENT = {
@@ -302,7 +302,7 @@ function preloadPokemon (pokemon, action) {
       reject(new Error(`Failed to load ${pokemon} ${action} spritesheet`));
     };
 
-    spritesheet.src = `/assets/shrines/pokemon/favourites/pokemon/${getPokemonKey(pokemon)}/${action}.png`;
+    spritesheet.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${getPokemonKey(pokemon)}/${action}.png`;
   });
 }
 
@@ -350,7 +350,7 @@ function drawPokemon () {
     pokemonSprite.className = 'pokemon-sprite';
     pokemonSprite.style.width = `${width}px`;
     pokemonSprite.style.height = `${height}px`;
-    pokemonSprite.style.backgroundImage = `url(/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
+    pokemonSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
     pokemonSprite.style.backgroundPositionY = `${-direction * height}px`;
 
     pokemonSpriteBtn.appendChild(pokemonSprite);
@@ -1200,7 +1200,7 @@ function onEncyclopediaItemClicked (pageName) {
 
   // Overview
   const selectedBerryImage = document.getElementById('selected-berry-image');
-  selectedBerryImage.src = isLocked ? '/assets/common/icons/info.svg' : `/assets/shrines/pokemon/berry-garden/inventory-berries/${name.toLowerCase()}.webp`;
+  selectedBerryImage.src = isLocked ? '/Lochan-web/nicheone/assets/common/icons/info.svg' : `/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/inventory-berries/${name.toLowerCase()}.webp`;
   selectedBerryImage.style.width = isLocked ? '75px' : '120px';
   selectedBerryImage.style.height = isLocked ? '75px' : 'auto';
   selectedBerryImage.style.filter = isLocked ? 'hue-rotate(20deg)' : 'hue-rotate(0)';
@@ -1256,7 +1256,7 @@ function onEncyclopediaItemClicked (pageName) {
     likedByType.forEach((type) => {
       const badgeImg = document.createElement('img');
       badgeImg.className = 'likedby-badge';
-      badgeImg.src = `/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
+      badgeImg.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
       badgeImg.alt = `${type} Pokémon`;
       likedByBadges.appendChild(badgeImg);
     });
@@ -1278,7 +1278,7 @@ function onEncyclopediaItemClicked (pageName) {
       const realY = (row * FRAME_HEIGHT) + 2;
 
       // Cut the spritesheet and place it in the UI
-      stageSprite.style.backgroundImage = `url(/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
+      stageSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
       stageSprite.style.backgroundPositionY = `${-realY}px`;
       stageSprite.style.backgroundPositionX = `${-realX}px`;
       stageSprite.title = `Time to reach the ${stage} stage`;
@@ -1296,7 +1296,7 @@ function onEncyclopediaItemClicked (pageName) {
 
     const yieldIcon = document.getElementById('yield-icon');
     const yieldText = document.getElementById('yield-text');
-    yieldIcon.src = `/assets/shrines/pokemon/landing/berry-icons/${name}.png`;
+    yieldIcon.src = `/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/${name}.png`;
     yieldText.innerHTML = planted >= 30 ? `${minYield}-${maxYield}` : UNKONWN_DATA_BADGE;
 
     const plantedText = document.getElementById('planted-text');
@@ -1324,7 +1324,7 @@ function onEncyclopediaItemClicked (pageName) {
         if (typesUnlocked.includes(type)) {
           const typeBadge = document.createElement('img');
           typeBadge.alt = `${type} Pokémon`;
-          typeBadge.src = `/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
+          typeBadge.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
           pokemonMethodContent.appendChild(typeBadge);
         } else {
           numberOfLockedTypes++;
@@ -1356,7 +1356,7 @@ function onEncyclopediaItemClicked (pageName) {
         const berryIcon = document.createElement('img');
         berryIcon.alt = `${berry} berry`;
         berryIcon.title = `${berry} berry`;
-        berryIcon.src = `/assets/shrines/pokemon/landing/berry-icons/${berry}.png`;
+        berryIcon.src = `/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/${berry}.png`;
         mutationMethodContent.appendChild(berryIcon);
 
         if (index === 0) {
@@ -1415,7 +1415,7 @@ function onFieldGuideItemClicked (pageName) {
   });
 
   // Show the guide image
-  guideImage.src = `/assets/shrines/pokemon/berry-garden/field-guides/${pageName}.webp`
+  guideImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/field-guides/${pageName}.webp`
 
   // Show the guide text
   const { description } = FIELD_GUIDES[pageName];
@@ -1703,7 +1703,7 @@ function onStartDialogueClicked (triggerPokemon = DEFAULT_HELPER, dialogueId) {
   const dialogueImage = pokemon === 'helper' ? helperName : pokemon;
   const dialogueName = pokemon === 'helper' ? helperName : pokemon === 'kecleon_purple' ? 'katrina' : pokemon;
   const dialogueImageElement = document.getElementById(`${elementPrefix}dialogue-image`);
-  dialogueImageElement.src = `/assets/shrines/pokemon/favourites/pokemon/${dialogueImage}/${expression}.png`;
+  dialogueImageElement.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${dialogueImage}/${expression}.png`;
   dialogueImageElement.alt = `${expression} expression`; 
 
   const pokemonText = document.getElementById(`${elementPrefix}pokemon-text`);
@@ -1749,7 +1749,7 @@ function onNextDialogueClicked (dialogueId) {
   const dialogueImage = pokemon === 'helper' ? helperName : pokemon;
   const dialogueName = pokemon === 'helper' ? helperName : pokemon === 'kecleon_purple' ? 'katrina' : pokemon;
   const dialogueImageElement = document.getElementById(`${elementPrefix}dialogue-image`);
-  dialogueImageElement.src = `/assets/shrines/pokemon/favourites/pokemon/${dialogueImage}/${expression}.png`;
+  dialogueImageElement.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${dialogueImage}/${expression}.png`;
   dialogueImageElement.alt = `${expression} expression`; 
 
   const pokemonText = document.getElementById(`${elementPrefix}pokemon-text`);
@@ -2698,7 +2698,7 @@ function updateVisibleItemDetails (menu, itemName, itemType) {
     uiState.focusedListSection = itemType;
 
     // Update image
-    itemImage.src = `/assets/shrines/pokemon/berry-garden/inventory-${itemType}/${itemName}.webp`;
+    itemImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/inventory-${itemType}/${itemName}.webp`;
     itemImage.className = itemType === 'friendareas' ? 'item-image friend-area' : 'item-image regular';
 
     // Update description
@@ -2726,7 +2726,7 @@ function updateVisibleItemDetails (menu, itemName, itemType) {
   } else {
     itemDescription.innerHTML = 'No description available.';
     itemImage.className = 'no-item-image';
-    itemImage.src = '/assets/shrines/pokemon/favourites/pokemon/zigzagoon/empty-bag.png';
+    itemImage.src = '/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/zigzagoon/empty-bag.png';
   }
 }
 
@@ -2916,13 +2916,13 @@ function drawTreeSprite (plotId, treeState) {
   const soilRealY = soilRawY + offsetY;
 
   soilSprite.style.height = `${treeHeight}px`;
-  soilSprite.style.backgroundImage = `url(/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
+  soilSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
   soilSprite.style.backgroundPositionY = `${-soilRealY}px`;
   soilSprite.style.backgroundPositionX = `${-soilRealX}px`;
 
   // Cut the tree spritesheet and place it in the UI
   treeSprite.style.height = `${treeHeight}px`;
-  treeSprite.style.backgroundImage = `url(/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
+  treeSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
   treeSprite.style.backgroundPositionY = `${-realY}px`;
   treeSprite.style.backgroundPositionX = `${-realX}px`;
 
@@ -2933,7 +2933,7 @@ function drawTreeSprite (plotId, treeState) {
   const mulchRealY = mulchRawY + offsetY;
 
   mulchSprite.style.height = `${treeHeight}px`;
-  mulchSprite.style.backgroundImage = `url(/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
+  mulchSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-trees.png)`;
   mulchSprite.style.backgroundPositionY = `${-mulchRealY}px`;
   mulchSprite.style.backgroundPositionX = `${-mulchRealX}px`;
 

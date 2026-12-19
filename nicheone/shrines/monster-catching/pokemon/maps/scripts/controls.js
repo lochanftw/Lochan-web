@@ -32,7 +32,7 @@ function onRegionLinkHoverEffect (region, isHovered) {
   const regionBackground = document.getElementById('region-background');
 
   if (isHovered) {
-    regionBackground.src = `/assets/shrines/pokemon/maps/${region}-map.webp`;
+    regionBackground.src = `/Lochan-web/nicheone/assets/shrines/pokemon/maps/${region}-map.webp`;
     
     setTimeout(() => {
       defaultBackground.style.opacity = 0;
@@ -133,7 +133,7 @@ function updateTourismData () {
   const tourismLocationNotes = document.getElementById('tourism-location-notes');
 
   // Show the image
-  tourismLocationImage.src = `/assets/shrines/pokemon/${selectedRegion}/locations/${data.image}.png`;
+  tourismLocationImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/${selectedRegion}/locations/${data.image}.png`;
   tourismLocationImage.alt = `Screenshot taken in ${name}.`;
   
   // Show the name
@@ -162,7 +162,7 @@ function updateCatchemallData () {
   const catchemallLocationName = document.getElementById('catchemall-location-name');
 
   // Show the image
-  catchemallLocationImage.src = `/assets/shrines/pokemon/${selectedRegion}/locations/${defaultData.image}.png`;
+  catchemallLocationImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/${selectedRegion}/locations/${defaultData.image}.png`;
   catchemallLocationImage.alt = `Screenshot taken in ${name}.`;
 
   // Show the name
@@ -176,7 +176,7 @@ function updateCatchemallData () {
   const hasAreasWithPokemon = catchemallData.length > 0;
   const hasBerriesInInventory = Object.keys(inventory.berries).length > 0;
   areasIntro.innerHTML = !hasBerriesInInventory ?
-    "Without berries and Friend Areas, you won't be able to befriend any Pokémon. Visit the <a href=\"/shrines/monster-catching/pokemon/berry-garden\" target=\"_blank\">Berry Garden</a> to get those. You can still look around areas to register Pokémon." : hasAreasWithPokemon ? 
+    "Without berries and Friend Areas, you won't be able to befriend any Pokémon. Visit the <a href=\"/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden\" target=\"_blank\">Berry Garden</a> to get those. You can still look around areas to register Pokémon." : hasAreasWithPokemon ? 
     "Where do you want to check?" : 
     "This location has no roaming Pokémon. Please choose a different one.";
 
@@ -212,7 +212,7 @@ function onChangeSelectedMap (direction) {
       selectedMapIndex > 0 ? selectedMapIndex - 1 : REGIONAL_MAPS.length - 1;
     
     // Show the new map
-    document.getElementById('map-img').src = `/assets/shrines/pokemon/kanto/${REGIONAL_MAPS[selectedMapIndex]}.png`;
+    document.getElementById('map-img').src = `/Lochan-web/nicheone/assets/shrines/pokemon/kanto/${REGIONAL_MAPS[selectedMapIndex]}.png`;
 
     // Remove all the previous locations
     removePreviousElementsByClassName('location-btn');
@@ -275,7 +275,7 @@ function onCatchemallAreaClicked (area) {
 
   // Show the area image instead of the default
   const catchemallLocationImage = document.getElementById('catchemall-location-image');
-  catchemallLocationImage.src = `/assets/shrines/pokemon/${selectedRegion}/locations/${areaData.image}.png`;
+  catchemallLocationImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/${selectedRegion}/locations/${areaData.image}.png`;
 
   // Show the UI controls after an area has been selected
   activateElements('area', [area]);
@@ -456,7 +456,7 @@ async function loadPotentialEncounters () {
     sprite.className = 'pokemon-sprite';
     sprite.style.width = `${width}px`;
     sprite.style.height = `${height}px`;
-    sprite.style.backgroundImage = `url(/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
+    sprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
     sprite.style.backgroundPositionY = `${-direction * height}px`;
 
     const species = availablePokemon[pokemon].species;
@@ -509,7 +509,7 @@ function preloadPokemon (pokemon) {
       reject(new Error(`Failed to load ${pokemon} ${action} spritesheet`));
     };
 
-    spritesheet.src = `/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png`;
+    spritesheet.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png`;
   });
 }
 
@@ -531,7 +531,7 @@ function drawPokemon (pokemon) {
   const height = pokemonAnimations[pokemon][action].height;
   pokemonSprite.style.width = `${width}px`;
   pokemonSprite.style.height = `${height}px`;
-  pokemonSprite.style.backgroundImage = `url(/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
+  pokemonSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
   pokemonSprite.style.backgroundPositionY = `${-direction * height}px`;
   pokemonSprite.style.opacity = 0;
 }

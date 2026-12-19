@@ -1,11 +1,11 @@
 # CMD Shape
 
-For my <a href="/blog/tutorials" target="_target">Tutorials</a> page, I have a set of CMD-looking links. Something like this:
+For my <a href="/Lochan-web/nicheone/blog/tutorials" target="_target">Tutorials</a> page, I have a set of CMD-looking links. Something like this:
 
 <div class="window">
   <div class="window-data">
     <div class="program-name">
-      <img src="/assets/blog/tutorials/ui/cmd-icon.svg" height="16" alt="">
+      <img src="/Lochan-web/nicheone/assets/blog/tutorials/ui/cmd-icon.svg" height="16" alt="">
       <p>CMD Shape</p>
     </div>
     <div class="controls">
@@ -160,7 +160,7 @@ And the following code within the `body` of your HTML. Make sure you're using th
 <div class="window">
   <div class="window-data">
     <div class="program-name">
-      <img src="/assets/blog/tutorials/ui/cmd-icon.svg" height="16" alt="">
+      <img src="/Lochan-web/nicheone/assets/blog/tutorials/ui/cmd-icon.svg" height="16" alt="">
       <p>CMD Shape</p>
     </div>
     <div class="controls">
@@ -283,7 +283,7 @@ Then, add the following code inside a `script` tag withing your `body` tag (I us
         const programName = document.createElement('div');
         programName.className = 'program-name';
         const img = document.createElement('img');
-        img.src = '/assets/cmd-icon.svg'; // You'll need to have an icon somewhere in your site. Use the path to your icon.
+        img.src = '/Lochan-web/nicheone/assets/cmd-icon.svg'; // You'll need to have an icon somewhere in your site. Use the path to your icon.
         img.height = 16;
         img.alt = '';
         programName.appendChild(img);

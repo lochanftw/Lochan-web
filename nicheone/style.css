@@ -1,8 +1,8 @@
-@import url('/stylesheets/cursor.css');
+@import url('/Lochan-web/nicheone/stylesheets/cursor.css');
 
 @font-face {
   font-family: 'Apfel Grotezk';
-  src: url('/assets/common/fonts/foundry/ApfelGrotezk-Regular.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/ApfelGrotezk-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -10,7 +10,7 @@
 
 @font-face {
   font-family: 'Apfel Grotezk';
-  src: url('/assets/common/fonts/foundry/ApfelGrotezk-Mittel.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/ApfelGrotezk-Mittel.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -18,7 +18,7 @@
 
 @font-face {
   font-family: 'Apfel Grotezk';
-  src: url('/assets/common/fonts/foundry/ApfelGrotezk-Fett.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/ApfelGrotezk-Fett.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -26,7 +26,7 @@
 
 @font-face {
   font-family: 'Mazius Display';
-  src: url('/assets/common/fonts/foundry/MaziusDisplay-Regular.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/MaziusDisplay-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -34,7 +34,7 @@
 
 @font-face {
   font-family: 'Mazius Display';
-  src: url('/assets/common/fonts/foundry/MaziusDisplay-Bold.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/MaziusDisplay-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -42,7 +42,7 @@
 
 @font-face {
   font-family: 'Mazius Display';
-  src: url('/assets/common/fonts/foundry/MaziusDisplay-Extraitalic.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/MaziusDisplay-Extraitalic.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -50,7 +50,7 @@
 
 @font-face {
   font-family: 'Mazius Display';
-  src: url('/assets/common/fonts/foundry/MaziusDisplay-ExtraItalicBold.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/MaziusDisplay-ExtraItalicBold.woff2') format('woff2');
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -58,7 +58,7 @@
 
 @font-face {
   font-family: 'Mattone';
-  src: url('/assets/common/fonts/foundry/Mattone-Regular.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/Mattone-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -66,7 +66,7 @@
 
 @font-face {
   font-family: 'Mattone';
-  src: url('/assets/common/fonts/foundry/Mattone-Bold.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/Mattone-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -74,7 +74,7 @@
 
 @font-face {
   font-family: 'Mattone';
-  src: url('/assets/common/fonts/foundry/Mattone-Black.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/Mattone-Black.woff2') format('woff2');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -82,7 +82,7 @@
 
 @font-face {
   font-family: 'Necto Mono';
-  src: url('/assets/common/fonts/foundry/NectoMono-Regular.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/foundry/NectoMono-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -91,13 +91,13 @@
 @font-face {
   font-family: 'MinecraftFont';
   font-display: swap;
-  src: url('/assets/common/fonts/minecraft.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/minecraft.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'PMD';
   font-display: swap;
-  src: url('/assets/common/fonts/pmd.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/pmd.woff2') format('woff2');
 }
 
 :root {

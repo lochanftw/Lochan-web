@@ -1,6 +1,6 @@
 # Chao Garden ToDos
 
-The idea for <a href="/games/chao-garden" target="_blank">this</a> game was to mimic the original one from the Sonic Advance (GBA) series. I used to  like checking on my chao there, but thought my game was a pirated copy or something because there wasn't much to do compared with other gardens.
+The idea for <a href="/Lochan-web/nicheone/games/chao-garden" target="_blank">this</a> game was to mimic the original one from the Sonic Advance (GBA) series. I used to  like checking on my chao there, but thought my game was a pirated copy or something because there wasn't much to do compared with other gardens.
 
 After investigating, I realized that it was meant to be connected with other games from the franchise to send exclusive eggs. So yes, the functionality was expected to be that capped, it wasn't an issue with my game.
 
@@ -51,7 +51,7 @@ This one will start once the beta is out, which will take time. So far I've thou
 - I'll probably add more minigames, but I haven't decided which ones yet. Trying to add the other two from the original Tiny Chao Garden feels like too much. The mechanics are completely different than what my current code does. And the animations are too complex.
 - Possibly a way to export saved data. It sounds a bit annoying to me to have your saved data stuck in a browser and at risk of losing it.
 
-Basically, this version will allow you to raise a chao from beginning to end and get different ones based on the stats. It should also be more interesting to have the game playing in the background if you like Sonic OSTs. Personally, I love them and like to have them in the background sometimes so <img alt="Shrug emoji" title="shrug" src="/assets/common/emojis/shrug.png" height="16" /><img alt="Proud emoji" title="proud" src="/assets/common/emojis/proud.png" height="16" />
+Basically, this version will allow you to raise a chao from beginning to end and get different ones based on the stats. It should also be more interesting to have the game playing in the background if you like Sonic OSTs. Personally, I love them and like to have them in the background sometimes so <img alt="Shrug emoji" title="shrug" src="/Lochan-web/nicheone/assets/common/emojis/shrug.png" height="16" /><img alt="Proud emoji" title="proud" src="/Lochan-web/nicheone/assets/common/emojis/proud.png" height="16" />
 
 ## Future Versions
 

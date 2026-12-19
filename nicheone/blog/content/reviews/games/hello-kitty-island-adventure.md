@@ -1,6 +1,6 @@
 # Hello Kitty Island Adventure
 
-<img alt="Hello Kitty Island Adventure Cover" class="banner" src="/assets/blog/reviews/games/hello-kitty-island-adventure/cover.webp" />
+<img alt="Hello Kitty Island Adventure Cover" class="banner" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/cover.webp" />
 
 It’s been months since the last time I updated the site, so here I bring you a review of the last game I’ve been playing. I had already heard of it loooong ago, but it was only available on iOS, so no chance of playing it. I didn’t notice they had ported it to other platforms for quite some time, and only saw it by pure coincidence while searching for a new game to quelch my Animal Crossing thirst.
 
@@ -14,10 +14,10 @@ I must say that, even though the motivation of the missions changes to adapt to 
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="The plane that takes the player to Friendship Island" title="It all starts here, flying to Friendship Island!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/plane.webp" width="60%" />
-    <img alt="Big Challenge's birthday party" title="Everyone gets their own birthday party with a special mission. Don't miss them though, as the game punishes time travelling very harshly (I think banning from multiplayer?). Also, kinda curious if I'll get one too, so I guess I'll have to wait until October..." src="/assets/blog/reviews/games/hello-kitty-island-adventure/birthday.webp" width="60%" />
-    <img alt="Posing with friends in Merry Meadow" title="Lots of picture-taking during missions. I usually do those in a rush, but then I take my time to do prettier ones when I feel like it." src="/assets/blog/reviews/games/hello-kitty-island-adventure/posing-1.webp" width="60%" />
-    <img alt="The process of decorating a cabin" title="I love decorating cabins! Especially now that I have more furniture. I was barely buying any until I realized how hard it is to get full collections to have matching decor TT_TT Now I always get multiple units of the same item, just to be safe" src="/assets/blog/reviews/games/hello-kitty-island-adventure/decorating-cabin.webp" width="60%" />
+    <img alt="The plane that takes the player to Friendship Island" title="It all starts here, flying to Friendship Island!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/plane.webp" width="60%" />
+    <img alt="Big Challenge's birthday party" title="Everyone gets their own birthday party with a special mission. Don't miss them though, as the game punishes time travelling very harshly (I think banning from multiplayer?). Also, kinda curious if I'll get one too, so I guess I'll have to wait until October..." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/birthday.webp" width="60%" />
+    <img alt="Posing with friends in Merry Meadow" title="Lots of picture-taking during missions. I usually do those in a rush, but then I take my time to do prettier ones when I feel like it." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/posing-1.webp" width="60%" />
+    <img alt="The process of decorating a cabin" title="I love decorating cabins! Especially now that I have more furniture. I was barely buying any until I realized how hard it is to get full collections to have matching decor TT_TT Now I always get multiple units of the same item, just to be safe" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/decorating-cabin.webp" width="60%" />
   </div>
 </div>
 
@@ -27,11 +27,11 @@ The exploration part is impressive, especially considering this started as a mob
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Sunken ship in the Rainbow Reef" title="The whole Rainbow Reef area is my favorite, with a good balance of colors (not too pink, not too dull) and fishes swimming around me. Also, mermaid tails!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/posing-3.webp" width="60%" />
-    <img alt="Kelp maze in the Rainbow Reef" title="Maybe not the best picture out there, but I really like the Kelp Maze, so I wanted to show a little picture. Just because I love mazes, there's nothing else special about it lol" src="/assets/blog/reviews/games/hello-kitty-island-adventure/posing-4.webp" width="60%" />
-    <img alt="Red Hot Rampage minigame" title="This is one of the minigames available. The amount of times I fell into the lava just to take this mid-jump shot while the lava geiser went up...anyways! Good for getting furniture but gets repetitive when you've played it 20 times in a row trying to get a rare item." src="/assets/blog/reviews/games/hello-kitty-island-adventure/minigame.webp" width="60%" />
-    <img alt="Inside of one of the puzzle rooms" title="There are several puzzle rooms scattered across the island, some of which unlock as you progress in the story, making the regions very replayable to find new secrets. Many weren't super challenging, but some of them really made me think!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/puzzle.webp" width="60%" />
-    <img alt="Using a critter to decorate a cabin" title="Besides completing collections with them, you can also use critters for decorating cabins. They don't move from the spot you place them, but they wobble in there (or fly, it depends). And you know what? They're cute so I drop a few in my cabins when I don't know what to put" src="/assets/blog/reviews/games/hello-kitty-island-adventure/decoration-menu.webp" width="60%" />
+    <img alt="Sunken ship in the Rainbow Reef" title="The whole Rainbow Reef area is my favorite, with a good balance of colors (not too pink, not too dull) and fishes swimming around me. Also, mermaid tails!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/posing-3.webp" width="60%" />
+    <img alt="Kelp maze in the Rainbow Reef" title="Maybe not the best picture out there, but I really like the Kelp Maze, so I wanted to show a little picture. Just because I love mazes, there's nothing else special about it lol" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/posing-4.webp" width="60%" />
+    <img alt="Red Hot Rampage minigame" title="This is one of the minigames available. The amount of times I fell into the lava just to take this mid-jump shot while the lava geiser went up...anyways! Good for getting furniture but gets repetitive when you've played it 20 times in a row trying to get a rare item." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/minigame.webp" width="60%" />
+    <img alt="Inside of one of the puzzle rooms" title="There are several puzzle rooms scattered across the island, some of which unlock as you progress in the story, making the regions very replayable to find new secrets. Many weren't super challenging, but some of them really made me think!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/puzzle.webp" width="60%" />
+    <img alt="Using a critter to decorate a cabin" title="Besides completing collections with them, you can also use critters for decorating cabins. They don't move from the spot you place them, but they wobble in there (or fly, it depends). And you know what? They're cute so I drop a few in my cabins when I don't know what to put" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/decoration-menu.webp" width="60%" />
   </div>
 </div>
 
@@ -42,11 +42,11 @@ Regarding personalization and decor, I think it’s pretty versatile, with lots 
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="In-game recreation of my cat Reena using the character editor" title="The personalization options are quite limited at the beginning, but I still managed to create Reena (one of my cats) from the very beginning. The clothes in this image are from an event though. And of course I had to play as my beauties!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/reena.webp" width="60%" />
-    <img alt="In-game recreation of my cat Gaudy using the character editor" title="As you play, you get more color palettes. It took me forever to realize I had the (close to) right colors for Gaudy, my other cat. I felt so sad for not playing as him sooner that I kept this avatar for quite a while. Now I switch between both regularly :D" src="/assets/blog/reviews/games/hello-kitty-island-adventure/gaudy.webp" width="60%" />
-    <img alt="" title="Here's a little peek on dying clothes. So besides the different models, you can tweak them a bit more. This particular one doesn't have that many options, but others have more combinations. And the furniture edition usually has multiple parts to recolor." src="/assets/blog/reviews/games/hello-kitty-island-adventure/dying-clothes.webp" width="60%" />
-    <img alt="" title="Look, I LOVE Gudetama. The little sidequest of taking pictures of them? A joy for me, even if there were lots of them scattered around. It's a shame that I didn't save any pictures, because some of the poses are super funny. And as you find them, you unlock special Gudetama furniture that I'm using for my cabin." src="/assets/blog/reviews/games/hello-kitty-island-adventure/my-cabin.webp" width="60%" />
-    <img alt="" title="Oh, I forgot to mention that there are lots of furniture, sure, but you can also craft items, use critters, CDs, etc. for decorating as well. So technically, there are more options than those. I'm just not very creative, but still find my style choices pretty decent while trying to meet the visitor's requirements (look at all those candles!)" src="/assets/blog/reviews/games/hello-kitty-island-adventure/cabin-blue.webp" width="60%" />
+    <img alt="In-game recreation of my cat Reena using the character editor" title="The personalization options are quite limited at the beginning, but I still managed to create Reena (one of my cats) from the very beginning. The clothes in this image are from an event though. And of course I had to play as my beauties!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/reena.webp" width="60%" />
+    <img alt="In-game recreation of my cat Gaudy using the character editor" title="As you play, you get more color palettes. It took me forever to realize I had the (close to) right colors for Gaudy, my other cat. I felt so sad for not playing as him sooner that I kept this avatar for quite a while. Now I switch between both regularly :D" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/gaudy.webp" width="60%" />
+    <img alt="" title="Here's a little peek on dying clothes. So besides the different models, you can tweak them a bit more. This particular one doesn't have that many options, but others have more combinations. And the furniture edition usually has multiple parts to recolor." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/dying-clothes.webp" width="60%" />
+    <img alt="" title="Look, I LOVE Gudetama. The little sidequest of taking pictures of them? A joy for me, even if there were lots of them scattered around. It's a shame that I didn't save any pictures, because some of the poses are super funny. And as you find them, you unlock special Gudetama furniture that I'm using for my cabin." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/my-cabin.webp" width="60%" />
+    <img alt="" title="Oh, I forgot to mention that there are lots of furniture, sure, but you can also craft items, use critters, CDs, etc. for decorating as well. So technically, there are more options than those. I'm just not very creative, but still find my style choices pretty decent while trying to meet the visitor's requirements (look at all those candles!)" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/cabin-blue.webp" width="60%" />
   </div>
 </div>
 
@@ -56,9 +56,9 @@ While most of the updates are free, there are also a couple of DLCs. At the time
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Cutscene from an event" title="Besides new items, events have their own little stories. Or at least some of them do, not sure if all. I really liked this scene for the Valentine's event, with those cuties floating away :3" src="/assets/blog/reviews/games/hello-kitty-island-adventure/event-valentine.webp" width="60%" />
-    <img alt="Store menu of an event" title="As far as I've seen, every event adds new clothes and furniture while also allowing you to buy the items from events that happened on previous years during the same dates. Loving the fairy vibe of the current one." src="/assets/blog/reviews/games/hello-kitty-island-adventure/event-imagination.webp" width="60%" />
-    <img alt="" title="Hopefully not too spoilery, but here's Hello Kitty turning into a magical girl! I'm still playing the DLC but love the scenes!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/hello-kitty.webp" width="60%" />
+    <img alt="Cutscene from an event" title="Besides new items, events have their own little stories. Or at least some of them do, not sure if all. I really liked this scene for the Valentine's event, with those cuties floating away :3" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/event-valentine.webp" width="60%" />
+    <img alt="Store menu of an event" title="As far as I've seen, every event adds new clothes and furniture while also allowing you to buy the items from events that happened on previous years during the same dates. Loving the fairy vibe of the current one." src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/event-imagination.webp" width="60%" />
+    <img alt="" title="Hopefully not too spoilery, but here's Hello Kitty turning into a magical girl! I'm still playing the DLC but love the scenes!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/hello-kitty.webp" width="60%" />
   </div>
 </div>
 
@@ -68,6 +68,6 @@ I’m just being picky with those points though, especially the first one, which
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Cinnamoroll about to wave at the player and fly away" title="Here, have Cinnamoroll to say good bye!" src="/assets/blog/reviews/games/hello-kitty-island-adventure/bye.webp" width="60%" />
+    <img alt="Cinnamoroll about to wave at the player and fly away" title="Here, have Cinnamoroll to say good bye!" src="/Lochan-web/nicheone/assets/blog/reviews/games/hello-kitty-island-adventure/bye.webp" width="60%" />
   </div>
 </div>

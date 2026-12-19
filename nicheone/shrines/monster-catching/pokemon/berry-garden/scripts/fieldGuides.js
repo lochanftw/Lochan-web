@@ -99,7 +99,7 @@ const FIELD_GUIDES = {
     description: [
       "Friend Areas are special locations designed specifically to house Pokémon in them.",
       "If you want new Pokémon to join your team, you will have to unlock the Friend Area they require beforehand. To do so, visit Kecleon's Shop and choose the one you want. You can only have one of each type, so they'll disappear from the shop as soon as you buy them.",
-      "Once a Pokémon starts living in one of your Friend Areas, you'll be able to pay them a visit. Go to the <a href=\"/shrines/monster-catching/pokemon/friend-areas\" target=\"_blank\">Friend Areas</a> map and choose the area they live in. Once in there, you can click on any Pokémon to see what they have to say, ask them to help you in the garden or release them.",
+      "Once a Pokémon starts living in one of your Friend Areas, you'll be able to pay them a visit. Go to the <a href=\"/Lochan-web/nicheone/shrines/monster-catching/pokemon/friend-areas\" target=\"_blank\">Friend Areas</a> map and choose the area they live in. Once in there, you can click on any Pokémon to see what they have to say, ask them to help you in the garden or release them.",
       "Each Friend Area has a maximum capacity. If an area is full, no more Pokémon will be able to live in it. When this happens, you will have to choose someone living in that area and release them.",
       "Oh, and one last tip: if you want to know which Pokémon can live in an area before buying it, you can use their Demo mode. Go to the main page of the Friend Areas. At the top-right corner, use the dropdown to select the Demo mode. You'll be able to see all of them and check the lists of Pokémon that require it."
     ],
@@ -108,7 +108,7 @@ const FIELD_GUIDES = {
     name: "Maps",
     description: [
       "The Maps will let you visit different regions from all over the world. In them, you'll be able to find new Pokémon and get them to join your team.",
-      "First, go to the main <a href=\"/shrines/monster-catching/pokemon/maps\" target=\"_blank\">Maps</a> page and select a region (Hoenn, Kanto, etc.). Within it, you can either do some tourism or look around for Pokémon. If you're aiming for the latter, select the \"Catch 'Em All!\" mode and a location in the central map (e.g. Route 120).",
+      "First, go to the main <a href=\"/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps\" target=\"_blank\">Maps</a> page and select a region (Hoenn, Kanto, etc.). Within it, you can either do some tourism or look around for Pokémon. If you're aiming for the latter, select the \"Catch 'Em All!\" mode and a location in the central map (e.g. Route 120).",
       "After doing so, an image of the location will appear next to the map. Below it, you'll have a list of areas where you can search (Grass, Sea, etc.). Make sure to check different locations but keep in mind that, after a few attempts in the same location, Pokémon will stop appearing and you'll have to return the next day to find more.",
       "The Encounters tab that appears under the location image is also interesting. It will show you all the Pokémon you've seen or befriended within the selected location, as well as the ones you haven't encountered yet.",
       "Can you find every Pokémon that appears in all the locations? What about getting everyone to join your team?"

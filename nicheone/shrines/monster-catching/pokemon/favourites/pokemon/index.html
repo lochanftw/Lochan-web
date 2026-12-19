@@ -1,72 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head lang="en">
+  <head lang="en"><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Page with my favourite Pokémon moving around inside Friend Areas from Pokémon Mystery Dungeon">
     <meta name="keywords" content="shrines, pokemon, friend areas, pokemon mystery dungeon, favourite pokemon, pmd, indie web">
     <meta name="author" content="Kolala">
     <title>Niche - Favourite Pokémon</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/stylesheets/shrines/pokemon/favourites/pokemon.css" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/normalPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/fightingPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/flyingPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/poisonPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/groundPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/rockPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/bugPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/ghostPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/steelPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/firePokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/waterPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/grassPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/electricPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/psychicPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/icePokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/dragonPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/darkPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/fairyPokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/favourites/pokemon/scripts/controls.js"></script>
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/darknessridge.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/dragoncave.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/echocave.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/energeticforest.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/flyawayforest.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/healingforest.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/icefloebeach.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/jungle.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/magneticquarry.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mistriseforest.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtdiscipline.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtgreen.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtmoonview.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mushroomforest.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/poisonswamp.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/scorchedplains.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/treasuresea.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-area-backgrounds/witheringdesert.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/darknessridge.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/dragoncave.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/echocave.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/energeticforest.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/flyawayforest.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/healingforest.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/icefloebeach.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/jungle.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/magneticquarry.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/mistriseforest.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/mtdiscipline.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/mtgreen.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/mtmoonview.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/mushroomforest.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/poisonswamp.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/scorchedplains.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/treasuresea.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/favourites/friend-areas/witheringdesert.png">
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/pokemon/favourites/pokemon.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/normalPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/fightingPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/flyingPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/poisonPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/groundPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/rockPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/bugPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/ghostPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/steelPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/firePokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/waterPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/grassPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/electricPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/psychicPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/icePokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/dragonPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/darkPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/fairyPokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/favourites/pokemon/scripts/controls.js"></script>
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/darknessridge.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/dragoncave.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/echocave.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/energeticforest.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/flyawayforest.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/healingforest.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/icefloebeach.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/jungle.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/magneticquarry.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mistriseforest.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtdiscipline.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtgreen.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mtmoonview.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mushroomforest.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/poisonswamp.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/scorchedplains.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/treasuresea.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/witheringdesert.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/darknessridge.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/dragoncave.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/echocave.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/energeticforest.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/flyawayforest.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/healingforest.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/icefloebeach.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/jungle.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/magneticquarry.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mistriseforest.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mtdiscipline.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mtgreen.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mtmoonview.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mushroomforest.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/poisonswamp.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/scorchedplains.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/treasuresea.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/witheringdesert.png">
   </head>
   <body>
     <div id="content">
@@ -77,14 +77,14 @@
           <button title="Music" id="play-music-btn" onclick="playStopMusic()">
             <div>
               <span id="play-music-text">Play</span>
-              <img id="play-music-icon" alt="" src="/assets/shrines/pokemon/ui/chatot-stop.png" />
+              <img id="play-music-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/ui/chatot-stop.png" />
             </div>
           </button>
-          <img id="friend-area-image" alt="" src="/assets/shrines/pokemon/favourites/friend-areas/mistriseforest.png" />
+          <img id="friend-area-image" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/mistriseforest.png" />
         </div>
         <button id="pokemon-dialogue" class="closed" role="button" onclick="onNextDialogue()">
           <div id="dialogue-image-container">
-            <img id="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/leavanny/normal.png" />
+            <img id="dialogue-image" alt="Neutral expression" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/leavanny/normal.png" />
           </div>
           <div id="dialogue-text-container">
             <div id="conversation-roll">
@@ -109,7 +109,7 @@
         <div id="pokemon-selected" class="closed">
           <div id="pokemon-profile">
             <div id="profile-image-container">
-              <img id="profile-image" alt="" width="100" src="/assets/shrines/pokemon/favourites/pokemon/meowth/pokedex.webp" />
+              <img id="profile-image" alt="" width="100" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/meowth/pokedex.webp" />
             </div>
             <div id="basic-info">
               <p id="profile-name"></p>
@@ -137,7 +137,7 @@
         </div>
       </div>
     </div>
-    <img id="background-image" alt="" src="/assets/shrines/pokemon/favourites/friend-area-backgrounds/mistriseforest.webp" />
+    <img id="background-image" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/mistriseforest.webp" />
   </body>
   <script>
     initPage();

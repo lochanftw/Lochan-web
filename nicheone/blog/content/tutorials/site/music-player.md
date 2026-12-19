@@ -1,6 +1,6 @@
 # Music Player
 
-In my Animal Crossing shrine, I have a <a href="/shrines/animal-crossing/radio" target="_target">Radio page</a> with a custom music player I created. This tutorial will show you how to implement a simplified version. Keep in mind there are music players out there that you can embed in your site. However, mine is a player where you would have full control of the music, styles and behavior.
+In my Animal Crossing shrine, I have a <a href="/Lochan-web/nicheone/shrines/animal-crossing/radio" target="_target">Radio page</a> with a custom music player I created. This tutorial will show you how to implement a simplified version. Keep in mind there are music players out there that you can embed in your site. However, mine is a player where you would have full control of the music, styles and behavior.
 
 The tutorial looks very long, but it's due to the code being pasted piece-by-piece to explain it. It's broken into smaller sections so you can scroll and find each behavior. The final result is the music player you see at the bottom-right corner of this page.
 
@@ -13,19 +13,19 @@ This is a very long tutorial, but you can get the final code here. Paste this so
   <div id="track-list"></div>
   <div id="controls">
     <button id="control-prev" onclick="onPrevClick()">
-      <img alt="Previous track" title="Previous track" src="/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+      <img alt="Previous track" title="Previous track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
     </button>
     <button id="control-play" onclick="onPlayPauseClick()">
-      <img alt="Play" title="Play" src="/assets/shrines/animal-crossing/icons/play-icon.svg" />
+      <img alt="Play" title="Play" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/play-icon.svg" />
     </button>
     <button id="control-pause" style="display: none;" onclick="onPlayPauseClick()">
-      <img alt="Pause" title="Pause" src="/assets/shrines/animal-crossing/icons/pause-icon.svg" />
+      <img alt="Pause" title="Pause" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/pause-icon.svg" />
     </button>
     <button id="control-stop" onclick="onStopClick()">
-      <img alt="Stop" title="Stop" src="/assets/shrines/animal-crossing/icons/stop-icon.svg" />
+      <img alt="Stop" title="Stop" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/stop-icon.svg" />
     </button>
     <button id="control-next" onclick="onNextClick()">
-      <img alt="Next track" title="Next track" src="/assets/shrines/animal-crossing/icons/next-icon.svg" />
+      <img alt="Next track" title="Next track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/next-icon.svg" />
     </button>
   </div>
   <div id="play-modes">
@@ -330,19 +330,19 @@ First, let's put all the HTML elements in place so we can later add the scripts:
     <div id="track-list"></div>
     <div id="controls">
       <button id="control-prev" onclick="onPrevClick()">
-        <img alt="Previous track" title="Previous track" src="/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+        <img alt="Previous track" title="Previous track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
       </button>
       <button id="control-play" onclick="onPlayPauseClick()">
-        <img alt="Play" title="Play" src="/assets/shrines/animal-crossing/icons/play-icon.svg" />
+        <img alt="Play" title="Play" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/play-icon.svg" />
       </button>
       <button id="control-pause" style="display: none;" onclick="onPlayPauseClick()">
-        <img alt="Pause" title="Pause" src="/assets/shrines/animal-crossing/icons/pause-icon.svg" />
+        <img alt="Pause" title="Pause" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/pause-icon.svg" />
       </button>
       <button id="control-stop" onclick="onStopClick()">
-        <img alt="Stop" title="Stop" src="/assets/shrines/animal-crossing/icons/stop-icon.svg" />
+        <img alt="Stop" title="Stop" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/stop-icon.svg" />
       </button>
       <button id="control-next" onclick="onNextClick()">
-        <img alt="Next track" title="Next track" src="/assets/shrines/animal-crossing/icons/next-icon.svg" />
+        <img alt="Next track" title="Next track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/next-icon.svg" />
       </button>
     </div>
     <div id="play-modes">
@@ -507,7 +507,7 @@ I didn't have it in my shrine, but we can also have a Stop button. It's pretty s
 <body>
   <!-- Only this new button needs to be added next to the existing ones (Play, Pause, etc.) -->
   <button id="control-play" onclick="onStopClick()">
-    <img alt="Stop" title="Stop" src="/assets/shrines/animal-crossing/icons/stop-icon.svg" />
+    <img alt="Stop" title="Stop" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/stop-icon.svg" />
   </button>
 </body>
 <script>
@@ -803,9 +803,9 @@ As a reminder, if you have bandwidth limitations, this is less efficient because
 
 You can find the full documentation for Audio elements in their <a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement" target="_target">MDN docs</a>. The <a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement" target="_target">Media element docs</a> are also interesting, as it's the parent of it, so it adds some stuff. This is what I find more useful:
 
-- **Showing in the UI an indication that the track is loading.** If your hosting service is slow, users will click the Play button and nothing will happen for a while. It's useful to tell them that it's loading. In my <a href="/shrines/animal-crossing/radio" target="_target">Radio page</a> you can inspect the code and search for a `handleLoadingStates` function to see how I did it. Basically, I call `handleLoadingStates` right after `new Audio(trackPlayingUrl)`, which is when the loading starts. Then, `handleLoadingStates` listens to the `loadstart` event of the track to show the loading text and to the `loadeddata` event to hide the loading text.
+- **Showing in the UI an indication that the track is loading.** If your hosting service is slow, users will click the Play button and nothing will happen for a while. It's useful to tell them that it's loading. In my <a href="/Lochan-web/nicheone/shrines/animal-crossing/radio" target="_target">Radio page</a> you can inspect the code and search for a `handleLoadingStates` function to see how I did it. Basically, I call `handleLoadingStates` right after `new Audio(trackPlayingUrl)`, which is when the loading starts. Then, `handleLoadingStates` listens to the `loadstart` event of the track to show the loading text and to the `loadeddata` event to hide the loading text.
 - **Muting and controlling the volume.** Audio elements have a `volume` property (from 0 to 1) to control how loud it is, and a `muted` boolean to mute it entirely. In our tutorial you could use `trackPlaying.volume` and `trackPlaying.muted` to set it. I don't recommend muting though. Users will consume your bandwidth without listening to the music, so it's better to just let them pause.
-- **Showing the timestamp of the track playing.** This can be done using the `currentTime` property to know at which second we are in the track playing, and then updating the UI to show it. There's probably an out-of-the-box way in the HTML `audio` tag for it, like the `controls` one. But if you want to do it fully custom then <img height="12" src="/assets/common/emojis/shrug.png" alt="Shrug" title="*shrugs* it is what it is!">
+- **Showing the timestamp of the track playing.** This can be done using the `currentTime` property to know at which second we are in the track playing, and then updating the UI to show it. There's probably an out-of-the-box way in the HTML `audio` tag for it, like the `controls` one. But if you want to do it fully custom then <img height="12" src="/Lochan-web/nicheone/assets/common/emojis/shrug.png" alt="Shrug" title="*shrugs* it is what it is!">
 - **UI improvements.** To keep it short, I didn't added it to the tutorial. But I'd recommend highlighting the track playing if you show the playlist. And the play mode selected (all, loop, randomize) too. Just to let your users know. You can do that with `getElementById` and adding the styles/class you want to the HTML element found.
 - **Continue playing the same track across pages.** I plan on creating a global music player for my site. If you have the music player scripts and HTML added to all your pages, you could have the player available everywhere. Using the `localStorage`, you could save the name of the track playing every time the `playTrack` function triggers. Then, on page load, check the `localStorage` and, if there's a track name in it, save it in the `trackPlayingName` variable. That way, when the users click the Play button, it will play the same song. You can fine-tune this to also save the `currentTime` to continue from the same timestamp and, in this case, auto-play might be cool to have so the music keeps going as they navigate your site. I'll probably create a tutorial for a global music player anyways.
 

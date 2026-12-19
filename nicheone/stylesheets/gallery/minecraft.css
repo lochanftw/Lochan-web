@@ -1,7 +1,7 @@
 @font-face {
   font-family: 'MinecraftFont';
   font-display: swap;
-  src: url('/assets/common/fonts/minecraft.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/minecraft.woff2') format('woff2');
 }
 
 body {

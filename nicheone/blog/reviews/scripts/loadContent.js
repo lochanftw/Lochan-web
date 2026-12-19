@@ -72,7 +72,7 @@ function loadEntries() {
   games.forEach((game) => {
     // The link containing the cartridge
     const a = document.createElement('a');
-    a.href = `/blog/reviews/games/${game.path}`;
+    a.href = `/Lochan-web/nicheone/blog/reviews/games/${game.path}`;
     a.title = game.title;
 
     // The main container of the cartridge
@@ -117,7 +117,7 @@ function loadEntries() {
     const gameImage = document.createElement('div');
     gameImage.className = 'game-image';
     const img = document.createElement('img');
-    img.src = `/assets/blog/reviews/games/${game.img}`;
+    img.src = `/Lochan-web/nicheone/assets/blog/reviews/games/${game.img}`;
     img.alt = `${game.title} cover`;
     gameImage.appendChild(img);
     centralArea.appendChild(gameImage);
@@ -140,7 +140,7 @@ function loadEntries() {
     // Add the New highlight
     if (game.isNew) {
       const newHighlight = document.createElement('img');
-      newHighlight.src = '/assets/common/chao-new.gif';
+      newHighlight.src = '/Lochan-web/nicheone/assets/common/chao-new.gif';
       newHighlight.className = 'new-highlight';
       a.appendChild(newHighlight);
     }

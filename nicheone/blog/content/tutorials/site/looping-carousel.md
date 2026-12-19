@@ -1,40 +1,40 @@
 # Looping Carousel
 
-For my <a href="/toys">Toys</a> page, I have an automatic carousel to link to other people's sites. That one has some extra complexity, so I've created this tutorial to explain how it's done. My carousel is a simplified version of <a href="https://stackoverflow.com/questions/70442770/infinite-scrolling-carousel-css-only" target="_blank">this Stackoverflow answer<a>.
+For my <a href="/Lochan-web/nicheone/toys">Toys</a> page, I have an automatic carousel to link to other people's sites. That one has some extra complexity, so I've created this tutorial to explain how it's done. My carousel is a simplified version of <a href="https://stackoverflow.com/questions/70442770/infinite-scrolling-carousel-css-only" target="_blank">this Stackoverflow answer<a>.
 
 <div class="carousel">
   <!-- Images we want to show in the carousel -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 
   <!-- Repeated images. These duplicated images are here so the carousel doesn't do weird jumps when the animation completes -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 </div>
 
@@ -79,36 +79,36 @@ And the following code within the `body` of your HTML. Make sure you're using th
 <div class="carousel">
   <!-- Images we want to show -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 
   <!-- Repeated images -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 </div>
 ```
@@ -206,36 +206,36 @@ But what if you want your carousel in a sidebar so it has to be vertical? Well, 
 <div class="vertical-carousel">
   <!-- Images we want to show in the carousel -->
   <a class="vertical-link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="vertical-link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="vertical-link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="vertical-link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="vertical-link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 
   <!-- Repeated images. These duplicated images are here so the carousel doesn't do weird jumps when the animation completes -->
   <a class="vertical-link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="vertical-link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="vertical-link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="vertical-link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="vertical-link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 </div>
 
@@ -278,36 +278,36 @@ This is the HTML:
 <div class="vertical-carousel">
   <!-- Images we want to show in the carousel -->
   <a class="vertical-link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="vertical-link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="vertical-link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="vertical-link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="vertical-link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 
   <!-- Repeated images. These duplicated images are here so the carousel doesn't do weird jumps when the animation completes -->
   <a class="vertical-link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="vertical-link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="vertical-link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="vertical-link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="vertical-link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 </div>
 ```
@@ -349,36 +349,36 @@ What if you want to pause the carousel loop so people have time to check out you
 <div id="carousel" class="carousel" onmouseenter="playStopCarousel(true)" onmouseleave="playStopCarousel(false)">
   <!-- Images we want to show in the carousel -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 
   <!-- Repeated images. These duplicated images are here so the carousel doesn't do weird jumps when the animation completes -->
   <a class="link" href="https://nostalgic.neocities.org/" target="_blank">
-    <img alt="Nostalgic Link" src="/assets/toys/neighbours/key-nostalgic.gif" />
+    <img alt="Nostalgic Link" src="/Lochan-web/nicheone/assets/toys/neighbours/key-nostalgic.gif" />
   </a>
   <a class="link" href="https://bluemoonfalls.com/" target="_blank">
-    <img alt="Blue Moon Falls Link" src="/assets/toys/neighbours/bluemoonfalls.png" />
+    <img alt="Blue Moon Falls Link" src="/Lochan-web/nicheone/assets/toys/neighbours/bluemoonfalls.png" />
   </a>
   <a class="link" href="https://comfort.neocities.org" target="_blank">
-    <img alt="Comfort Link" src="/assets/toys/neighbours/comfort.gif" />
+    <img alt="Comfort Link" src="/Lochan-web/nicheone/assets/toys/neighbours/comfort.gif" />
   </a>
   <a class="link" href="https://www.thefrugalgamer.net/" target="_blank">
-    <img alt="The Frugal Gamer" src="/assets/toys/neighbours/the-frugal-gamer.png" />
+    <img alt="The Frugal Gamer" src="/Lochan-web/nicheone/assets/toys/neighbours/the-frugal-gamer.png" />
   </a>
   <a class="link" href="https://keysklubhouse.com/" target="_blank">
-    <img alt="Key's Klubhouse" src="/assets/toys/neighbours/keys-klubhouse.gif" />
+    <img alt="Key's Klubhouse" src="/Lochan-web/nicheone/assets/toys/neighbours/keys-klubhouse.gif" />
   </a>
 </div>
 

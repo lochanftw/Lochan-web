@@ -34,7 +34,7 @@ function renderArea () {
   document.title = `Niche — ${area.name}`;
   areaName.textContent = area.name;
   areaDescription.textContent = area.description;
-  areaImage.src = `/assets/shrines/pokemon/favourites/friend-area-backgrounds/${key}.webp`;
+  areaImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/${key}.webp`;
 
   const residents = collectionMode
     ? Object.values(readCollection()[key]?.expansion_0?.pokemon ?? {}).map(pokemon => pokemon?.name).filter(Boolean)

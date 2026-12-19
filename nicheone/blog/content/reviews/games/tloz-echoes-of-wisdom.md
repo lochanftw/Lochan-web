@@ -1,6 +1,6 @@
 # The Legend of Zelda: Echoes of Wisdom
 
-<img alt="The Legend of Zelda: Echoes of Wisdom Cover" class="banner" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/cover.webp" />
+<img alt="The Legend of Zelda: Echoes of Wisdom Cover" class="banner" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/cover.webp" />
 
 I finished this game a couple of days ago and even though I initially had my doubts since it seemed like it was going to be pretty simple and short, I've ended up liking it quite a bit. It felt a lot like playing an old-style Zelda, with the top-down view, dungeons and puzzles. But also with new mechanics and more content than what those used to have.
 
@@ -8,7 +8,7 @@ You play as Zelda and, without going too much into the story, the idea is that y
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Inside a rift" title="Poor lil' guy floating in the void" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/rift.webp" width="100%" />
+    <img alt="Inside a rift" title="Poor lil' guy floating in the void" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/rift.webp" width="100%" />
   </div>
 </div>
 
@@ -16,8 +16,8 @@ As I said, visually it's a top-down game, similar to the old ones but with cute 
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Eldin intro" title="'Eldin Volcano' or something like that" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/eldin.webp" width="80%" />
-    <img alt="Farone intro" title="'Farone Swamp' I guess" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/farone.webp" width="80%" />
+    <img alt="Eldin intro" title="'Eldin Volcano' or something like that" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/eldin.webp" width="80%" />
+    <img alt="Farone intro" title="'Farone Swamp' I guess" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/farone.webp" width="80%" />
   </div>
 </div>
 
@@ -27,9 +27,9 @@ And you can also transform into Link (sort of) for a brief period of time to use
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Summoning a bed" title="Perfect time for a nap" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/echoes.webp" width="80%" />
-    <img alt="Using the binding skill" title="You can also do this to particularly annoying monsters, nice" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/binding.webp" width="80%" />
-    <img alt="Receiving an automaton" title="This is the cutest automaton" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/automaton.webp" width="80%" />
+    <img alt="Summoning a bed" title="Perfect time for a nap" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/echoes.webp" width="80%" />
+    <img alt="Using the binding skill" title="You can also do this to particularly annoying monsters, nice" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/binding.webp" width="80%" />
+    <img alt="Receiving an automaton" title="This is the cutest automaton" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/automaton.webp" width="80%" />
   </div>
 </div>
 
@@ -37,8 +37,8 @@ It has a good post-game, searching for heart pieces, stamps and might crystals h
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Collecting a stamp" title="Love this guy, but miss Tingle" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/stamps.webp" width="80%" />
-    <img alt="Slumber Dojo" title="You can sleep mid-fights, you get rewards for sleeping...the perfect game!" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/slumber-dojo.webp" width="80%" />
+    <img alt="Collecting a stamp" title="Love this guy, but miss Tingle" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/stamps.webp" width="80%" />
+    <img alt="Slumber Dojo" title="You can sleep mid-fights, you get rewards for sleeping...the perfect game!" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/slumber-dojo.webp" width="80%" />
   </div>
 </div>
 
@@ -48,9 +48,9 @@ You get some of the classic races and tribes coming back (Goron, Gerudo, Deku, e
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Impa and the king" title="Can't sleep in the castle, that's why she does it mid-battle" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/impa-and-king.webp" width="80%" />
-    <img alt="Goron" title="Big goron dudes throwing you into the air" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/goron.webp" width="80%" />
-    <img alt="Gohma intro" title="Gohma, the six-legged spider I guess" src="/assets/blog/reviews/games/tloz-echoes-of-wisdom/gohma.webp" width="80%" />
+    <img alt="Impa and the king" title="Can't sleep in the castle, that's why she does it mid-battle" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/impa-and-king.webp" width="80%" />
+    <img alt="Goron" title="Big goron dudes throwing you into the air" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/goron.webp" width="80%" />
+    <img alt="Gohma intro" title="Gohma, the six-legged spider I guess" src="/Lochan-web/nicheone/assets/blog/reviews/games/tloz-echoes-of-wisdom/gohma.webp" width="80%" />
   </div>
 </div>
 

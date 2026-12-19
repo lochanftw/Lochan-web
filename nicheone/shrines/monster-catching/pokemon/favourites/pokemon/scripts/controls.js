@@ -613,7 +613,7 @@ function onTypeSelected (newType) {
   typeContent.style.opacity = 0;
   setTimeout(() => {
     friendAreaName.innerText = friendAreaData.title;
-    friendAreaImage.src = `/assets/shrines/pokemon/favourites/friend-areas/${selectedFriendArea}.png`;
+    friendAreaImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-areas/${selectedFriendArea}.png`;
   }, 100);
   setTimeout(() => {
     typeContent.style.opacity = 1;
@@ -624,7 +624,7 @@ function onTypeSelected (newType) {
   const backgroundImage = document.getElementById('background-image');
   backgroundImage.style.opacity = 0;
   setTimeout(() => {
-    backgroundImage.src = `/assets/shrines/pokemon/favourites/friend-area-backgrounds/${selectedFriendArea}.webp`;
+    backgroundImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/friend-area-backgrounds/${selectedFriendArea}.webp`;
   }, 100);
   setTimeout(() => {
     backgroundImage.style.opacity = 1;
@@ -688,7 +688,7 @@ function onTypeSelected (newType) {
     pokemonSprite.className = 'pokemon-sprite';
     pokemonSprite.style.width = `${width}px`;
     pokemonSprite.style.height = `${height}px`;
-    pokemonSprite.style.backgroundImage = `url(/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
+    pokemonSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${pokemon}/${action}.png)`;
     pokemonSprite.style.backgroundPositionY = `${-direction * height}px`;
 
     pokemonSpriteBtn.appendChild(pokemonSprite);
@@ -736,7 +736,7 @@ function onPokemonSelected (newPokemon) {
 
     // Show portrait image
     const dialogImage = document.getElementById('dialogue-image');
-    dialogImage.src = `/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/normal.png`;
+    dialogImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/normal.png`;
 
     // Make the pokémon face down and idle
     pokemonInAreaDirections[selectedPokemon] = DIRECTIONS.down;
@@ -747,12 +747,12 @@ function onPokemonSelected (newPokemon) {
     const pokemonSprite = document.getElementById(`${selectedPokemon}-sprite`);
     pokemonSprite.style.width = `${width}px`;
     pokemonSprite.style.height = `${height}px`;
-    pokemonSprite.style.backgroundImage = `url(/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/idle.png)`;
+    pokemonSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/idle.png)`;
     pokemonSprite.style.backgroundPositionY = '0';
 
     // Show profile data
     const profileImage = document.getElementById('profile-image');
-    profileImage.src = `/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/pokedex.webp`;
+    profileImage.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/${selectedPokemon}/pokedex.webp`;
 
     const profileName = document.getElementById('profile-name');
     profileName.innerText = `Name: ${pokemonData.species}`;
@@ -766,7 +766,7 @@ function onPokemonSelected (newPokemon) {
 
     pokemonData.types.forEach((type) => {
       const typeBadge = document.createElement('img');
-      typeBadge.src = `/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
+      typeBadge.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/type-badges/${type}.png`;
       typeBadge.className = 'type-badge';
       typeBadge.alt = `${type} type`;
       profileType.appendChild(typeBadge);
@@ -781,7 +781,7 @@ function onPokemonSelected (newPokemon) {
 
     pokemonData.ribbons.forEach((ribbon) => {
       const ribbonIcon = document.createElement('img');
-      ribbonIcon.src = `/assets/shrines/pokemon/favourites/ribbons/${ribbon}.png`;
+      ribbonIcon.src = `/Lochan-web/nicheone/assets/shrines/pokemon/favourites/ribbons/${ribbon}.png`;
       ribbonIcon.className = 'ribbon-icon';
       ribbonIcon.alt = ribbon === 'friendship' ? 'Travelled with me or helped me a lot!' : `I think this design is ${ribbon === 'beauty' ? 'beautiful' : ribbon}!`;
       ribbonIcon.title = ribbon === 'friendship' ? 'Travelled with me or helped me a lot!' : `I think this design is ${ribbon === 'beauty' ? 'beautiful' : ribbon}!`;

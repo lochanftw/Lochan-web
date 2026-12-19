@@ -1,33 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head lang="en">
+  <head lang="en"><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pokémon minigame that simulates a berry garden where you can grow berry trees and collect all types!">
     <meta name="keywords" content="shrines, pokemon, berry garden, pokemon berries, pokemon fangame, indie web">
     <meta name="author" content="Kolala">
     <title>Niche - Pokémon Shrine Berry Garden</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/stylesheets/shrines/pokemon/berry-garden.css" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/fieldGuides.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/mulches.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/dialogues.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/johto/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/maps/hoenn/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/friend-areas/area/scripts/pokemon.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/keyboardHandlers.js"></script>
-    <script src="/shrines/monster-catching/pokemon/berry-garden/scripts/controls.js"></script>
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/berry-garden.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/berry-trees.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/background.jpg">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/shop-background.webp">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/kecleon-green.png">
-    <link rel="preload" as="image" href="/assets/shrines/pokemon/berry-garden/kecleon-purple.png">
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/pokemon/berry-garden.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/berries.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/fieldGuides.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/friendAreas.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/mulches.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/dialogues.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/kanto/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/johto/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps/hoenn/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/friend-areas/area/scripts/pokemon.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/keyboardHandlers.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/berry-garden/scripts/controls.js"></script>
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-garden.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-trees.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/background.jpg">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/shop-background.webp">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/kecleon-green.png">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/kecleon-purple.png">
   </head>
   <body>
     <div id="content">
@@ -46,15 +46,15 @@
             <button title="Music" id="play-music-btn" onclick="playStopMusic()">
               <div>
                 <span id="play-music-text">Play</span>
-                <img id="play-music-icon" alt="" src="/assets/shrines/pokemon/ui/chatot-stop.png" />
+                <img id="play-music-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/ui/chatot-stop.png" />
               </div>
             </button>
-            <img id="berry-garden" alt="" src="/assets/shrines/pokemon/berry-garden/berry-garden.png" />
+            <img id="berry-garden" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/berry-garden.png" />
             <button id="shop-btn" onclick="onActionTriggered('openshopmenu')"></button>
             <div id="dialogue-container" class="closed">
               <button id="pokemon-dialogue" class="dialogue closed" role="button">
                 <div class="dialogue-image-container">
-                  <img id="dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
+                  <img id="dialogue-image" class="dialogue-image" alt="Neutral expression" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
                 </div>
                 <div class="dialogue-text-container">
                   <div class="conversation-roll">
@@ -82,9 +82,9 @@
         <div class="menu-sections">
           <div class="menu-section">
             <div id="menus-title">
-              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+              <img alt=""  src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
               <h2>Menu</h2>
-              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+              <img alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
             </div>
             <button id="bag-btn" onclick="onActionTriggered('openbag')" class="menu-btn">
               <span class="screw"></span>
@@ -110,32 +110,32 @@
           </div>
           <div class="menu-section">
             <div id="menus-title">
-              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
+              <img alt=""  src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
               <h2>Travel</h2>
-              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
+              <img alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/rawst.png" />
             </div>
-            <a id="home-btn" class="menu-btn" href="/shrines/monster-catching/pokemon">
+            <a id="home-btn" class="menu-btn" href="/Lochan-web/nicheone/shrines/monster-catching/pokemon">
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               Home
             </a>
-            <a id="maps-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/maps">
+            <a id="maps-btn" class="menu-btn" href="/Lochan-web/nicheone/shrines/monster-catching/pokemon/maps">
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               Maps
             </a>
-            <a id="friend-areas-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/friend-areas">
+            <a id="friend-areas-btn" class="menu-btn" href="/Lochan-web/nicheone/shrines/monster-catching/pokemon/friend-areas">
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
               Friend Areas
             </a>
-            <a id="team-base-btn" class="menu-btn" href="/shrines/monster-catching/pokemon/team-base">
+            <a id="team-base-btn" class="menu-btn" href="/Lochan-web/nicheone/shrines/monster-catching/pokemon/team-base">
               <span class="screw"></span>
               <span class="screw"></span>
               <span class="screw"></span>
@@ -145,9 +145,9 @@
           </div>
           <div class="menu-section">
             <div id="menus-title">
-              <img alt=""  src="/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
+              <img alt=""  src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
               <h2>Data</h2>
-              <img alt="" src="/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
+              <img alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/aspear.png" />
             </div>
             <button class="menu-btn" onclick="onActionTriggered('exportsave')">
               <span class="screw"></span>
@@ -206,7 +206,7 @@
           </div>
           <div class="content-right">
             <div class="guide-image-container">
-              <img id="guide-image" alt="" src="/assets/shrines/pokemon/berry-garden/field-guides/berries.webp" />
+              <img id="guide-image" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/field-guides/berries.webp" />
             </div>
             <div id="guide-info" class="guide-info"></div>
           </div>
@@ -230,7 +230,7 @@
           <div class="content-right">
             <div id="overview">
               <div id="selected-berry-container">
-                <img id="selected-berry-image" alt="" src="/assets/shrines/pokemon/berry-garden/inventory-berries/pecha.webp" />
+                <img id="selected-berry-image" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/inventory-berries/pecha.webp" />
               </div>
               <div id="basic">
                 <div id="berry-name-rarity-container">
@@ -262,13 +262,13 @@
                   <div id="additional-care-container">
                     <div class="split-care-container">
                       <div class="care-content">
-                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/water.png" />
+                        <img alt="" width="18" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/icons/water.png" />
                         <label title="Time before it can be watered again">Water in:</label>
                         <p id="water-text"></p>
                       </div>
                       <div class="vertical-subdivider"></div>
                       <div class="care-content">
-                        <img id="yield-icon" alt="" width="20" src="/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
+                        <img id="yield-icon" alt="" width="20" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/cheri.png" />
                         <label title="Berries that can be harvested (varies depending on the care received)">Yield:</label>
                         <p id="yield-text"></p>
                       </div>
@@ -276,13 +276,13 @@
                     <div class="horizontal-subdivider"></div>
                     <div class="split-care-container">
                       <div class="care-content">
-                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/planted.png" />
+                        <img alt="" width="18" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/icons/planted.png" />
                         <label title="Times this berry has been planted">Planted:</label>
                         <p id="planted-text"></p>
                       </div>
                       <div class="vertical-subdivider"></div>
                       <div class="care-content">
-                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/harvested.png" />
+                        <img alt="" width="18" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/icons/harvested.png" />
                         <label title="Number of berries harvested">Harvested:</label>
                         <p id="harvested-text"></p>
                       </div>
@@ -290,7 +290,7 @@
                     <div class="horizontal-subdivider"></div>
                     <div class="single-care-container">
                       <div class="care-content">
-                        <img alt="" width="18" src="/assets/shrines/pokemon/berry-garden/icons/acquisition.png" />
+                        <img alt="" width="18" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/icons/acquisition.png" />
                         <label title="Ways in which this berry has been obtained">Acquisition:</label>
                       </div>
                       <ul id="acquisition-methods"></ul>
@@ -339,13 +339,13 @@
             <button id="leave-option" class="option" onclick="onActionTriggered('closeshopmenu')">Leave</button>
           </div>
           <div class="shopkeepers">
-            <img id="shopkeep-left" class="shopkeep left" alt="" height="200" src="/assets/shrines/pokemon/berry-garden/kecleon-green.png" />
-            <img id="shopkeep-right" class="shopkeep right" alt="" height="200" src="/assets/shrines/pokemon/berry-garden/kecleon-purple.png" />
+            <img id="shopkeep-left" class="shopkeep left" alt="" height="200" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/kecleon-green.png" />
+            <img id="shopkeep-right" class="shopkeep right" alt="" height="200" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/kecleon-purple.png" />
           </div>
           <div id="shop-dialogue-container">
             <button id="shop-pokemon-dialogue" class="dialogue closed" role="button">
               <div class="dialogue-image-container">
-                <img id="shop-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
+                <img id="shop-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/zigzagoon/normal.png" />
               </div>
               <div class="dialogue-text-container">
                 <div class="conversation-roll">
@@ -396,7 +396,7 @@
               </button>
             </div>
             <div class="item-image-container">
-              <img id="shop-item-image" class="item-image" alt="" width="100" src="/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
+              <img id="shop-item-image" class="item-image" alt="" width="100" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
               <span class="item-shadow"></span>
             </div>
           </div>
@@ -441,7 +441,7 @@
           </div>
           <button id="transaction-comment" class="dialogue closed">
             <div class="dialogue-image-container">
-              <img id="transaction-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/assets/shrines/pokemon/favourites/pokemon/kecleon/normal.png" />
+              <img id="transaction-dialogue-image" class="dialogue-image" alt="Neutral expression" src="/Lochan-web/nicheone/assets/shrines/pokemon/favourites/pokemon/kecleon/normal.png" />
             </div>
             <div class="dialogue-text-container">
               <div class="conversation-roll">
@@ -480,7 +480,7 @@
               </button>
             </div>
             <div id="item-image-container">
-              <img id="item-image" class="item-image" alt="" width="100" src="/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
+              <img id="item-image" class="item-image" alt="" width="100" src="/Lochan-web/nicheone/assets/shrines/pokemon/berry-garden/inventory-berries/cheri.webp" />
               <span class="item-shadow"></span>
             </div>
           </div>

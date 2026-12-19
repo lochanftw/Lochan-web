@@ -905,33 +905,33 @@ var ChaoGarden = (() => {
       chaoMapParser(true);
       window.requestAnimationFrame(gameLoop);
     };
-    GAME_SPRITES.grass.src = "/assets/games/chao-garden-game/grass.png";
-    GAME_SPRITES.bushes.src = "/assets/games/chao-garden-game/bushes.png";
-    GAME_SPRITES.dirt_patch.src = "/assets/games/chao-garden-game/dirt_patch.png";
-    GAME_SPRITES.lake.src = "/assets/games/chao-garden-game/lake.png";
-    GAME_SPRITES.fruit_orange.src = "/assets/games/chao-garden-game/items/fruit_orange.png";
-    GAME_SPRITES.fruit_blue.src = "/assets/games/chao-garden-game/items/fruit_blue.png";
-    GAME_SPRITES.fruit_pink.src = "/assets/games/chao-garden-game/items/fruit_pink.png";
-    GAME_SPRITES.fruit_green.src = "/assets/games/chao-garden-game/items/fruit_green.png";
-    GAME_SPRITES.fruit_purple.src = "/assets/games/chao-garden-game/items/fruit_purple.png";
-    GAME_SPRITES.fruit_yellow.src = "/assets/games/chao-garden-game/items/fruit_yellow.png";
-    GAME_SPRITES.fruit_red.src = "/assets/games/chao-garden-game/items/fruit_red.png";
-    GAME_SPRITES.toy_duck.src = "/assets/games/chao-garden-game/items/toy_duck.png";
-    GAME_SPRITES.toy_instrument.src = "/assets/games/chao-garden-game/items/toy_instrument.png";
-    GAME_SPRITES.toy_tv.src = "/assets/games/chao-garden-game/items/toy_tv.png";
-    GAME_SPRITES.egg_amethyst.src = "/assets/games/chao-garden-game/items/egg_amethyst.png";
-    GAME_SPRITES.egg_aquamarine.src = "/assets/games/chao-garden-game/items/egg_aquamarine.png";
-    GAME_SPRITES.egg_emerald.src = "/assets/games/chao-garden-game/items/egg_emerald.png";
-    GAME_SPRITES.egg_garnet.src = "/assets/games/chao-garden-game/items/egg_garnet.png";
-    GAME_SPRITES.egg_gold.src = "/assets/games/chao-garden-game/items/egg_gold.png";
-    GAME_SPRITES.egg_normal.src = "/assets/games/chao-garden-game/items/egg_normal.png";
-    GAME_SPRITES.egg_onyx.src = "/assets/games/chao-garden-game/items/egg_onyx.png";
-    GAME_SPRITES.egg_peridot.src = "/assets/games/chao-garden-game/items/egg_peridot.png";
-    GAME_SPRITES.egg_ruby.src = "/assets/games/chao-garden-game/items/egg_ruby.png";
-    GAME_SPRITES.egg_sapphire.src = "/assets/games/chao-garden-game/items/egg_sapphire.png";
-    GAME_SPRITES.egg_silver.src = "/assets/games/chao-garden-game/items/egg_silver.png";
-    GAME_SPRITES.egg_topaz.src = "/assets/games/chao-garden-game/items/egg_topaz.png";
-    GAME_SPRITES.chao_normal.src = "/assets/games/chao-garden-game/chao/normal.png";
+    GAME_SPRITES.grass.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/grass.png";
+    GAME_SPRITES.bushes.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/bushes.png";
+    GAME_SPRITES.dirt_patch.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/dirt_patch.png";
+    GAME_SPRITES.lake.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/lake.png";
+    GAME_SPRITES.fruit_orange.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_orange.png";
+    GAME_SPRITES.fruit_blue.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_blue.png";
+    GAME_SPRITES.fruit_pink.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_pink.png";
+    GAME_SPRITES.fruit_green.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_green.png";
+    GAME_SPRITES.fruit_purple.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_purple.png";
+    GAME_SPRITES.fruit_yellow.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_yellow.png";
+    GAME_SPRITES.fruit_red.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/fruit_red.png";
+    GAME_SPRITES.toy_duck.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/toy_duck.png";
+    GAME_SPRITES.toy_instrument.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/toy_instrument.png";
+    GAME_SPRITES.toy_tv.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/toy_tv.png";
+    GAME_SPRITES.egg_amethyst.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_amethyst.png";
+    GAME_SPRITES.egg_aquamarine.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_aquamarine.png";
+    GAME_SPRITES.egg_emerald.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_emerald.png";
+    GAME_SPRITES.egg_garnet.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_garnet.png";
+    GAME_SPRITES.egg_gold.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_gold.png";
+    GAME_SPRITES.egg_normal.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_normal.png";
+    GAME_SPRITES.egg_onyx.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_onyx.png";
+    GAME_SPRITES.egg_peridot.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_peridot.png";
+    GAME_SPRITES.egg_ruby.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_ruby.png";
+    GAME_SPRITES.egg_sapphire.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_sapphire.png";
+    GAME_SPRITES.egg_silver.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_silver.png";
+    GAME_SPRITES.egg_topaz.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/items/egg_topaz.png";
+    GAME_SPRITES.chao_normal.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/chao/normal.png";
     if (GAME_SPRITES.grass.naturalWidth) {
       GAME_SPRITES.grass.onload();
     }
@@ -1332,13 +1332,13 @@ var ChaoGarden = (() => {
       if (Math.abs(dx) > 3 || Math.abs(dy) > 3) dragState.moved = true;
       dragState.item.x = Math.max(4, Math.min(MAP_WIDTH - 38, dragState.origX + dx));
       dragState.item.y = Math.max(4, Math.min(MAP_HEIGHT - 38, dragState.origY + dy));
-      canvas1.style.cursor = 'url("/assets/games/chao-garden-game/ui/cursor_pet.png") 0 36, auto';
+      canvas1.style.cursor = 'url("/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pet.png") 0 36, auto';
       return;
     }
     if (isPointInChao(hoveredX, hoveredY) || findPlacedItemAt(hoveredX, hoveredY) || findWeedAt(hoveredX, hoveredY)) {
-      canvas1.style.cursor = 'url("/assets/games/chao-garden-game/ui/cursor_pet.png") 0 36, auto';
+      canvas1.style.cursor = 'url("/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pet.png") 0 36, auto';
     } else {
-      canvas1.style.cursor = 'url("/assets/games/chao-garden-game/ui/cursor_pointer.png") 0 36, auto';
+      canvas1.style.cursor = 'url("/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png") 0 36, auto';
     }
   };
   var handleChaoInteraction = (action) => {
@@ -1374,7 +1374,7 @@ var ChaoGarden = (() => {
     imgs.forEach((img, idx) => {
       const isFilled = idx < stat.points;
       img.className = isFilled ? "filled-point" : "empty-point";
-      img.src = `/assets/games/chao-garden-game/ui/${isFilled ? `bar_${stat.color}` : "bar_grey"}.png`;
+      img.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/ui/${isFilled ? `bar_${stat.color}` : "bar_grey"}.png`;
     });
   };
   var updateStatBar = (statName, points, isDecreasing) => {
@@ -1396,14 +1396,14 @@ var ChaoGarden = (() => {
         if (pointsToUpdate.length > 0) {
           const updatePointIndex = points < 0 ? pointsToUpdate.length - 1 : 0;
           const pointToUpdate = pointsToUpdate.item(updatePointIndex);
-          pointToUpdate.src = `/assets/games/chao-garden-game/ui/${updateImage}.png`;
+          pointToUpdate.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/ui/${updateImage}.png`;
           pointToUpdate.className = updateClass;
           updatedPoints++;
         } else if (canLevel) {
           const resetPoints = Array.from(statBarHtml.getElementsByClassName(preResetClass));
           for (const resetPoint of resetPoints) {
             resetPoint.className = resetClass;
-            resetPoint.src = `/assets/games/chao-garden-game/ui/${resetImage}.png`;
+            resetPoint.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/ui/${resetImage}.png`;
           }
           updatedPoints++;
         } else {
@@ -1463,25 +1463,25 @@ var ChaoGarden = (() => {
         statBar.className = "stat-bar";
         for (let i = 0; i < MAX_STAT_POINTS; i++) {
           const separator2 = document.createElement("img");
-          separator2.src = "/assets/games/chao-garden-game/ui/bar_divider.png";
+          separator2.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/ui/bar_divider.png";
           separator2.alt = "";
           statBar.appendChild(separator2);
           if (i < points) {
             const filled = document.createElement("img");
-            filled.src = `/assets/games/chao-garden-game/ui/bar_${color}.png`;
+            filled.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/ui/bar_${color}.png`;
             filled.alt = "";
             filled.className = "filled-point";
             statBar.appendChild(filled);
           } else {
             const empty = document.createElement("img");
-            empty.src = "/assets/games/chao-garden-game/ui/bar_grey.png";
+            empty.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/ui/bar_grey.png";
             empty.alt = "";
             empty.className = "empty-point";
             statBar.appendChild(empty);
           }
         }
         const separator = document.createElement("img");
-        separator.src = "/assets/games/chao-garden-game/ui/bar_divider.png";
+        separator.src = "/Lochan-web/nicheone/assets/games/chao-garden-game/ui/bar_divider.png";
         separator.alt = "";
         statBar.appendChild(separator);
         statData.appendChild(statBar);
@@ -1604,7 +1604,7 @@ var ChaoGarden = (() => {
     const itemImage = document.createElement("img");
     itemImage.alt = item.name;
     itemImage.width = 30;
-    itemImage.src = `/assets/games/chao-garden-game/items/${item.name}.png`;
+    itemImage.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/items/${item.name}.png`;
     const itemPriceContainer = document.createElement("div");
     const itemPrice = document.createElement("p");
     itemPrice.innerHTML = item.price.toString();
@@ -1852,7 +1852,7 @@ var ChaoGarden = (() => {
       btn.className = `memory-card${card.matched ? " matched" : isOpen ? " flipped" : ""}`;
       if (isOpen) {
         const img = document.createElement("img");
-        img.src = `/assets/games/chao-garden-game/items/${card.name}.png`;
+        img.src = `/Lochan-web/nicheone/assets/games/chao-garden-game/items/${card.name}.png`;
         img.alt = card.name;
         btn.appendChild(img);
       } else {

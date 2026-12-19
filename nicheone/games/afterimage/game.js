@@ -1,4 +1,4 @@
-import { fitGameCanvas } from '/scripts/game-canvas.js';
+import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js';
 
 (() => {
   const canvas = document.querySelector("#arena");

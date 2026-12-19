@@ -22,7 +22,7 @@
 @font-face {
   font-family: 'ChaoGardenFont';
   font-display: swap;
-  src: url('/assets/common/fonts/minecraft.woff2') format('woff2');
+  src: url('/Lochan-web/nicheone/assets/common/fonts/minecraft.woff2') format('woff2');
 }
 
 canvas {
@@ -39,7 +39,7 @@ canvas {
 }
 
 #splash-screen {
-  background-image: url('/assets/games/chao-garden-game/ui/splash.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/splash.png');
   background-color: #78E8B0;
   position: absolute;
   top: -16px;
@@ -77,11 +77,11 @@ canvas {
 }
 
 #chao-game button:hover {
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 canvas {
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 /* Shop */
@@ -105,7 +105,7 @@ canvas {
   height: calc(100% - 4px);
   transition: 0.2s;
   overflow: hidden;
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 #shop-menu.open {
@@ -117,7 +117,7 @@ canvas {
 #shop-menu.open > .shop-button {
   display: flex;
   padding-right: 0;
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 #shop-menu.closed {
@@ -141,7 +141,7 @@ canvas {
   display: flex;
   justify-content: center;
   align-items: center;
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 #shop-trigger > .left {
@@ -169,7 +169,7 @@ canvas {
 .shop-button > div {
   flex: 1;
   padding: 6px 0;
-  background-image: url('/assets/games/chao-garden-game/ui/horizontal-divider.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/horizontal-divider.png');
   background-repeat: repeat-x;
   background-position: bottom;
   text-align: right;
@@ -210,7 +210,7 @@ canvas {
   transition: 0.2s;
   justify-content: space-between;
   overflow: hidden;
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 #stats-menu.open {
@@ -239,7 +239,7 @@ canvas {
   align-items: center;
   border: 2px solid #F0E8B8;
   border-radius: 4px 0 0 4px;
-  cursor: url('/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
+  cursor: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/cursor_pointer.png') 0 36, auto;
 }
 
 #stats-trigger > .left {
@@ -256,7 +256,7 @@ canvas {
   margin-top: -2px;
   height: calc(100% - 2px);
   width: 8px;
-  background-image: url('/assets/games/chao-garden-game/ui/vertical-divider.png');
+  background-image: url('/Lochan-web/nicheone/assets/games/chao-garden-game/ui/vertical-divider.png');
   background-repeat: repeat-y;
 }
 

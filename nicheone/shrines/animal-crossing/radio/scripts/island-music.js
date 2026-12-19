@@ -28,7 +28,7 @@ function changeClockDecor () {
   // Change the clock icon
   const amPmIcon = document.getElementById('am-pm-icon');
   const iconName = isDay ? 'sun' : 'moon';
-  amPmIcon.src = `/assets/shrines/animal-crossing/icons/${iconName}-icon.png`;
+  amPmIcon.src = `/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/${iconName}-icon.png`;
 
   // Change the clock color
   const innerDecorBackground = document.getElementById('inner-decor-background');

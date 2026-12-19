@@ -27,7 +27,7 @@ body {
   overflow-x: hidden;
 
   @media screen and (max-width: 991px) {
-    background-image: url('/assets/shrines/pokemon/maps/friend-areas-map.webp');
+    background-image: url('/Lochan-web/nicheone/assets/shrines/pokemon/maps/friend-areas-map.webp');
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;

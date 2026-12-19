@@ -1,6 +1,6 @@
 # Animal Crossing Pocket Camp
 
-<img alt="Animal Crossing Pocket Camp Cover" class="banner" src="/assets/blog/reviews/games/ac-pocket-camp/cover.webp" />
+<img alt="Animal Crossing Pocket Camp Cover" class="banner" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/cover.webp" />
 
 I used to play this game waaaaay back then while waiting between the previous Animal Crossing (New Leaf) and the new one (New Horizons). It was a nice little game to pass the time and fill the gap between installments. But at some point it just became too grindy and greedy, so I ended up losing interest, even though it was super cute.
 
@@ -10,8 +10,8 @@ So what does it have? Well, mostly decorating and collecting items, but not in t
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Talking to Merengue" title="The conversations aren't very deep" src="/assets/blog/reviews/games/ac-pocket-camp/merengue.webp" width="30%" />
-    <img alt="Apollo wants some fish" title="And the same goes for the requests" src="/assets/blog/reviews/games/ac-pocket-camp/apollo.webp" width="30%" />
+    <img alt="Talking to Merengue" title="The conversations aren't very deep" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/merengue.webp" width="30%" />
+    <img alt="Apollo wants some fish" title="And the same goes for the requests" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/apollo.webp" width="30%" />
   </div>
 </div>
 
@@ -19,9 +19,9 @@ For decorating, you have the campsite, your camper and the cabin. On top of that
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Boots sleeping on a giant jar" title="The interactions between the villagers and the furniture are WAY better though" src="/assets/blog/reviews/games/ac-pocket-camp/camp.jpg" width="60%" />
-    <img alt="Some of the villagers interacting with furniture" title="This is the cabin, which has three floors to decorate. Then there's the camper and the camp" src="/assets/blog/reviews/games/ac-pocket-camp/cabin.jpg" width="60%" />
-    <img alt="So warm and fuzzy" title="And really, the furniture is more detailed. This is a phone game, so it's sad they didn't do more on the Switch game" src="/assets/blog/reviews/games/ac-pocket-camp/camper.webp" width="60%" />
+    <img alt="Boots sleeping on a giant jar" title="The interactions between the villagers and the furniture are WAY better though" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/camp.jpg" width="60%" />
+    <img alt="Some of the villagers interacting with furniture" title="This is the cabin, which has three floors to decorate. Then there's the camper and the camp" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/cabin.jpg" width="60%" />
+    <img alt="So warm and fuzzy" title="And really, the furniture is more detailed. This is a phone game, so it's sad they didn't do more on the Switch game" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/camper.webp" width="60%" />
   </div>
 </div>
 
@@ -29,9 +29,9 @@ The thing I like the most in all of these is the variety. This game has a huge a
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Campers get coffee from Brewster" title="You can place special furniture that includes special characters, such as Brewster here" src="/assets/blog/reviews/games/ac-pocket-camp/brewster.jpg" width="60%" />
-    <img alt="Riding the carousel amenity" title="Amenities are extra fancy furniture that can be used by multiple campers at once" src="/assets/blog/reviews/games/ac-pocket-camp/carousel.jpg" width="60%" />
-    <img alt="I love this dragon, it's on my wishlist" title="I just love this plushie. It's the only reason I put it here" src="/assets/blog/reviews/games/ac-pocket-camp/dragon-plushie.webp" width="60%" />
+    <img alt="Campers get coffee from Brewster" title="You can place special furniture that includes special characters, such as Brewster here" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/brewster.jpg" width="60%" />
+    <img alt="Riding the carousel amenity" title="Amenities are extra fancy furniture that can be used by multiple campers at once" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/carousel.jpg" width="60%" />
+    <img alt="I love this dragon, it's on my wishlist" title="I just love this plushie. It's the only reason I put it here" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/dragon-plushie.webp" width="60%" />
   </div>
 </div>
 
@@ -41,9 +41,9 @@ Most of these minigames were likely designed with the idea to get people to spen
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="Treasure Hunt screenshot" title="Map minigame where throw the dice and move through the map to get drops" src="/assets/blog/reviews/games/ac-pocket-camp/exploring-minigame.webp" width="30%" />
-    <img alt="Home Academy screenshot" title="In this one, you select the items to place, but there are recommendations so it's not hard" src="/assets/blog/reviews/games/ac-pocket-camp/hh-minigame.webp" width="30%" />
-    <img alt="Special Fortune Cookie collection screenshot" title="Fortune cookies give you furniture. These are the ones from a special type of cookie, but there are more" src="/assets/blog/reviews/games/ac-pocket-camp/fortune-cookies.webp" width="30%" />
+    <img alt="Treasure Hunt screenshot" title="Map minigame where throw the dice and move through the map to get drops" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/exploring-minigame.webp" width="30%" />
+    <img alt="Home Academy screenshot" title="In this one, you select the items to place, but there are recommendations so it's not hard" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/hh-minigame.webp" width="30%" />
+    <img alt="Special Fortune Cookie collection screenshot" title="Fortune cookies give you furniture. These are the ones from a special type of cookie, but there are more" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/fortune-cookies.webp" width="30%" />
   </div>
 </div>
 
@@ -51,9 +51,9 @@ Seasonal events also take place, unlocking new items and clothes. Other things s
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="The front of my camper card with Lucky" title="The front of my camper card with Lucky" src="/assets/blog/reviews/games/ac-pocket-camp/camper-card-front.webp" width="30%" />
-    <img alt="Screenshot of a splendid alfonsino I fished" title="Some fish species are different than in the main games" src="/assets/blog/reviews/games/ac-pocket-camp/fishing.webp" width="30%" />
-    <img alt="Screenshot of a windmill butterfly I fished" title="And the same goes for the bugs" src="/assets/blog/reviews/games/ac-pocket-camp/bug-catching.webp" width="30%" />
+    <img alt="The front of my camper card with Lucky" title="The front of my camper card with Lucky" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/camper-card-front.webp" width="30%" />
+    <img alt="Screenshot of a splendid alfonsino I fished" title="Some fish species are different than in the main games" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/fishing.webp" width="30%" />
+    <img alt="Screenshot of a windmill butterfly I fished" title="And the same goes for the bugs" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/bug-catching.webp" width="30%" />
   </div>
 </div>
 
@@ -65,6 +65,6 @@ There are future plans to add more things, but I don't think there are any speci
 
 <div class="images-container">
   <div class="scrollable">
-    <img alt="The QR of my camper card if you want to scan it" title="I wish it was possible to interact!" src="/assets/blog/reviews/games/ac-pocket-camp/camper-card-back.webp" width="70%" />
+    <img alt="The QR of my camper card if you want to scan it" title="I wish it was possible to interact!" src="/Lochan-web/nicheone/assets/blog/reviews/games/ac-pocket-camp/camper-card-back.webp" width="70%" />
   </div>
 </div>

@@ -85,7 +85,7 @@ function renderAlbumCovers () {
     albumCoverImg.loading = 'lazy';
     albumCoverImg.decoding = 'async';
     albumButton.setAttribute('aria-label', albumCoverImg.title);
-    albumCoverImg.src = `/assets/shrines/animal-crossing/album-covers/${name.replace(new RegExp(' ', "g"), '_').replace(new RegExp('"', "g"), '\'')}_NH.webp`;
+    albumCoverImg.src = `/Lochan-web/nicheone/assets/shrines/animal-crossing/album-covers/${name.replace(new RegExp(' ', "g"), '_').replace(new RegExp('"', "g"), '\'')}_NH.webp`;
 
     albumButton.appendChild(albumCoverImg);
     albumListContainer.appendChild(albumButton);

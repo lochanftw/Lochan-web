@@ -27,7 +27,7 @@ var gif = GIFS[20];
 
 function changeGif () {
   const gifPlaying = document.getElementById('gif-playing');
-  gifPlaying.src = `/assets/shrines/animal-crossing/gifs/${gif}.webp`;
+  gifPlaying.src = `/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/${gif}.webp`;
 }
 
 function nextGif () {

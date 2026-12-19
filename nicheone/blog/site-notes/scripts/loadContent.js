@@ -44,7 +44,7 @@ function loadEntries() {
   entryData.forEach((entry) => {
     // The link containing the notepad
     const a = document.createElement('a');
-    a.href = `/blog/site-notes/${entry.path}`;
+    a.href = `/Lochan-web/nicheone/blog/site-notes/${entry.path}`;
     a.title = entry.title;
 
     // Create the notepad

@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+  <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Niche // Game Snapshot Exhibition</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script src="/gallery/scripts/exhibition.js"></script>
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/gallery/game-exhibition.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/gallery/scripts/exhibition.js"></script>
     <style>
       .ex-cat-emblem {
         position: fixed;
@@ -70,9 +70,9 @@
             <h1 id="ex-title" class="ex-title">Game Gallery</h1>
           </div>
           <div class="ex-jump-bar">
-            <a id="ex-prev-game" class="ex-back-btn" href="/gallery">‹ Prev Game</a>
-            <a id="ex-next-game" class="ex-back-btn" href="/gallery">Next Game ›</a>
-            <a class="ex-back-btn" href="/gallery">← All Galleries</a>
+            <a id="ex-prev-game" class="ex-back-btn" href="/Lochan-web/nicheone/gallery">‹ Prev Game</a>
+            <a id="ex-next-game" class="ex-back-btn" href="/Lochan-web/nicheone/gallery">Next Game ›</a>
+            <a class="ex-back-btn" href="/Lochan-web/nicheone/gallery">← All Galleries</a>
           </div>
         </div>
         <p id="ex-note" class="ex-curator-note"></p>
@@ -96,7 +96,7 @@
         initPage();
         const params = new URLSearchParams(window.location.search);
         const slug = params.get('id');
-        const list = await fetch('/assets/gallery/games/mega-catalog.json').then(r => r.json());
+        const list = await fetch('/Lochan-web/nicheone/assets/gallery/games/mega-catalog.json').then(r => r.json());
         const idx = Math.max(0, slug ? list.findIndex(g => g.slug === slug) : 0);
         const game = list[idx] || list[0];
         if (!game) return;
@@ -130,9 +130,9 @@
 
         const prev = list[(idx - 1 + list.length) % list.length];
         const next = list[(idx + 1) % list.length];
-        document.getElementById('ex-prev-game').href = `/gallery/game/?id=${prev.slug}`;
+        document.getElementById('ex-prev-game').href = `/Lochan-web/nicheone/gallery/game/?id=${prev.slug}`;
         document.getElementById('ex-prev-game').title = prev.title;
-        document.getElementById('ex-next-game').href = `/gallery/game/?id=${next.slug}`;
+        document.getElementById('ex-next-game').href = `/Lochan-web/nicheone/gallery/game/?id=${next.slug}`;
         document.getElementById('ex-next-game').title = next.title;
 
         initGameExhibition({ shots: game.shots });

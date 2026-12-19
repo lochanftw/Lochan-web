@@ -1040,7 +1040,7 @@ var AnimalCrossing = (() => {
       } else {
         inventory.push({
           name: interactionData.name,
-          src: `/assets/games/ac-game/items/${interactionData.name}.png`,
+          src: `/Lochan-web/nicheone/assets/games/ac-game/items/${interactionData.name}.png`,
           amount: 1
         });
       }
@@ -1940,49 +1940,49 @@ var AnimalCrossing = (() => {
       window.requestAnimationFrame(gameLoop);
     };
     GAME_SPRITES.bob.onload = onBobReady;
-    GAME_SPRITES.apple.src = "/assets/games/ac-game/items/apple.png";
-    GAME_SPRITES.cherry.src = "/assets/games/ac-game/items/cherry.png";
-    GAME_SPRITES.lemon.src = "/assets/games/ac-game/items/lemon.png";
-    GAME_SPRITES.orange.src = "/assets/games/ac-game/items/orange.png";
-    GAME_SPRITES.peach.src = "/assets/games/ac-game/items/peach.png";
-    GAME_SPRITES.persimmon.src = "/assets/games/ac-game/items/persimmon.png";
-    GAME_SPRITES.picked.src = "/assets/games/ac-game/items/picked.png";
-    GAME_SPRITES.tree.src = "/assets/games/ac-game/trees/tree.png";
-    GAME_SPRITES.house_kiki.src = "/assets/games/ac-game/houses/house_kiki.png";
-    GAME_SPRITES.grass.src = "/assets/games/ac-game/background/grass.png";
-    GAME_SPRITES.white_flowers_1.src = "/assets/games/ac-game/background/white_flowers_1.png";
-    GAME_SPRITES.white_flowers_2.src = "/assets/games/ac-game/background/white_flowers_2.png";
-    GAME_SPRITES.pink_flowers_1.src = "/assets/games/ac-game/background/pink_flowers_1.png";
-    GAME_SPRITES.red_tulips.src = "/assets/games/ac-game/background/red_tulips.png";
-    GAME_SPRITES.white_tulips.src = "/assets/games/ac-game/background/white_tulips.png";
-    GAME_SPRITES.yellow_tulips.src = "/assets/games/ac-game/background/yellow_tulips.png";
-    GAME_SPRITES.red_pansies.src = "/assets/games/ac-game/background/red_pansies.png";
-    GAME_SPRITES.white_pansies.src = "/assets/games/ac-game/background/white_pansies.png";
-    GAME_SPRITES.yellow_pansies.src = "/assets/games/ac-game/background/yellow_pansies.png";
-    GAME_SPRITES.bloom_dandelions.src = "/assets/games/ac-game/background/bloom_dandelions.png";
-    GAME_SPRITES.young_dandelions.src = "/assets/games/ac-game/background/young_dandelions.png";
-    GAME_SPRITES.v_path.src = "/assets/games/ac-game/background/v_path.png";
-    GAME_SPRITES.h_path.src = "/assets/games/ac-game/background/h_path.png";
-    GAME_SPRITES.tr_path.src = "/assets/games/ac-game/background/tr_path.png";
-    GAME_SPRITES.tl_path.src = "/assets/games/ac-game/background/tl_path.png";
-    GAME_SPRITES.br_path.src = "/assets/games/ac-game/background/br_path.png";
-    GAME_SPRITES.bl_path.src = "/assets/games/ac-game/background/bl_path.png";
-    GAME_SPRITES.bob.src = "/assets/games/ac-game/npcs/bob.png";
-    GAME_SPRITES.kiki.src = "/assets/games/ac-game/npcs/kiki.png";
-    GAME_SPRITES.sydney.src = "/assets/games/ac-game/npcs/sydney.png";
-    GAME_SPRITES.lyman.src = "/assets/games/ac-game/npcs/lyman.png";
-    GAME_SPRITES.melba.src = "/assets/games/ac-game/npcs/melba.png";
-    GAME_SPRITES.dotty.src = "/assets/games/ac-game/npcs/dotty.png";
-    GAME_SPRITES.cookie.src = "/assets/games/ac-game/npcs/cookie.png";
-    GAME_SPRITES.mitzi.src = "/assets/games/ac-game/npcs/mitzi.png";
-    GAME_SPRITES.henry.src = "/assets/games/ac-game/npcs/henry.png";
-    GAME_SPRITES.biskit.src = "/assets/games/ac-game/npcs/biskit.png";
-    GAME_SPRITES.marlo.src = "/assets/games/ac-game/npcs/marlo.png";
-    GAME_SPRITES.coco.src = "/assets/games/ac-game/npcs/coco.png";
-    GAME_SPRITES.timmy_phone.src = "/assets/games/ac-game/npcs/bob.png";
-    GAME_SPRITES.blathers_phone.src = "/assets/games/ac-game/npcs/bob.png";
-    GAME_SPRITES.rain_weather.src = "/assets/games/ac-game/weather/rain.png";
-    GAME_SPRITES.inventory_icon.src = "/assets/games/ac-game/icons/inventory_icon.png";
+    GAME_SPRITES.apple.src = "/Lochan-web/nicheone/assets/games/ac-game/items/apple.png";
+    GAME_SPRITES.cherry.src = "/Lochan-web/nicheone/assets/games/ac-game/items/cherry.png";
+    GAME_SPRITES.lemon.src = "/Lochan-web/nicheone/assets/games/ac-game/items/lemon.png";
+    GAME_SPRITES.orange.src = "/Lochan-web/nicheone/assets/games/ac-game/items/orange.png";
+    GAME_SPRITES.peach.src = "/Lochan-web/nicheone/assets/games/ac-game/items/peach.png";
+    GAME_SPRITES.persimmon.src = "/Lochan-web/nicheone/assets/games/ac-game/items/persimmon.png";
+    GAME_SPRITES.picked.src = "/Lochan-web/nicheone/assets/games/ac-game/items/picked.png";
+    GAME_SPRITES.tree.src = "/Lochan-web/nicheone/assets/games/ac-game/trees/tree.png";
+    GAME_SPRITES.house_kiki.src = "/Lochan-web/nicheone/assets/games/ac-game/houses/house_kiki.png";
+    GAME_SPRITES.grass.src = "/Lochan-web/nicheone/assets/games/ac-game/background/grass.png";
+    GAME_SPRITES.white_flowers_1.src = "/Lochan-web/nicheone/assets/games/ac-game/background/white_flowers_1.png";
+    GAME_SPRITES.white_flowers_2.src = "/Lochan-web/nicheone/assets/games/ac-game/background/white_flowers_2.png";
+    GAME_SPRITES.pink_flowers_1.src = "/Lochan-web/nicheone/assets/games/ac-game/background/pink_flowers_1.png";
+    GAME_SPRITES.red_tulips.src = "/Lochan-web/nicheone/assets/games/ac-game/background/red_tulips.png";
+    GAME_SPRITES.white_tulips.src = "/Lochan-web/nicheone/assets/games/ac-game/background/white_tulips.png";
+    GAME_SPRITES.yellow_tulips.src = "/Lochan-web/nicheone/assets/games/ac-game/background/yellow_tulips.png";
+    GAME_SPRITES.red_pansies.src = "/Lochan-web/nicheone/assets/games/ac-game/background/red_pansies.png";
+    GAME_SPRITES.white_pansies.src = "/Lochan-web/nicheone/assets/games/ac-game/background/white_pansies.png";
+    GAME_SPRITES.yellow_pansies.src = "/Lochan-web/nicheone/assets/games/ac-game/background/yellow_pansies.png";
+    GAME_SPRITES.bloom_dandelions.src = "/Lochan-web/nicheone/assets/games/ac-game/background/bloom_dandelions.png";
+    GAME_SPRITES.young_dandelions.src = "/Lochan-web/nicheone/assets/games/ac-game/background/young_dandelions.png";
+    GAME_SPRITES.v_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/v_path.png";
+    GAME_SPRITES.h_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/h_path.png";
+    GAME_SPRITES.tr_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/tr_path.png";
+    GAME_SPRITES.tl_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/tl_path.png";
+    GAME_SPRITES.br_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/br_path.png";
+    GAME_SPRITES.bl_path.src = "/Lochan-web/nicheone/assets/games/ac-game/background/bl_path.png";
+    GAME_SPRITES.bob.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/bob.png";
+    GAME_SPRITES.kiki.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/kiki.png";
+    GAME_SPRITES.sydney.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/sydney.png";
+    GAME_SPRITES.lyman.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/lyman.png";
+    GAME_SPRITES.melba.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/melba.png";
+    GAME_SPRITES.dotty.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/dotty.png";
+    GAME_SPRITES.cookie.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/cookie.png";
+    GAME_SPRITES.mitzi.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/mitzi.png";
+    GAME_SPRITES.henry.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/henry.png";
+    GAME_SPRITES.biskit.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/biskit.png";
+    GAME_SPRITES.marlo.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/marlo.png";
+    GAME_SPRITES.coco.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/coco.png";
+    GAME_SPRITES.timmy_phone.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/bob.png";
+    GAME_SPRITES.blathers_phone.src = "/Lochan-web/nicheone/assets/games/ac-game/npcs/bob.png";
+    GAME_SPRITES.rain_weather.src = "/Lochan-web/nicheone/assets/games/ac-game/weather/rain.png";
+    GAME_SPRITES.inventory_icon.src = "/Lochan-web/nicheone/assets/games/ac-game/icons/inventory_icon.png";
     if (GAME_SPRITES.bob.complete) {
       onBobReady();
     }
@@ -2233,7 +2233,7 @@ var AnimalCrossing = (() => {
     NOOK_SHOP_CATALOG.forEach((entry) => {
       const row = document.createElement("div");
       row.className = "service-row";
-      row.innerHTML = `<div><img src="/assets/games/ac-game/items/${entry.name}.png" width="18" alt="" /><span>${entry.label}</span></div>`;
+      row.innerHTML = `<div><img src="/Lochan-web/nicheone/assets/games/ac-game/items/${entry.name}.png" width="18" alt="" /><span>${entry.label}</span></div>`;
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "service-action-btn";
@@ -2245,7 +2245,7 @@ var AnimalCrossing = (() => {
         const curInv = getInventoryArray();
         const idx = curInv.findIndex((x) => x.name === entry.name);
         if (idx >= 0) curInv[idx].amount += 1;
-        else curInv.push({ name: entry.name, src: `/assets/games/ac-game/items/${entry.name}.png`, amount: 1 });
+        else curInv.push({ name: entry.name, src: `/Lochan-web/nicheone/assets/games/ac-game/items/${entry.name}.png`, amount: 1 });
         saveInventoryArray(curInv);
         saveGame();
         SFX.itemPick.volume = isAudioActive ? 0.6 : 0;
@@ -2277,7 +2277,7 @@ var AnimalCrossing = (() => {
       const owned = inv.find((x) => x.name === specimen)?.amount || 0;
       const row = document.createElement("div");
       row.className = "service-row";
-      row.innerHTML = `<div><img src="/assets/games/ac-game/items/${specimen}.png" width="18" alt="" /><span>${specimen.replace(/_/g, " ")}</span></div>`;
+      row.innerHTML = `<div><img src="/Lochan-web/nicheone/assets/games/ac-game/items/${specimen}.png" width="18" alt="" /><span>${specimen.replace(/_/g, " ")}</span></div>`;
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "service-action-btn";

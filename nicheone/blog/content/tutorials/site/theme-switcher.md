@@ -254,7 +254,7 @@ Now, we'll need to import that `themeFunctions.js` into the `index.html` and use
     <!-- ...your metadata, scripts and other stuff -->
     <link href="/styles.css" rel="stylesheet" type="text/css" media="all">
     <!-- This new line imports the themeFunctions.js that contains our theming code -->
-    <script type="text/javascript" src="/scripts/themeFunctions.js"></script>
+    <script type="text/javascript" src="/Lochan-web/nicheone/scripts/themeFunctions.js"></script>
   </head>
   <body class="red-theme">
     <div class="custom-div">
@@ -284,7 +284,7 @@ And let's say you have another page called "Tutorials" that is located in the pa
     <!-- This new CSS would also need to have a structure similar to styles.css to support the theming -->
     <link href="/tutorials/tutorial-styles.css" rel="stylesheet" type="text/css" media="all">
     <!-- You still need to import the themeFunctions.js file -->
-    <script type="text/javascript" src="/scripts/themeFunctions.js"></script>
+    <script type="text/javascript" src="/Lochan-web/nicheone/scripts/themeFunctions.js"></script>
   </head>
   <body class="red-theme">
     <!-- You can create new classes in your Tutorials CSS file. Just use the body.red-theme or body.blue-theme prefixes for any theme-specific styles -->

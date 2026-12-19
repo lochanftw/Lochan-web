@@ -137,7 +137,7 @@ function onDecorationChange (event) {
   decorationPreview.title = `${name} preview`;
   decorationPreview.style.width = `${width * TILE_SIZE}px`;
   decorationPreview.style.height = `${height * TILE_SIZE}px`;
-  decorationPreview.style.backgroundImage = `url(/assets/shrines/pokemon/team-base/secret_base_decorations.png)`;
+  decorationPreview.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/team-base/secret_base_decorations.png)`;
   decorationPreview.style.backgroundPositionY = `${-(y * TILE_SIZE)}px`;
   decorationPreview.style.backgroundPositionX = `${-(x * TILE_SIZE)}px`;
 
@@ -330,7 +330,7 @@ function renderTeamBaseLayout () {
   const layoutHeight = layout.length;
 
   const sprites = new Image();
-  sprites.src = '/assets/shrines/pokemon/team-base/secret_base_tiles.png';
+  sprites.src = '/Lochan-web/nicheone/assets/shrines/pokemon/team-base/secret_base_tiles.png';
 
   sprites.onload = () => {
     // Resize the canvas to match the layout's size
@@ -395,7 +395,7 @@ function addDecoration (decorationId, decorationKey) {
   decorationSprite.title = `${name}`;
   decorationSprite.style.width = `${width * TILE_SIZE}px`;
   decorationSprite.style.height = `${height * TILE_SIZE}px`;
-  decorationSprite.style.backgroundImage = `url(/assets/shrines/pokemon/team-base/secret_base_decorations.png)`;
+  decorationSprite.style.backgroundImage = `url(/Lochan-web/nicheone/assets/shrines/pokemon/team-base/secret_base_decorations.png)`;
   decorationSprite.style.backgroundPositionY = `${-(y * TILE_SIZE)}px`;
   decorationSprite.style.backgroundPositionX = `${-(x * TILE_SIZE)}px`;
 

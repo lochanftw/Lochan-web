@@ -1,42 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+  <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Niche - Dragon Ball Z Shrine</title>
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/shrines/dragon-ball-z.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
-    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script src="/shrines/scripts/showcase.js"></script>
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/dragon-ball-z.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/scripts/showcase.js"></script>
   </head>
   <body class="shrine-universe dbz-page has-medallion-hub">
     <section class="medallion-hub" aria-label="Dragon Ball Z Shrine">
       <h1>Dragon Ball Z Shrine</h1>
       <div class="medallion-list">
         <a class="medallion-card" href="#tab-scouter" data-open-tab="scouter">
-          <img src="/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Scouter Power Lab" />
+          <img src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Scouter Power Lab" />
           <span class="medallion-name">Scouter Lab</span>
         </a>
         <a class="medallion-card" href="#tab-radar" data-open-tab="radar">
-          <img src="/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="Dragon Radar" />
+          <img src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="Dragon Radar" />
           <span class="medallion-name">Dragon Radar</span>
         </a>
         <a class="medallion-card" href="#tab-roster" data-open-tab="roster">
-          <img src="/assets/shrines/dragon-ball-z/goku-ssj-render.png" alt="Z-Fighters Archive" />
+          <img src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/goku-ssj-render.png" alt="Z-Fighters Archive" />
           <span class="medallion-name">Z-Fighters</span>
         </a>
       </div>
-      <a class="medallion-back-link" href="/shrines">← All Shrines</a>
+      <a class="medallion-back-link" href="/Lochan-web/nicheone/shrines">← All Shrines</a>
     </section>
 
     <main id="shrine-wrap">
       <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Dragon Ball Z Shrine</button>
       <header class="shrine-topbar">
         <div class="shrine-brand">
-          <img class="shrine-logo-img" src="/assets/shrines/dragon-ball-z/dbz-logo.png" alt="Dragon Ball Z" />
+          <img class="shrine-logo-img" src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/dbz-logo.png" alt="Dragon Ball Z" />
           <div class="shrine-title-group">
             <span class="shrine-eyebrow">SHRINE 06 // CAPSULE CORP SCOUTER</span>
             <h1>Dragon Ball Z</h1>
@@ -52,7 +52,7 @@
         <button type="button" class="shrine-tab-btn active" data-tab="scouter">Scouter Power Lab</button>
         <button type="button" class="shrine-tab-btn" data-tab="radar">Dragon Radar (7★)</button>
         <button type="button" class="shrine-tab-btn" data-tab="roster">Z-Fighters Archive</button>
-        <a class="shrine-tab-btn" href="/shrines">← All Shrines</a>
+        <a class="shrine-tab-btn" href="/Lochan-web/nicheone/shrines">← All Shrines</a>
       </nav>
 
       <!-- Tab 1: Scouter & Dynamic Goku Aura Stage -->
@@ -61,7 +61,7 @@
           <div class="dbz-core shrine-split" style="align-items:center;">
             <div id="dbz-stage" class="dbz-fighter-stage">
               <div class="dbz-ki-aura"></div>
-              <img id="dbz-hero-img" src="/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Son Goku" />
+              <img id="dbz-hero-img" src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/goku-base-render.png" alt="Son Goku" />
             </div>
 
             <div style="display:flex;flex-direction:column;gap:14px;">
@@ -129,17 +129,17 @@
       };
 
       const DBZ_ROSTER = [
-        { name: 'Son Goku', role: 'Kamehameha', src: '/assets/shrines/dragon-ball-z/gokuu-son.png' },
-        { name: 'Vegeta', role: 'Final Flash', src: '/assets/shrines/dragon-ball-z/vegeta.png' },
-        { name: 'Future Trunks', role: 'Burning Attack', src: '/assets/shrines/dragon-ball-z/trunks.png' },
-        { name: 'Son Gohan', role: 'Father-Son Kamehameha', src: '/assets/shrines/dragon-ball-z/gohan-son.png' },
-        { name: 'Piccolo', role: 'Special Beam Cannon', src: '/assets/shrines/dragon-ball-z/piccolo.jpg' },
-        { name: 'Bulma', role: 'Capsule Inventor', src: '/assets/shrines/dragon-ball-z/bulma.jpg' },
-        { name: 'Frieza', role: 'Death Ball', src: '/assets/shrines/dragon-ball-z/freeza.png' },
-        { name: 'Android 18', role: 'Infinite Energy', src: '/assets/shrines/dragon-ball-z/jinzouningen-18-gou.png' },
-        { name: 'Cell', role: 'Solar Kamehameha', src: '/assets/shrines/dragon-ball-z/cell.jpg' },
-        { name: 'Krillin', role: 'Destructo Disc', src: '/assets/shrines/dragon-ball-z/kuririn.jpg' },
-        { name: 'Master Roshi', role: 'Turtle Hermit', src: '/assets/shrines/dragon-ball-z/muten-roushi.jpg' },
+        { name: 'Son Goku', role: 'Kamehameha', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/gokuu-son.png' },
+        { name: 'Vegeta', role: 'Final Flash', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/vegeta.png' },
+        { name: 'Future Trunks', role: 'Burning Attack', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/trunks.png' },
+        { name: 'Son Gohan', role: 'Father-Son Kamehameha', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/gohan-son.png' },
+        { name: 'Piccolo', role: 'Special Beam Cannon', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/piccolo.jpg' },
+        { name: 'Bulma', role: 'Capsule Inventor', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/bulma.jpg' },
+        { name: 'Frieza', role: 'Death Ball', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/freeza.png' },
+        { name: 'Android 18', role: 'Infinite Energy', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/jinzouningen-18-gou.png' },
+        { name: 'Cell', role: 'Solar Kamehameha', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/cell.jpg' },
+        { name: 'Krillin', role: 'Destructo Disc', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/kuririn.jpg' },
+        { name: 'Master Roshi', role: 'Turtle Hermit', src: '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/muten-roushi.jpg' },
       ];
 
       let kiPct = 15;
@@ -160,7 +160,7 @@
         const stage = document.getElementById('dbz-stage');
         const heroImg = document.getElementById('dbz-hero-img');
         stage.classList.toggle('is-ssj', f.ssj);
-        heroImg.src = f.ssj ? '/assets/shrines/dragon-ball-z/goku-ssj-render.png' : '/assets/shrines/dragon-ball-z/goku-base-render.png';
+        heroImg.src = f.ssj ? '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/goku-ssj-render.png' : '/Lochan-web/nicheone/assets/shrines/dragon-ball-z/goku-base-render.png';
       }
 
       let foundBalls = [];
@@ -175,7 +175,7 @@
           btn.type = 'button';
           btn.className = `dbz-tile roster-card${has ? ' selected' : ''}`;
           btn.innerHTML = `
-            <img src="/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="${star}-Star Ball" style="width:42px;height:42px;opacity:${has ? 1 : 0.45};" />
+            <img src="/Lochan-web/nicheone/assets/shrines/dragon-ball-z/4_Star_Dragon_Ball_Edit.png" alt="${star}-Star Ball" style="width:42px;height:42px;opacity:${has ? 1 : 0.45};" />
             <p class="roster-name">${star}-Star Ball</p>
             <span class="shrine-pill">${has ? 'Collected ★' : 'Radar Ping'}</span>
           `;
