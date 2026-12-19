@@ -430,4 +430,6 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js';
   window.addEventListener("resize", fitArena);
   fitArena();
   chooseMatch();
+  startButton.textContent = "Fight";
+  startButton.disabled = false;
 })();
