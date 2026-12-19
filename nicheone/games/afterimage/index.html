@@ -9,7 +9,8 @@
   <link rel="stylesheet" href="game.css">
   <link rel="stylesheet" href="/stylesheets/cursor.css">
   <script defer src="/scripts/common.js"></script>
-  <script type="module" src="game.js"></script>
+  <link rel="modulepreload" href="/scripts/game-canvas.js">
+  <script type="module" src="game.js?v=ready"></script>
 </head>
 <body>
   <main class="arcade">
@@ -37,7 +38,7 @@
         <canvas id="arena" width="960" height="440" tabindex="0" aria-label="Afterimage fighting arena" aria-describedby="instructions">Your browser needs Canvas to play.</canvas>
         <div class="overlay" id="overlay">
           <p id="match-message" role="status">Choose your fighter</p>
-          <button id="start" type="button">Fight</button>
+          <button id="start" type="button" disabled>Loading…</button>
         </div>
       </div>
       <div class="command-bar">
