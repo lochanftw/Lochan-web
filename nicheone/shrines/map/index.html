@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head lang="en">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore seven interactive shrines and their field guides.">
+    <meta name="keywords" content="shrines, animal crossing, digimon, pokemon, mario kart, shadow fighter, dragon ball z, marvel" />
+    <title>Niche // World Map</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <link rel="modulepreload" href="/shrines/scripts/atlas.js?v=touch-2">
+    <link rel="modulepreload" href="/shrines/scripts/worlds.js">
+    <link rel="modulepreload" href="/shrines/scripts/arcade.js?v=touch-2">
+    <script src="/scripts/common.js"></script>
+    <link rel="stylesheet" href="/stylesheets/shrines/atlas.css?v=touch-2">
+    <link rel="preload" as="image" href="/assets/shrines/atlas/galaxy.webp">
+    <script>
+      if (!location.hash || location.hash === "#map") {
+        document.documentElement.classList.add('atlas-boot');
+        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      }
+    </script>
+    <script defer src="/Home/assets/vendor/gsap.min.js"></script>
+    <script type="module" src="/shrines/scripts/atlas.js?v=touch-2"></script>
+  </head>
+  <body data-atlas="galaxy">
+    <noscript><a href="/shrines/">Back to shrines</a></noscript>
+    <script>initNav()</script>
+  </body>
+</html>

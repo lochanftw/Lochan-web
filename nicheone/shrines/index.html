@@ -7,55 +7,44 @@
     <meta name="keywords" content="shrines, animal crossing, digimon, pokemon, mario kart, shadow fighter, dragon ball z, marvel" />
     <title>Niche // Shrines</title>
     <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/shrines/shrines.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/shrines/shrines.css?v=pictures" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <link rel="modulepreload" href="/shrines/scripts/atlas.js">
-    <link rel="modulepreload" href="/shrines/scripts/worlds.js">
-    <link rel="modulepreload" href="/shrines/scripts/arcade.js">
     <script src="/scripts/common.js"></script>
-    <link rel="stylesheet" href="/stylesheets/shrines/atlas.css">
-    <link rel="preload" as="image" href="/assets/shrines/atlas/galaxy.webp">
-    <script>
-      if (!location.hash || location.hash === "#map") {
-        document.documentElement.classList.add('atlas-boot');
-        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
-      }
-    </script>
-    <script defer src="/Home/assets/vendor/gsap.min.js"></script>
-    <script type="module" src="/shrines/scripts/atlas.js"></script>
   </head>
-  <body data-atlas="galaxy">
+  <body>
     <h1>Shrines</h1>
-    <div id="shrines-list">
+    <main id="shrines-list" aria-label="Choose a shrine">
       <div class="shrines-row">
-        <a id="animal-crossing" class="shrine-logo-link" href="/shrines/animal-crossing">
-          <img loading="lazy" alt="Link to my Animal Crossing shrine." width="260" src="/assets/shrines/ac_shrine_button.webp" />
+        <a id="animal-crossing" class="shrine-logo-link" href="/shrines/animal-crossing/">
+          <img alt="Animal Crossing" width="700" height="700" src="/assets/shrines/ac_shrine_button.webp" />
         </a>
-        <a id="virtual-pets" class="shrine-logo-link" href="/shrines/virtual-pets/digimon">
-          <img loading="lazy" alt="Link to my Digimon shrine." width="260" src="/assets/shrines/digimon_shrine_button.png" decoding="async" />
+        <a id="virtual-pets" class="shrine-logo-link" href="/shrines/virtual-pets/digimon/">
+          <img alt="Digimon" width="640" height="440" src="/assets/shrines/digimon_shrine_button.png" decoding="async" />
         </a>
-        <a id="monster-catching" class="shrine-logo-link" href="/shrines/monster-catching/pokemon">
-          <img loading="lazy" alt="Link to my Pokémon shrine." width="260" src="/assets/shrines/pokemon_shrine_button.webp" />
+        <a id="monster-catching" class="shrine-logo-link" href="/shrines/monster-catching/pokemon/">
+          <img alt="Pokémon" width="924" height="550" src="/assets/shrines/pokemon_shrine_button.webp" />
         </a>
       </div>
 
       <div class="shrines-row">
-        <a id="mario-kart" class="shrine-logo-link" href="/shrines/mario-kart">
-          <img loading="lazy" alt="Link to my Mario Kart shrine." width="260" src="/assets/shrines/mario_kart_shrine_button.png" decoding="async" />
+        <a id="mario-kart" class="shrine-logo-link" href="/shrines/mario-kart/">
+          <img alt="Mario Kart" width="640" height="440" src="/assets/shrines/mario_kart_shrine_button.png" decoding="async" />
         </a>
-        <a id="shadow-fighter" class="shrine-logo-link" href="/shrines/shadow-fighter">
-          <img loading="lazy" alt="Link to my Shadow Fighter shrine." width="260" src="/assets/shrines/shadow_fighter_shrine_button.png" decoding="async" />
+        <a id="shadow-fighter" class="shrine-logo-link" href="/shrines/shadow-fighter/">
+          <img alt="Shadow Fight" width="640" height="440" src="/assets/shrines/shadow_fighter_shrine_button.png" decoding="async" />
         </a>
-        <a id="dragon-ball-z" class="shrine-logo-link" href="/shrines/dragon-ball-z">
-          <img loading="lazy" alt="Link to my Dragon Ball Z shrine." width="260" src="/assets/shrines/dbz_shrine_button.png" decoding="async" />
+        <a id="dragon-ball-z" class="shrine-logo-link" href="/shrines/dragon-ball-z/">
+          <img alt="Dragon Ball Z" width="640" height="440" src="/assets/shrines/dbz_shrine_button.png" decoding="async" />
         </a>
-        <a id="marvel" class="shrine-logo-link" href="/shrines/marvel">
-          <img loading="lazy" alt="Link to my Marvel shrine." width="260" src="/assets/shrines/marvel_shrine_button.png" decoding="async" />
+        <a id="marvel" class="shrine-logo-link" href="/shrines/marvel/">
+          <img alt="Avengers" width="640" height="440" src="/assets/shrines/marvel_shrine_button.png" decoding="async" />
         </a>
       </div>
-    </div>
+    </main>
+    <nav class="shrine-tools" aria-label="Shrine navigation">
+      <a href="/nicheone/">← Niche</a>
+      <a href="/shrines/map/">World map ↗</a>
+    </nav>
+    <script>initPage()</script>
   </body>
-  <script>
-    initNav();
-  </script>
 </html>

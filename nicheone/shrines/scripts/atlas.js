@@ -1,5 +1,5 @@
 import { worlds } from './worlds.js'
-import { makeArcade } from './arcade.js'
+import { makeArcade } from './arcade.js?v=touch-2'
 
 const id = document.body.dataset.atlas
 const hub = id === 'galaxy'
@@ -26,7 +26,7 @@ panel.innerHTML = `
   <header class="at-heading">
     <div><div class="at-type">${hub ? 'Niche / Game collection' : 'Shrine ' + number(keys.indexOf(id)+1) + ' / ' + world.region}</div>
     <h1>${world?.title || 'Shrines'}</h1></div>
-    <a class="at-back" href="${hub ? '/nicheone/' : root}">← ${hub ? 'Niche' : 'All shrines'}</a>
+    <a class="at-back" href="${root}">← All shrines</a>
   </header>
   <div class="at-case">
     <div class="at-left">
@@ -198,5 +198,7 @@ document.querySelector('#hub-return-btn')?.addEventListener('click',syncView)
 if (!panel.hidden && !reduced.matches && window.gsap) {
   gsap.fromTo(pins.map(pin=>pin.firstChild), {scale:0.72,y:-9}, {scale:1,y:0,stagger:0.07,duration:0.4,ease:'back.out(2)',clearProps:'transform'})
   const route = find('polyline')
-  if (route) gsap.from(route, {strokeDashoffset:60,duration:1.4,ease:'power2.out'})
+  if (route && !matchMedia('(pointer: coarse)').matches) {
+    gsap.from(route, {strokeDashoffset:60,duration:1.4,ease:'power2.out'})
+  }
 }

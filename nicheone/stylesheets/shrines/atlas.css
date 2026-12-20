@@ -184,10 +184,13 @@ body:has(.at-game[open],.at-book[open]) {overflow:hidden}
 .at-gauge {background:#333f68;height:40px;width:90%;position:relative}
 .at-gauge i,.at-gauge b {position:absolute;translate:-50% 0}
 .at-gauge i {left:50%;background:#ffb846;inset-block:0;width:28%}
-.at-gauge b {inset-block:-9px;background:white;box-shadow:0 0 0 3px #111c39;width:7px}
+.at-gauge b {inset-block:-9px;left:0;translate:none;width:100%;pointer-events:none}
+.at-gauge b::before {content:"";position:absolute;inset:0 auto 0 -3.5px;background:white;box-shadow:0 0 0 3px #111c39;width:7px}
 .at-road {position:absolute;inset:0 13%;background:linear-gradient(90deg,transparent 32%,#bbcafa 32% 33%,transparent 33% 66%,#bbcafa 66% 67%,transparent 67%),#303852;border-inline:6px solid #fb5858;overflow:hidden}
 .at-road i,.at-road b {position:absolute;left:50%;translate:-50% 0}
-.at-road i {width:16%;height:22%;bottom:3%;border:3px solid white;background:linear-gradient(#61b9ff 25%,#163762 25% 46%,#48a6ff 46% 78%,#195099 78%);box-shadow:4px 0 #11142b,-4px 0 #11142b;border-radius:6px;transition:left 80ms ease-out}
+.at-road i {width:100%;height:22%;bottom:3%;left:0;translate:none;transition:transform 80ms ease-out}
+.at-road i::before {content:"";position:absolute;inset:0 42%;border:3px solid white;background:linear-gradient(#61b9ff 25%,#163762 25% 46%,#48a6ff 46% 78%,#195099 78%);box-shadow:4px 0 #11142b,-4px 0 #11142b;border-radius:6px}
+.at-game[open] :is(.at-road b,.at-road i,.at-time,.at-gauge b) {will-change:transform}
 .at-road b {height:15%;width:29%;top:-5%;background:repeating-linear-gradient(135deg,#11142b 0 8px,#ffcc53 8px 16px);border:2px solid white}
 .at-water {position:absolute;inset:0;overflow:hidden;background:linear-gradient(#06132a54 48%,#50f2de 48% 50%,#215aa5de 50%,#16366e 100%),var(--game-art) left 80% / 140% auto}
 .at-water.bite::before {content:"";position:absolute;top:50%;left:50%;width:85px;height:14px;border:3px solid white;border-radius:50%;translate:-50% -50%;animation:at-splash .5s ease-out 2}
@@ -203,15 +206,30 @@ body:has(.at-game[open],.at-book[open]) {overflow:hidden}
 }
 @media (max-height:520px) and (min-width:560px) {
   .at-game.in-round p {display:block}
-  .at-game[open] {width:min(95vw,760px);display:grid;grid-template-columns:1fr 1.25fr;column-gap:14px;padding:10px}
+  .at-game[open] {width:min(95vw,760px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:14px;padding:10px}
   .at-game .at-screen {grid-column:2;grid-row:1/5;align-self:center}
+  .at-game .at-screen:has(.at-grid) {grid-row:1/6}
+  .at-game .at-scene {min-height:clamp(88px,40svh,158px)}
+  .at-game .at-game-head b {font-size:clamp(13px,2vw,16px)}
   .at-game .at-keys {grid-column:2;grid-row:5;align-self:center}
   .at-game .at-footer {grid-column:1;grid-row:5;align-self:center}
   .at-game h2 {font-size:20px}
   .at-game p {font-size:14px;margin-bottom:5px}
   .at-game .at-keys,.at-game .at-footer {margin-top:6px}
-  [data-atlas=kanto] .at-game.in-round p {display:none}
-  [data-atlas=kanto] .at-game.in-round .at-scene {min-height:57px;font-size:16px}
-  [data-atlas=kanto] .at-keys {gap:3px}
+  [data-atlas=kanto] .at-game.in-round .at-scene {font-size:16px}
+  [data-atlas=kanto] .at-keys {flex-direction:row;gap:6px}
+  [data-atlas=kanto] .at-keys button:not(.primary) {flex:1;min-height:52px;font-size:14px;line-height:1.1;padding:4px;overflow-wrap:anywhere}
   .at-game .at-status {font-size:10px}
+}
+/* Keep the play area and controls visible when Android's browser bars are expanded. */
+@media (max-height:310px) and (min-width:560px) {
+  .at-game[open] {padding:7px 10px;column-gap:10px}
+  .at-game .at-screen {padding:6px}
+  .at-message {font-size:13px;padding:5px 0 2px}
+  .at-game .at-score {font-size:20px}
+  .at-game .at-status {margin-block:3px}
+  .at-game button.primary {min-height:46px}
+  .at-game.in-round p {display:none}
+  .at-game p {font-size:13px}
+  [data-atlas=dojo] .at-scene strong {font-size:64px}
 }

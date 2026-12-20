@@ -95,7 +95,7 @@ export function makeArcade (panel, id, world, read, save) {
     if (hit) score++
     else misses++
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      message.animate([{transform:'translateY(5px)',color:hit?'#84ffd8':'#ff9782'}, {transform:'none',color:'#fff'}], {duration:320})
+      message.animate([{transform:'translateY(5px)',opacity:0.68}, {transform:'none',opacity:1}], {duration:200})
     }
     scoreboard()
     if (misses===3 || score===goal) {
@@ -189,11 +189,11 @@ export function makeArcade (panel, id, world, read, save) {
     message.textContent = 'Change lanes!'
     controls(['←','→'],i=>{
       lane=Math.max(0,Math.min(2,lane+(i?1:-1)))
-      racer.style.left=(lane+.5)*100/3+'%'
+      racer.style.transform='translateX('+((lane-1)*100/3)+'%)'
     })
     run(time=>{
       const t = (time-startTime)/(1550-score*55)
-      block.style.transform='translateY('+t*540+'%)'
+      block.style.transform='translateY('+Math.min(1,t)*540+'%)'
       if (t<1) return
       const safe = lane!==barrier
       if (result(safe,12)) return
@@ -201,6 +201,7 @@ export function makeArcade (panel, id, world, read, save) {
       startTime = time
       barrier = random(2) ? lane : random(3)
       block.style.left=(barrier+.5)*100/3+'%'
+      block.style.transform='translateY(0)'
     })
   }
   function guard () {
@@ -239,7 +240,8 @@ export function makeArcade (panel, id, world, read, save) {
     })
     run(time=>{
       pos=100-Math.abs(100-time/12%200)
-      spark.style.left=pos+'%'
+      // A track-wide layer keeps movement independent of layout and device rotation.
+      spark.style.transform='translateX('+pos+'%)'
     })
   }
   function grid () {
