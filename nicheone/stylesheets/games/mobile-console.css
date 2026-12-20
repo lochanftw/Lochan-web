@@ -81,10 +81,15 @@
   body.games-hub #switch-screen,
   #switch-menu { width: 100%; height: auto; }
   body.games-hub #switch-screen { zoom: 1; }
+  .games-hub #switch > #pikmin-title { transform: none; display: inline-flex; padding-inline: 12px; }
+  @media (max-width: 370px) {
+    .games-hub #pikmin-title::before { display: none; }
+  }
   #switch-games, #switch-games > div { width: 100%; max-width: none; height: auto; }
   #switch-games > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; padding: 12px; overflow: visible; }
   #switch-games > .fade-out { display: none; }
   #switch-games .game { display: grid; justify-items: center; align-content: space-between; gap: 6px; padding: 7px 3px; }
+  #switch-games .game:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; }
   #switch-games .game > div, #switch-navigation a > p { opacity: 1; transform: none; }
   #switch-games .game p { max-width: none; white-space: normal; }
   #switch-games .game > img { width: min(70px, 100%); height: auto; float: none; }

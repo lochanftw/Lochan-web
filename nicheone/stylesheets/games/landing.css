@@ -210,6 +210,17 @@ a.game:hover > div, button.game:hover > div {
   transform: translate3d(0, 0, 0);
 }
 
+/* Keep all five cartridges accessible without scrolling the desktop console. */
+@media (min-width:901px) and (min-height:621px) and (pointer:fine) {
+  #switch-games > .fade-out { display:none; }
+  #switch-games > div { display:grid; grid-template-columns:repeat(5,78px); gap:10px; padding:4px 9px; }
+  #switch-games .game { display:grid; justify-items:center; position:relative; }
+  #switch-games .game > img { width:76px; height:76px; object-fit:contain; }
+  #switch-games .game > div { position:absolute; bottom:100%; gap:2px; white-space:nowrap; }
+  #switch-games .game > div > p { max-width:none; font-size:10px; }
+  #switch-games .game:focus-visible > div { opacity:1; transform:none; }
+}
+
 /* Switch navigation */
 
 #switch-navigation {
