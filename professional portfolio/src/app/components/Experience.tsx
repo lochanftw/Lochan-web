@@ -49,6 +49,19 @@ const experiences = [
     skills: ["Manufacturing", "Quality Control", "Industrial Operations"],
   },
   {
+    role: "Data Analytics Intern",
+    company: "Edunet Foundation",
+    program: "AICTE–VOIS for Tech University Engagement Program",
+    color: "#D42B2B",
+    shape: "circle",
+    bullets: [
+      "Completed the program’s Data Analytics internship and delivered a data analytics project and a case study.",
+      "Practiced analyzing and interpreting data to work through analytical problems.",
+      "Used structured training to strengthen analytical thinking and build a foundation in industry-oriented analytics and data-driven decision-making.",
+    ],
+    skills: ["Data Analysis", "Data Interpretation", "Analytical Problem-Solving"],
+  },
+  {
     role: "Winter Intern",
     company: "CVRDE, Avadi",
     location: "Avadi, Chennai, Tamil Nadu",
@@ -164,13 +177,13 @@ function ExperienceCard({ exp, index }: { exp: (typeof experiences)[0]; index: n
                     letterSpacing: "0.15em",
                   }}
                 >
-                  {exp.location}
+                  {exp.program ?? exp.location}
                 </p>
               </div>
             </div>
 
             {/* Right: Duration */}
-            <div className="flex flex-col items-start md:items-end gap-2">
+            {exp.duration && exp.period && <div className="flex flex-col items-start md:items-end gap-2">
               <div
                 className="px-4 py-2"
                 style={{ backgroundColor: exp.color, color: exp.color === "#F0C225" ? "#111111" : "#FFFFFF" }}
@@ -198,7 +211,7 @@ function ExperienceCard({ exp, index }: { exp: (typeof experiences)[0]; index: n
               >
                 {exp.period}
               </span>
-            </div>
+            </div>}
           </div>
 
           <div className="my-6 h-[1px]" style={{ backgroundColor: "#E8E8E0" }} />

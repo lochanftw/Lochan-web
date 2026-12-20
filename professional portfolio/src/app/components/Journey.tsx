@@ -113,6 +113,14 @@ const milestones = [
     tags: ["SRM University", "Research & Innovation", "Engineering & Tech", "Zonal Level"],
   },
   {
+    title: "Data Analytics Internship",
+    subtitle: "Edunet Foundation · AICTE–VOIS for Tech University Engagement Program",
+    description: "Completed a data analytics project and a case study as part of the internship. The program gave me hands-on practice analyzing data, interpreting findings, and using evidence to support decisions.",
+    color: "#F0C225",
+    shape: "circle",
+    tags: ["Data Analytics", "Data Interpretation", "Case Study"],
+  },
+  {
     year: "2026–27",
     title: "Winter Internship",
     subtitle: "CVRDE, Avadi · Dec 2026 – Feb 2027 (Week 1)",
@@ -124,7 +132,7 @@ const milestones = [
 ];
 
 type Milestone = {
-  year: string;
+  year?: string;
   title: string;
   subtitle: string;
   description: string;
@@ -162,6 +170,7 @@ function ShapeMarker({ color, shape }: { color: string; shape: string }) {
 }
 
 function YearLabel({ item }: { item: Milestone }) {
+  if (!item.year) return null;
   return (
     <div>
       <span
@@ -207,7 +216,7 @@ function ContentCard({ item, rightAlign }: { item: Milestone; rightAlign?: boole
       />
 
       <div className={rightAlign ? "text-right" : "text-left"}>
-        <span
+        {item.year && <span
           className="tabular-nums"
           style={{
             fontFamily: "var(--font-mono)",
@@ -220,7 +229,7 @@ function ContentCard({ item, rightAlign }: { item: Milestone; rightAlign?: boole
           }}
         >
           {item.year}
-        </span>
+        </span>}
 
         <h3
           style={{
@@ -515,7 +524,7 @@ export function Journey() {
                   border: "1px solid rgba(255,255,255,0.08)",
                 }}
               >
-                <span
+                {item.year && <span
                   className="tabular-nums"
                   style={{
                     fontFamily: "var(--font-mono)",
@@ -526,7 +535,7 @@ export function Journey() {
                   }}
                 >
                   {item.year}
-                </span>
+                </span>}
                 <h3
                   style={{
                     fontFamily: "var(--font-display)",

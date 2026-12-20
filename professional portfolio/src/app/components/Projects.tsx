@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ScrollWatermark } from "./ScrollWatermark";
 
-type ProjectCategory = "All" | "AI & Edge" | "IoT & Hardware" | "Embedded";
+type ProjectCategory = "All" | "AI & Edge" | "IoT & Hardware" | "Data Analytics" | "Embedded";
 
 type ProjectItem = {
   num: string;
@@ -17,7 +17,7 @@ type ProjectItem = {
   highlights: string[];
 };
 
-const categories: ProjectCategory[] = ["All", "AI & Edge", "IoT & Hardware", "Embedded"];
+const categories: ProjectCategory[] = ["All", "AI & Edge", "IoT & Hardware", "Data Analytics", "Embedded"];
 
 const projects: ProjectItem[] = [
   {
@@ -138,6 +138,20 @@ const projects: ProjectItem[] = [
   },
   {
     num: "08",
+    title: "Data Analytics Project & Case Study",
+    subtitle: "Edunet Foundation · AICTE–VOIS for Tech University Engagement Program",
+    category: "Data Analytics",
+    description:
+      "Completed a data analytics project and a case study during my Edunet Foundation internship. I applied data analysis and interpretation to practice solving problems and supporting decisions with evidence.",
+    tech: ["Data Analysis", "Data Interpretation", "Case Study"],
+    color: "#D42B2B",
+    highlights: [
+      "Completed a hands-on data analytics project during the internship",
+      "Completed a case study applying the program’s analytical problem-solving techniques",
+    ],
+  },
+  {
+    num: "09",
     title: "LAUNCHXL-F28379D DSP Project",
     subtitle: "CVRDE Avadi · Embedded DSP · Real-Time Control",
     category: "Embedded",

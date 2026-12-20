@@ -17,6 +17,7 @@ const paragraphs = [
   "My journey into technology began with curiosity about how software and hardware work together to solve real-world problems.",
   "I started with Python, C programming, Arduino, and electronics fundamentals — building my first major project: a Smart Parking System integrating RFID, IoT, cloud infrastructure, and real-time dashboards.",
   "As my interest grew, I expanded into Data Analytics, Machine Learning, Embedded Systems, and AI-powered applications. Through internships at Beau Roi Technologies, Infosys Springboard, and Hyundai Motor India, I gained practical exposure to data-driven decision-making and industrial engineering.",
+  "I completed the AICTE–VOIS for Tech University Engagement Program internship in Data Analytics at Edunet Foundation. I put the training into practice through a data analytics project and a case study, building experience in interpreting data and using findings to inform decisions.",
   "In 2026, I completed a 2-day research visit to NIT Puducherry for AquaDot, represented SRM University at Zonal Level Anveshan 2026 (Osmania University, Hyderabad) under the Engineering and Technology track, and built assistive and sustainability platforms like KINEX and BlueGround. I also completed a 2-month winter internship at CVRDE, Avadi (Dec 2026 – Feb 2027), working hands-on with the TMS320F28379D DSP and LAUNCHXL-F28379D Development Board.",
   "Today, my goal is to become a technology professional creating impactful products at the intersection of IoT, Edge AI, and Embedded Engineering.",
 ];
