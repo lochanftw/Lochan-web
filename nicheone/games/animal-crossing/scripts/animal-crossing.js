@@ -1916,10 +1916,7 @@ var AnimalCrossing = (() => {
   var renderDistanceX = 0;
   var renderDistanceY = 0;
   var loadGameElements = () => {
-    let initialized = false;
-    const onBobReady = () => {
-      if (initialized) return;
-      initialized = true;
+    const drawScene = () => {
       imagesMapParser();
       backgroundMapParser();
       npcsMapParser(true);
@@ -1937,9 +1934,8 @@ var AnimalCrossing = (() => {
       renderDistanceY = 5 * tileSize.height;
       mapWidth = (RAW_BACKGROUND_MAP[0].length - 1) * tileSize.width - (RAW_NPCS_MAP[playerIndex].xReal + renderDistanceX);
       mapHeight = (RAW_BACKGROUND_MAP.length - 1) * tileSize.height - (RAW_NPCS_MAP[playerIndex].yReal + renderDistanceY);
-      window.requestAnimationFrame(gameLoop);
+      drawGameElements();
     };
-    GAME_SPRITES.bob.onload = onBobReady;
     GAME_SPRITES.apple.src = "/assets/games/ac-game/items/apple.png";
     GAME_SPRITES.cherry.src = "/assets/games/ac-game/items/cherry.png";
     GAME_SPRITES.lemon.src = "/assets/games/ac-game/items/lemon.png";
@@ -1983,9 +1979,7 @@ var AnimalCrossing = (() => {
     GAME_SPRITES.blathers_phone.src = "/assets/games/ac-game/npcs/bob.png";
     GAME_SPRITES.rain_weather.src = "/assets/games/ac-game/weather/rain.png";
     GAME_SPRITES.inventory_icon.src = "/assets/games/ac-game/icons/inventory_icon.png";
-    if (GAME_SPRITES.bob.complete) {
-      onBobReady();
-    }
+    prepareGameScene(GAME_SPRITES, drawScene, gameLoop);
   };
   var drawElement = (ctx, element) => {
     const {
@@ -2041,8 +2035,9 @@ var AnimalCrossing = (() => {
     const datetime = document.getElementById("datetime");
     const menuTabs = document.getElementById("menu-tabs");
     if (datetime && menuTabs) {
-      datetime.style.display = isVisible ? "flex" : "none";
-      menuTabs.style.display = isVisible ? "flex" : "none";
+      const display = isVisible ? "flex" : "none";
+      if (datetime.style.display !== display) datetime.style.display = display;
+      if (menuTabs.style.display !== display) menuTabs.style.display = display;
     }
   };
   var drawUIButtons = () => {

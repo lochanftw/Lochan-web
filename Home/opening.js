@@ -117,7 +117,9 @@
   });
   replay.hidden = reducedMotion.matches;
 
-  const navigation = performance.getEntriesByType("navigation")[0];
-  // Chapter links skip the intro on arrival. Refreshing the page plays it again.
-  if (location.hash !== "#cover" || navigation?.type === "reload") playOpening();
+  // A slow connection may have already revealed the doors. Never cover them again.
+  if (document.documentElement.classList.contains("intro-pending")) {
+    playOpening();
+    document.documentElement.classList.remove("intro-pending");
+  }
 })();

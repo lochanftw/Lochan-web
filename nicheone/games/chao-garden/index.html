@@ -11,8 +11,8 @@
     <link href="/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all">
     <link href="/stylesheets/games/chao-garden.css" rel="stylesheet" type="text/css" media="all">
     <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/scripts/common.js"></script>
-    <script type="text/javascript" src="chao-garden.js"></script>
+    <script src="/scripts/common.js?v=android-1"></script>
+    <script type="text/javascript" src="chao-garden.js?v=android-1"></script>
     <link rel="stylesheet" href="/stylesheets/games/mobile-console.css">
     <script defer src="/scripts/mobile-console.js"></script>
   </head>
@@ -38,7 +38,7 @@
       <div id="switch-screen">
         <div id="chao-game" class="game-container">
           <div id="splash-screen">
-            <button class="menu-button" type="button" onclick="startGame()">Click to Play!</button>
+            <button class="menu-button" type="button" disabled onclick="startGame()">Loading…</button>
           </div>
           <div id="shop">
             <button id="shop-trigger" title="Shop" onclick="window.ChaoGarden.toggleShop()">

@@ -38,6 +38,24 @@ const siteBase = nicheBase.replace(/\/nicheone$/, '');
   syncCursor();
 })();
 
+// Draw a complete first frame behind the splash before enabling touch input.
+async function prepareGameScene (sprites, drawScene, gameLoop) {
+  const button = document.querySelector('#splash-screen button');
+  const images = Object.values(sprites).filter(image => image.src);
+  try {
+    await Promise.all(images.map(image => image.decode()));
+  } catch {
+    button.textContent = 'Retry loading';
+    button.onclick = () => location.reload();
+    button.disabled = false;
+    return;
+  }
+  drawScene();
+  button.addEventListener('click', () => requestAnimationFrame(gameLoop), { once: true });
+  button.textContent = 'Click to Play!';
+  button.disabled = false;
+}
+
 function deferredAudio (url) {
   const audio = new Audio();
   audio.preload = 'none';

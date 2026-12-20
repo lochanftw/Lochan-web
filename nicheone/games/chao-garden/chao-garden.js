@@ -386,6 +386,10 @@ var ChaoGarden = (() => {
     if (!canvas1 || typeof canvas1.getBoundingClientRect !== "function") {
       return { x: e.offsetX || 0, y: e.offsetY || 0 };
     }
+    // Pointer offsets stay in local CSS pixels even on pre-128 Android zoom.
+    if (e.target === canvas1 && canvas1.clientWidth && canvas1.clientHeight) {
+      return { x: e.offsetX * canvas1.width / canvas1.clientWidth, y: e.offsetY * canvas1.height / canvas1.clientHeight };
+    }
     const rect = canvas1.getBoundingClientRect();
     if (!rect.width || !rect.height) return { x: e.offsetX || 0, y: e.offsetY || 0 };
     return {
@@ -875,11 +879,16 @@ var ChaoGarden = (() => {
   };
 
   // Game Loop
-  var gameLoop = () => {
-    const hasGameStarted = document.getElementById("splash-screen")?.style.display === "none";
+  var nextGardenFrame = 0;
+  var gameLoop = (timestamp) => {
+    window.requestAnimationFrame(gameLoop);
+    // Movement and animation use fixed increments, even on 90/120 Hz displays.
+    if (timestamp + 0.5 < nextGardenFrame) return;
+    nextGardenFrame += 1000 / 60;
+    if (nextGardenFrame <= timestamp) nextGardenFrame = timestamp + 1000 / 60;
     setFrameCount(frameCount + 1);
     ctx1.clearRect(0, 0, canvas1.width, canvas1.height);
-    if (hasGameStarted && !isMinigameOpen && !isModalOpen) {
+    if (!isMinigameOpen && !isModalOpen) {
       handleChaoMovements();
       animateSprites();
     }
@@ -887,7 +896,6 @@ var ChaoGarden = (() => {
     if (frameCount >= FRAME_LIMIT) {
       setFrameCount(0);
     }
-    window.requestAnimationFrame(gameLoop);
   };
 
   // Drawing
@@ -895,15 +903,12 @@ var ChaoGarden = (() => {
   var MOVEMENT_SPEED = 0.5;
   var frameCount = 0;
   var loadGameElements = () => {
-    let initialized = false;
-    GAME_SPRITES.grass.onload = function() {
-      if (initialized) return;
-      initialized = true;
+    const drawScene = () => {
       backgroundMapParser();
       getBackgroundMap().forEach((tile) => drawElement(ctx0, tile));
       imagesMapParser();
       chaoMapParser(true);
-      window.requestAnimationFrame(gameLoop);
+      drawGameElements();
     };
     GAME_SPRITES.grass.src = "/assets/games/chao-garden-game/grass.png";
     GAME_SPRITES.bushes.src = "/assets/games/chao-garden-game/bushes.png";
@@ -932,9 +937,7 @@ var ChaoGarden = (() => {
     GAME_SPRITES.egg_silver.src = "/assets/games/chao-garden-game/items/egg_silver.png";
     GAME_SPRITES.egg_topaz.src = "/assets/games/chao-garden-game/items/egg_topaz.png";
     GAME_SPRITES.chao_normal.src = "/assets/games/chao-garden-game/chao/normal.png";
-    if (GAME_SPRITES.grass.naturalWidth) {
-      GAME_SPRITES.grass.onload();
-    }
+    prepareGameScene(GAME_SPRITES, drawScene, gameLoop);
   };
   var drawElement = (ctx, element) => {
     const {

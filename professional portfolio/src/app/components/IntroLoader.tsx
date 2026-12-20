@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "motion/react";
+import { useEffect, useRef, useState } from "react";
+import { motion, AnimatePresence, useMotionValue, useReducedMotion } from "motion/react";
 
 const SESSION_KEY = "lochan_intro_seen";
 
@@ -15,7 +15,8 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
     catch { return !prefersReduced; }
   });
   const [visible, setVisible] = useState(showIntro);
-  const [progress, setProgress] = useState(0);
+  const progress = useMotionValue(0);
+  const counter = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     if (!showIntro) onFinished();
@@ -37,7 +38,9 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
     const tick = (now: number) => {
       const t = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - t, 3);
-      setProgress(Math.round(eased * 100));
+      progress.set(eased);
+      const label = String(Math.round(eased * 100)).padStart(2, "0") + "%";
+      if (counter.current && counter.current.textContent !== label) counter.current.textContent = label;
       if (t < 1) {
         rafId = requestAnimationFrame(tick);
       } else {
@@ -53,7 +56,7 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
       cancelAnimationFrame(rafId);
       clearTimeout(closeTimer);
     };
-  }, [visible, prefersReduced]);
+  }, [visible, prefersReduced, progress]);
 
   const dismiss = () => {
     rememberIntro();
@@ -75,10 +78,7 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
           {/* Decorative Suprematist wipe beams */}
           <motion.div
             className="absolute top-0 left-0 right-0 h-1"
-            style={{ backgroundColor: "#D42B2B", transformOrigin: "left" }}
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: progress / 100 }}
-            transition={{ duration: 0.12, ease: "linear" }}
+            style={{ backgroundColor: "#D42B2B", transformOrigin: "left", scaleX: progress }}
           />
           <motion.div
             className="absolute bottom-14 right-12 w-24 h-24 rounded-full opacity-20"
@@ -144,6 +144,7 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
                 Lochan Sri Sai
               </motion.p>
               <span
+                ref={counter}
                 className="tabular-nums"
                 style={{
                   fontFamily: "var(--font-display)",
@@ -153,7 +154,7 @@ export function IntroLoader({ onFinished }: { onFinished: () => void }) {
                   lineHeight: 1,
                 }}
               >
-                {String(progress).padStart(2, "0")}%
+                00%
               </span>
             </div>
           </div>

@@ -121,6 +121,12 @@ body:has(.opening[open]) { overflow: hidden; }
 }
 .film-cell:nth-child(3n)::after { clip-path: circle(36%); }
 .film-cell:nth-child(4n)::after { clip-path: polygon(0 0, 100% 0, 100% 100%); }
+/* Keep moving graphics on reusable layers only for the duration of the intro. */
+@media (pointer: coarse) {
+  .opening[open] .film { isolation: auto; }
+  .opening[open] .film-grain { display: none; }
+  .opening[open] :is(.tunnel-frame, .film-cell) { will-change: transform, opacity; }
+}
 .film-footer {
   position: absolute;
   inset: auto var(--edge) max(16px, env(safe-area-inset-bottom));

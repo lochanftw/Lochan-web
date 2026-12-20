@@ -1,4 +1,4 @@
-import { fitGameCanvas } from '/scripts/game-canvas.js';
+import { fitGameCanvas } from '/scripts/game-canvas.js?v=android-1';
 
 (() => {
   const BEST_KEY = 'nicheone-mk-best-ms-v1';
@@ -39,7 +39,6 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
     totalLaps: 3,
     lapLength: 2600,
     distance: 0,
-    trackPos: 0,
     curve: 0,
     curveTarget: 0,
     curveTimer: 0,
@@ -79,12 +78,9 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
     } catch {}
   }
 
-  function preloadAssets () {
+  async function preloadAssets () {
     DRIVERS.forEach((d) => {
       const img = new Image();
-      img.addEventListener('load', () => {
-        if (state.phase === 'menu' && state.selectedDriverId === d.id) render();
-      }, { once: true });
       img.src = d.img;
       sprites[`driver_${d.id}`] = img;
     });
@@ -93,6 +89,17 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
       img.src = src;
       sprites[k] = img;
     });
+    const start = document.getElementById('mk-start-btn');
+    try {
+      await Promise.all(Object.values(sprites).map(img => img.decode()));
+      render();
+      start.textContent = 'Start Race!';
+      start.addEventListener('click', startRace);
+    } catch {
+      start.textContent = 'Retry loading';
+      start.addEventListener('click', () => location.reload());
+    }
+    start.disabled = false;
   }
 
   function renderDriverSelect () {
@@ -133,7 +140,6 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
     state.raceMs = 0;
     state.lap = 1;
     state.distance = 0;
-    state.trackPos = 0;
     state.curve = 0;
     state.curveTarget = 0;
     state.curveTimer = 1.8;
@@ -294,7 +300,6 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
 
     const stepDist = state.speed * dt;
     state.distance += stepDist;
-    state.trackPos += stepDist;
     state.score += Math.round(stepDist * 0.12);
 
     // Spawn ahead items/obstacles
@@ -404,28 +409,30 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
     const roadTopW = 68;
     const stripCount = 48;
     const sliceH = (H - horizon) / stripCount;
+    const visibleDistance = 960;
+    const lapDist = state.distance % state.lapLength;
 
     for (let i = 0; i < stripCount; i++) {
       const t0 = i / stripCount;
-      const t1 = (i + 1) / stripCount;
       const p = t0 * t0; // perspective curve
       const y = horizon + i * sliceH;
-      const zWorld = state.trackPos * 0.25 + (1 - t0) * 60;
-      const stripe = Math.floor(zWorld * 0.35) % 2 === 0;
-
-      // Grass
-      ctx.fillStyle = stripe ? '#22C55E' : '#16A34A';
-      ctx.fillRect(0, y, W, sliceH + 1);
+      // Move the 21 bands at the same speed as the scenery to avoid strobing.
+      const stripe = Math.floor((state.distance / visibleDistance + 1 - t0) * 21) % 2 === 0;
 
       const roadW = roadTopW + (roadBottomW - roadTopW) * p;
       const curveOffset = state.curve * 75 * (1 - p) * (1 - p);
       const center = W / 2 - state.playerX * 145 * p + curveOffset;
       const xLeft = center - roadW / 2;
 
-      // Rumble strips
+      // Draw only the exposed edges, with a small overlap to avoid seams.
       const rumbleW = Math.max(4, roadW * 0.065);
+      const xRight = xLeft + roadW;
+      ctx.fillStyle = stripe ? '#22C55E' : '#16A34A';
+      if (xLeft > rumbleW) ctx.fillRect(0, y, xLeft - rumbleW + 1, sliceH + 1);
+      if (xRight + rumbleW < W) ctx.fillRect(xRight + rumbleW - 1, y, W - xRight - rumbleW + 1, sliceH + 1);
       ctx.fillStyle = stripe ? '#EF4444' : '#FFFFFF';
-      ctx.fillRect(xLeft - rumbleW, y, roadW + rumbleW * 2, sliceH + 1);
+      ctx.fillRect(xLeft - rumbleW, y, rumbleW + 1, sliceH + 1);
+      ctx.fillRect(xRight - 1, y, rumbleW + 1, sliceH + 1);
 
       // Asphalt
       ctx.fillStyle = stripe ? '#334155' : '#3B495E';
@@ -439,7 +446,6 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
       }
 
       // Start/Finish checkered line near lap seam
-      const lapDist = state.distance % state.lapLength;
       if (lapDist < 220 && t0 > 0.72 && t0 < 0.86) {
         ctx.fillStyle = (Math.floor(xLeft / 12) + i) % 2 === 0 ? '#FFFFFF' : '#0F172A';
         ctx.fillRect(xLeft, y, roadW, sliceH + 1);
@@ -448,7 +454,7 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
 
     // Project road coordinates helper
     function projectZ (z) {
-      const norm = Math.max(0.02, Math.min(1, 1 - z / 960));
+      const norm = Math.max(0.02, Math.min(1, 1 - z / visibleDistance));
       const p = norm * norm;
       const y = horizon + (H - horizon) * norm;
       const roadW = roadTopW + (roadBottomW - roadTopW) * p;
@@ -625,17 +631,19 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
   function init () {
     canvas = document.getElementById('mk-canvas');
     if (!canvas) return;
-    ctx = canvas.getContext('2d');
+    ctx = canvas.getContext('2d', { alpha: false });
     if (!ctx) return;
     const fitTrack = () => {
       trackHeight = canvas.clientHeight || 288;
-      if (!fitGameCanvas(canvas, ctx, trackWidth, trackHeight) && skyGradient) return;
+      // Older Android browsers return unzoomed bounds inside the mobile console.
+      const zoom = parseFloat(getComputedStyle(canvas.closest('#switch-screen')).zoom) || 1;
+      if (!fitGameCanvas(canvas, ctx, trackWidth, trackHeight, canvas.clientWidth * zoom) && skyGradient) return;
       horizon = Math.round(trackHeight * 94 / 288);
       skyGradient = ctx.createLinearGradient(0, 0, 0, horizon);
       skyGradient.addColorStop(0, '#1D4ED8');
       skyGradient.addColorStop(0.65, '#38BDF8');
       skyGradient.addColorStop(1, '#BAE6FD');
-      if (state.rafId === null) render();
+      render();
     };
     new ResizeObserver(fitTrack).observe(canvas);
     window.addEventListener('resize', fitTrack);
@@ -656,7 +664,6 @@ import { fitGameCanvas } from '/scripts/game-canvas.js';
       if (k) keys[k] = false;
     });
 
-    document.getElementById('mk-start-btn')?.addEventListener('click', startRace);
     document.getElementById('mk-restart-btn')?.addEventListener('click', startRace);
     document.getElementById('mk-menu-btn')?.addEventListener('click', backToMenu);
     document.getElementById('mk-boost-btn')?.addEventListener('click', useHeldItem);

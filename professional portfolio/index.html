@@ -11,7 +11,14 @@
       <meta name="theme-color" content="#D42B2B" />
       <meta name="description" content="Portfolio of Perisetla Lochan Sri Sai — B.Tech ECE (Data Science) student at SRM IST building real-world IoT, Edge AI, Embedded Systems, and computer vision projects." />
       <meta name="robots" content="noindex, nofollow" />
-      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
+      <style>html, body { height: 100%; margin: 0; background: #FAFAF7; } #root { height: 100%; } .intro-loading #root:empty { background: #0A0A08; }</style>
+      <script>
+        if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+          try {
+            if (!sessionStorage.getItem('lochan_intro_seen')) document.documentElement.classList.add('intro-loading');
+          } catch { document.documentElement.classList.add('intro-loading'); }
+        }
+      </script>
       
     </head>
 
@@ -22,4 +29,3 @@
       
     </body>
   </html>
-  
