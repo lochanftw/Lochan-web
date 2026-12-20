@@ -10,13 +10,26 @@
     <link href="/style.css" rel="stylesheet" type="text/css" media="all">
     <link href="/stylesheets/shrines/animal-crossing/landing.css" rel="stylesheet" type="text/css" media="all">
     <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
+    <link rel="modulepreload" href="/shrines/scripts/atlas.js">
+    <link rel="modulepreload" href="/shrines/scripts/worlds.js">
+    <link rel="modulepreload" href="/shrines/scripts/arcade.js">
     <script src="/scripts/common.js"></script>
+    <link rel="stylesheet" href="/stylesheets/shrines/atlas.css">
+    <link rel="preload" as="image" href="/assets/shrines/atlas/island.webp">
+    <script>
+      if (!location.hash || location.hash === "#map") {
+        document.documentElement.classList.add('atlas-boot');
+        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      }
+    </script>
+    <script defer src="/Home/assets/vendor/gsap.min.js"></script>
+    <script type="module" src="/shrines/scripts/atlas.js"></script>
   </head>
-  <body>
+  <body data-atlas="island">
     <h1>Animal Crossing Shrine</h1>
     <div id="pages-list">
       <a class="page-link" id="radio" href="/shrines/animal-crossing/radio">
-        <img
+        <img loading="lazy"
           alt="Link to the Animal Crossing music player."
           height="200"
           src="/assets/shrines/animal-crossing/radio_button.png"
@@ -24,7 +37,7 @@
         <span class="page-name">Radio</span>
       </a>
       <a class="page-link" id="acnh-island" href="/gallery/animal-crossing-nh">
-        <img
+        <img loading="lazy"
           alt="Link to my Animal Crossing New Horizon island gallery."
           height="250"
           src="/assets/shrines/animal-crossing/island_screenshots_button.png"
@@ -32,7 +45,7 @@
         <span class="page-name">My Island</span>
       </a>
       <a class="page-link" id="ac-sprites" href="/gallery/sprites">
-        <img
+        <img loading="lazy"
           alt="Link to my custom Animal Crossing sprites."
           height="250"
           src="/assets/shrines/animal-crossing/sprites_button.png"
