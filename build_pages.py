@@ -43,11 +43,11 @@ def build(out):
         else:
             shutil.copyfile(source, target)
     (out / ".nojekyll").touch()
+    # Serve the actual opening in the first response. Resolve assets and both
+    # destination links just as if the visitor had opened /Home/ directly.
+    home = (out / "Home" / "index.html").read_text(encoding="utf-8")
     (out / "index.html").write_text(
-        '<!doctype html><html lang="en"><meta charset="utf-8"><title>Lochan</title>'
-        '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        '<meta http-equiv="refresh" content="0;url=./Home/">'
-        '<a href="./Home/">Open Lochan</a></html>\n', encoding="utf-8")
+        home.replace("<head>", '<head>\n    <base href="./Home/">', 1), encoding="utf-8")
     for page in out.rglob("*.html"):
         markup = page.read_text(encoding="utf-8")
         markup = re.sub(r"<head\b[^>]*>", r'\g<0><meta name="referrer" content="no-referrer">',
