@@ -1,8 +1,8 @@
-import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js';
+import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js?v=android-1';
 
 (() => {
   const canvas = document.querySelector("#arena");
-  const ctx = canvas.getContext("2d");
+  const ctx = canvas.getContext("2d", { alpha: false });
   const startButton = document.querySelector("#start");
   const pauseButton = document.querySelector("#pause");
   const roster = document.querySelector("#roster");
@@ -42,7 +42,7 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js';
   const clamp = (value, low, high) => Math.max(low, Math.min(value, high));
   const stage = document.createElement("canvas");
   stage.width = WIDTH;
-  const scenery = stage.getContext("2d");
+  const scenery = stage.getContext("2d", { alpha: false });
   let state = "select";
   let player;
   let cpu;
@@ -146,8 +146,8 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js';
   }
 
   function syncHud() {
-    playerHealth.value = player.health;
-    cpuHealth.value = cpu.health;
+    if (playerHealth.value !== player.health) playerHealth.value = player.health;
+    if (cpuHealth.value !== cpu.health) cpuHealth.value = cpu.health;
     const remaining = String(Math.ceil(seconds)).padStart(2, "0");
     if (clock.textContent !== remaining) clock.textContent = remaining;
   }

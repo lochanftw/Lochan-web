@@ -14,7 +14,8 @@
     </style>
     <script>
       // Keep the doors from flashing before the deferred animation is ready.
-      if (location.hash !== "#cover" && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      const shouldOpen = location.hash !== "#cover" || performance.getEntriesByType("navigation")[0]?.type === "reload";
+      if (shouldOpen && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
         document.documentElement.classList.add("intro-pending");
         const reveal = () => document.documentElement.classList.remove("intro-pending");
         const fallback = setTimeout(reveal, 3000);
@@ -25,10 +26,10 @@
       }
     </script>
     <link rel="icon" type="image/svg+xml" href="assets/lochan-icon.svg">
-    <link rel="stylesheet" href="styles.css?v=landing-clean">
+    <link rel="stylesheet" href="styles.css?v=mobile-layers">
     <link rel="preload" href="assets/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
     <script defer src="assets/vendor/gsap.min.js"></script>
-    <script defer src="opening.js?v=live-handoff"></script>
+    <script defer src="opening.js?v=mobile-layers"></script>
     <script defer src="cursor-shapes.js"></script>
     <script defer src="landing.js?v=live-handoff"></script>
     <script defer src="ascii-background.js?v=live-handoff-frame"></script>

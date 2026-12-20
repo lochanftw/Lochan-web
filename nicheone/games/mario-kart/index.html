@@ -9,8 +9,9 @@
     <link href="/Lochan-web/nicheone/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/games/mario-kart.css" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
-    <script type="module" src="/Lochan-web/nicheone/games/mario-kart/mario-kart.js"></script>
+    <script src="/Lochan-web/nicheone/scripts/common.js?v=android-1"></script>
+    <link rel="modulepreload" href="/Lochan-web/nicheone/scripts/game-canvas.js?v=android-1">
+    <script type="module" src="/Lochan-web/nicheone/games/mario-kart/mario-kart.js?v=android-1"></script>
     <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/games/mobile-console.css">
     <script defer src="/Lochan-web/nicheone/scripts/mobile-console.js"></script>
   </head>
@@ -51,7 +52,7 @@
             <p class="mk-subtitle">Select Your Racer // 3-Lap Circuit</p>
             <div id="mk-driver-grid" class="mk-driver-grid"></div>
             <div class="mk-btn-row">
-              <button type="button" id="mk-start-btn" class="mk-btn">Start Race!</button>
+              <button type="button" id="mk-start-btn" class="mk-btn" disabled>Loading…</button>
             </div>
           </div>
 

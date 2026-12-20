@@ -1,5 +1,4 @@
-export function fitGameCanvas(canvas, context, width, height) {
-  const displayedWidth = canvas.getBoundingClientRect().width;
+export function fitGameCanvas(canvas, context, width, height, displayedWidth = canvas.getBoundingClientRect().width) {
   // Keep a full logical buffer and limit the extra fill cost on dense screens.
   const density = Math.min(window.devicePixelRatio || 1, 2.5);
   const scale = Math.max(1, displayedWidth / width * density);
