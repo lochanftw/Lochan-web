@@ -32,7 +32,7 @@ body.atlas-open > :is(#shrines-list,h1,.medallion-hub,#pages-list,#header,#intro
 .atlas button,.at-back,.at-return {cursor:pointer;touch-action:manipulation}
 .atlas button {border:0;padding:0;background:none;appearance:none}
 .atlas :is(a,button):focus-visible,.at-return:focus-visible {outline:3px solid #ff5326;outline-offset:3px;box-shadow:0 0 0 5px white;z-index:4}
-.at-heading,.at-strip,.at-deck,.at-library,.at-subject,.at-game-head,.at-status {display:flex;align-items:center;justify-content:space-between}
+.at-heading,.at-strip,.at-deck,.at-subject,.at-game-head,.at-status {display:flex;align-items:center;justify-content:space-between}
 .at-heading {gap:12px;margin-bottom:24px}
 .at-heading h1 {font:900 clamp(1.9rem,4.7vw,4rem)/1.05 var(--font-poster);text-align:left;text-shadow:0 4px #0005;color:var(--paper);margin:9px 0 0;padding:0;letter-spacing:-.048em;border:0}
 .at-type,.at-strip,.at-subject,.at-status {font:400 .82rem/1.35 var(--font-mono);text-transform:uppercase;letter-spacing:.08em}
@@ -94,12 +94,49 @@ body.atlas-open > :is(#shrines-list,h1,.medallion-hub,#pages-list,#header,#intro
 .atlas .at-play,.at-game button.primary {display:flex;align-items:center;justify-content:center;gap:10px;background:var(--signal);font:700 17px/1.15 var(--font-sans);color:var(--ink);border:2px solid var(--ink);border-radius:9px;box-shadow:0 4px var(--ink);min-height:54px;width:100%;padding:7px 12px;margin-bottom:5px;transition:translate .16s}
 .at-play strong {display:grid;place-items:center;width:27px;aspect-ratio:1;border-radius:50%;background:var(--ink);color:white}
 .at-play span {margin-left:auto;font-size:12px}
+.atlas a.at-play {text-decoration:none}
+.atlas button.at-challenge {min-height:44px;margin-top:4px;font:500 15px var(--font-sans);color:var(--ink)}
+.atlas button.at-challenge:hover {text-decoration:underline}
 .at-play:hover,.at-game button.primary:hover {translate:0 -2px}
 .at-deck button:active,.at-game button:active,.at-play:active {translate:0 2px}
-.at-library {justify-content:flex-start;gap:10px 24px;margin-top:28px;flex-wrap:wrap}
-.at-library > div:last-child {display:flex;flex-wrap:wrap;gap:4px 18px}
-.at-library a {display:flex;align-items:center;gap:6px;min-height:44px;border-bottom:1px solid #fff5}
-.at-library a:hover,.at-library span {color:var(--signal)}
+.at-library {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:14px;
+  margin-bottom:26px;
+}
+.at-library:has(> :last-child:nth-child(3)) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.at-library:has(> :last-child:nth-child(2)) {grid-template-columns:repeat(2,minmax(0,1fr))}
+.at-library a {
+  display:flex;
+  align-items:center;
+  gap:clamp(8px,1vw,16px);
+  padding:8px clamp(10px,1.1vw,18px);
+  background:var(--paper);
+  border:2px solid #06091b;
+  border-radius:12px;
+  box-shadow:0 4px var(--signal),0 6px #06091b;
+  color:var(--ink);
+  font:700 clamp(17px,1.6vw,22px)/1.1 var(--font-sans);
+  text-decoration:none;
+  touch-action:manipulation;
+}
+.at-library img {width:clamp(46px,4.7vw,64px);height:clamp(46px,4.7vw,64px);object-fit:contain;flex:none}
+/* Keep activity labels legible over the collection page's global pixel font. */
+.at-library a span {font-family:var(--font-sans) !important}
+.at-library a::after {content:'↗';margin-left:auto;font:20px/1 var(--font-mono)}
+.at-library a:active {background:var(--signal);translate:0 3px;box-shadow:0 2px #06091b}
+@media (hover:hover) {
+  .at-library a:hover {background:var(--signal)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .at-library a {transition:translate .16s,background .16s}
+  .at-library img {transition:transform .22s var(--ease-expo)}
+  .at-library a:is(:hover,:focus-visible) img {transform:translateY(-3px) rotate(-5deg)}
+}
+@media (max-width:1000px) {
+  .at-library a::after {display:none}
+}
 .at-list {flex:1;display:grid;grid-template-rows:repeat(7,1fr)}
 .at-list a {display:flex;align-items:center;gap:12px;font:700 clamp(14px,1.3vw,19px)/1.24 var(--font-poster);letter-spacing:-.04em;min-height:48px;padding:6px 10px;border-bottom:1px solid #10132945}
 .at-list small {font:400 13px var(--font-mono)}
@@ -126,10 +163,25 @@ body.atlas-open > :is(#shrines-list,h1,.medallion-hub,#pages-list,#header,#intro
   .at-entry p {grid-column:1/-1;margin-top:10px}
   .at-strip,.at-subject,.at-type {font-size:11px}
   .at-right .at-strip {height:32px}
-  .at-library {margin-top:30px}
+  .at-library {gap:12px 8px;margin-bottom:20px}
+  .at-library a {font-size:16px;padding:6px;gap:6px}
+  .at-library img {width:40px;height:40px}
   .at-pin span {width:28px;height:28px;font-size:12px;border-width:2px}
   .at-cursor {margin-top:-19px}
   .at-cursor::after {width:18px;height:11px}
+}
+@media (max-width:680px) {
+  .at-library {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .at-library:has(> :last-child:nth-child(3)) a {flex-direction:column;justify-content:center;text-align:center}
+  .at-library a {min-height:60px;font-size:clamp(15px,4.4vw,18px)}
+  .at-library span {overflow-wrap:anywhere}
+}
+@media (max-height:405px) and (min-width:540px) {
+  .at-library {grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}
+  .atlas .at-library a {flex-direction:row;min-height:48px;font-size:14px;padding:4px}
+  .at-library img {height:32px;width:32px}
+  .at-heading {margin-bottom:10px}
+  .at-heading h1 {margin-top:4px;font-size:26px}
 }
 @media (max-width:480px) {
   .at-heading h1 {font-size:clamp(24px,7.7vw,36px)}
@@ -139,7 +191,6 @@ body.atlas-open > :is(#shrines-list,h1,.medallion-hub,#pages-list,#header,#intro
   .at-deck {padding-top:6px}
   .at-deck button {min-width:44px}
   .at-map .at-pin {width:44px;height:44px}
-  .at-library > div:last-child {gap:3px 16px}
 }
 
 /* Shared arcade screen. Motion is confined to the active playfield. */

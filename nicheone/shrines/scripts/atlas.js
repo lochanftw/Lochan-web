@@ -1,10 +1,12 @@
-import { worlds } from './worlds.js'
+import { worlds } from './worlds.js?v=tiles-1'
 import { makeArcade } from './arcade.js?v=touch-2'
 
 const id = document.body.dataset.atlas
 const hub = id === 'galaxy'
 const keys = Object.keys(worlds)
 const world = worlds[id]
+const cartridges = {dojo:'Ember Duel',earth:'Skybreak',city:'Night Patrol',digital:'Bytebound',kanto:'Wildwood'}
+const arcade = cartridges[id]
 const names = Object.values(worlds)
 const points = hub ? names.map(w => [...w.hub, w.title]) : world.stops
 const assets = '/Lochan-web/nicheone/assets/shrines/'
@@ -17,7 +19,10 @@ const read = key => {
 const save = (key, value) => {
   try { localStorage.setItem('atlas.' + key, String(value)) } catch {}
 }
-const links = (world?.links || []).map(([label, href]) => `<a href="${href}">${label} <span aria-hidden="true">↗</span></a>`).join('')
+const links = (world?.links || []).map(([label, href, icon]) => {
+  const src = icon.startsWith('/') ? icon : assets + world.art + '/' + icon
+  return `<a href="${href}"><img src="${src}" width="64" height="64" alt=""><span>${label}</span></a>`
+}).join('')
 const panel = document.createElement('main')
 panel.className = 'atlas'
 panel.hidden = true
@@ -28,11 +33,12 @@ panel.innerHTML = `
     <h1>${world?.title || 'Shrines'}</h1></div>
     <a class="at-back" href="${root}">← All shrines</a>
   </header>
+  ${hub ? '' : `<nav class="at-library" aria-label="${world.title} activities">${links}</nav>`}
   <div class="at-case">
     <div class="at-left">
       <div class="at-strip"><span>World map</span><span class="at-meter"></span></div>
       <div class="at-map" role="group" aria-label="${hub ? 'Select a shrine' : 'Explore the five landmarks'}">
-        <img class="at-art" src="${assets}atlas/${id}.webp" fetchpriority="high" width="768" height="512" alt="${world?.region || 'Seven floating islands'} · illustrated travel map">
+        <img class="at-art" src="${assets}atlas/${id}.png" fetchpriority="high" width="480" height="320" alt="${world?.region || 'Seven floating islands'} · illustrated travel map">
         ${hub ? '' : `<svg aria-hidden="true" viewBox="0 0 300 200"><polyline points="${points.map(([x,y]) => x*3 + ',' + y*2).join(' ')}"/></svg>`}
         ${points.map(([x,y,name],i) => `<button type="button" class="at-pin" style="left:${x}%;top:${y}%" aria-label="${i+1}. ${name}" title="${name}"><span>${i+1}</span></button>`).join('')}
         <div class="at-cursor" aria-hidden="true"></div>
@@ -49,10 +55,11 @@ panel.innerHTML = `
       </div>
       ${hub ? `<div class="at-list">${names.map((w,i)=>`<a href="${root}${w.path}/"><small>${number(i+1)}</small>${w.title}<span aria-hidden="true">↗</span></a>`).join('')}</div>` :
       `<article class="at-entry" aria-live="polite" aria-atomic="true"></article>
-      <button type="button" class="at-play" aria-haspopup="dialog" aria-keyshortcuts="a"><strong aria-hidden="true">A</strong> Play · ${world.game} <span aria-hidden="true">▶</span></button>`}
+      ${arcade ? `<a class="at-play" aria-keyshortcuts="a" href="/Lochan-web/nicheone/games/arcade/?stage=${id}"><strong aria-hidden="true">A</strong> Play · ${arcade} <span aria-hidden="true">▶</span></a>
+        <button class="at-challenge" type="button" aria-haspopup="dialog">Quick game · ${world.game} ↗</button>` :
+        `<button type="button" class="at-play" aria-haspopup="dialog" aria-keyshortcuts="a"><strong aria-hidden="true">A</strong> Play · ${world.game} <span aria-hidden="true">▶</span></button>`}`}
     </div>
   </div>
-  ${hub ? '' : `<div class="at-library"><div class="at-type">Explore more</div><div>${links}</div></div>`}
   <dialog class="at-book" aria-labelledby="at-book-title">
     <div class="at-game-head"><h2 id="at-book-title">Field guide</h2><button aria-label="Close guide">✕</button></div>
     <div class="at-query"><input type="search" placeholder="Search all worlds" aria-label="Search guide entries" autofocus><output></output></div>
@@ -158,13 +165,13 @@ panel.querySelectorAll('.at-deck button').forEach((button,i) => button.addEventL
 panel.querySelectorAll('.at-library a').forEach(a=>a.addEventListener('click',()=>{ opener = a }))
 
 const game = !hub && makeArcade(panel, id, world, read, save)
-if (game) find('.at-play').addEventListener('click',game.open)
+if (game) find(arcade ? '.at-challenge' : '.at-play').addEventListener('click',game.open)
 document.addEventListener('keydown',e=>{
   if (panel.hidden || book.open || game?.active || isNavOpen || e.altKey || e.ctrlKey || e.metaKey) return
   if (['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)) {
     e.preventDefault()
     select(current+(['ArrowLeft','ArrowUp'].includes(e.key) ? -1 : 1),true)
-  } else if (e.key.toLowerCase() === 'a' && game && !e.repeat) game.open()
+  } else if (e.key.toLowerCase() === 'a' && game && !e.repeat) find('.at-play').click()
 })
 const back = document.createElement('a')
 back.className = 'at-return'

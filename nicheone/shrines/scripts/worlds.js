@@ -5,7 +5,12 @@ export const worlds = {
     title: 'Animal Crossing', region: 'Summer island', path: 'animal-crossing', color: '#7ff1b6',
     game: 'Pier fishing', goal: 'Cast your line. Wait for the float to sink, then reel in. Catch three fish before you miss three bites.',
     art: 'animal-crossing/icons', hub: [85, 48],
-    links: [['Play in town','/Lochan-web/nicheone/games/animal-crossing/'],['Radio','radio/'],['My island','/Lochan-web/nicheone/gallery/animal-crossing-nh/'],['My sprites','/Lochan-web/nicheone/gallery/sprites/']],
+    links: [
+      ['Play in town','/Lochan-web/nicheone/games/animal-crossing/','/Lochan-web/nicheone/assets/games/ac-leaf.png'],
+      ['Radio','radio/','/Lochan-web/nicheone/assets/shrines/animal-crossing/radio_button.png'],
+      ['My island','/Lochan-web/nicheone/gallery/animal-crossing-nh/','/Lochan-web/nicheone/assets/shrines/animal-crossing/island_screenshots_button.png'],
+      ['My sprites','/Lochan-web/nicheone/gallery/sprites/','/Lochan-web/nicheone/assets/shrines/animal-crossing/sprites_button.png']
+    ],
     stops: [
       [18,75,'The pier','Fishing','palm-icon.png','In New Horizons the wooden pier has its own rare visitors. Tuna and blue marlin can turn up here in the right season. A fish can nudge the bait several times. Wait until the float goes underwater to reel it in.'],
       [27,24,'The museum','Collections','moon-icon.png','Blathers runs the island museum. Hand him a fossil and he can identify it before you decide whether to donate it. The long skeletons in the fossil hall come together one piece at a time, so two similar digs can fill very different gaps.'],
@@ -18,7 +23,12 @@ export const worlds = {
     title: 'Digimon', region: 'Digital world', path: 'virtual-pets/digimon', color: '#65e8ff',
     game: 'Signal echo', goal: 'Memorize the transmission. Repeat the directions in order as the signal grows from two to six steps.',
     art: 'digimon/partners', hub: [70,75],
-    links: [['Evolution lab','#tab-evos'],['Hardware log','#tab-history'],['Photobooth','studio/'],['My partners','partners/']],
+    links: [
+      ['Evolution lab','#tab-evos','agumon.png'],
+      ['Hardware log','#tab-history','gabumon.png'],
+      ['Photobooth','studio/','koromon.png'],
+      ['My partners','partners/','patamon.png']
+    ],
     stops: [
       [16,54,'Digi-Egg','Life cycle','koromon.png','The first Digital Monster devices begin with an egg. The baby that hatches needs frequent attention before it grows into its next form. Koromon is one of the early stages that can lead to Agumon.'],
       [20,18,'Care server','Virtual pets','agumon.png','On the original virtual pet, feeding, training and answering calls all shape a partner’s future. A care mistake is a missed need. Even two partners of the same species can grow into different adults.'],
@@ -31,7 +41,16 @@ export const worlds = {
     title: 'Pokémon', region: 'Kanto trail', path: 'monster-catching/pokemon', color: '#ffdc54',
     game: 'Kanto quiz', goal: 'Read the field guide and test your memory. Pick the right answer at each of the five stops. Get all five for a perfect run.',
     art: 'pokemon/landing/pokemon-icons', hub: [29,18],
-    links: [['Region maps','maps/'],['Berry Garden','berry-garden/'],['Friend Areas','friend-areas/'],['Team Base','team-base/'],['Games','games/overview/'],['Favourites','favourites/pokemon/'],['Trainer card','misc/trainer-card/'],['Themes & collection','#collection']],
+    links: [
+      ['Region maps','maps/','../berry-icons/bluk.png'],
+      ['Berry Garden','berry-garden/','../berry-icons/kee.png'],
+      ['Friend Areas','friend-areas/','../berry-icons/sitrus.png'],
+      ['Team Base','team-base/','../berry-icons/chesto.png'],
+      ['Games','games/overview/','pikachu.png'],
+      ['Favourites','favourites/pokemon/','eevee.png'],
+      ['Trainer card','misc/trainer-card/','squirtle.png'],
+      ['Themes & collection','#collection','skitty.png']
+    ],
     stops: [
       [31,76,'Pallet Town','Starting point','bulbasaur.png','Professor Oak’s laboratory is the starting point in Pokémon Red and Blue. Choose Bulbasaur, Charmander or Squirtle before heading north on Route 1. In Pokémon Yellow, Pikachu takes on the role of your first partner.'],
       [16,42,'Viridian Forest','Early encounters','pikachu.png','Between Viridian City and Pewter City, a winding forest introduces Bug Catchers and early evolutions. In Red and Blue, a wild Pikachu is a rare find in the grass here.'],
@@ -44,7 +63,12 @@ export const worlds = {
     title: 'Mario Kart', region: 'Riverside circuit', path: 'mario-kart', color: '#ffda58',
     game: 'Lane shift', goal: 'Steer the blue racer through the gaps. Dodge twelve barriers with three lives. Use the left and right buttons or arrow keys.',
     art: 'mario-kart', hub: [49,45],
-    links: [['Race now','/Lochan-web/nicheone/games/mario-kart/'],['Grand Prix','#tab-garage'],['Item box','#tab-items'],['Cups','#tab-cups']],
+    links: [
+      ['Race now','/Lochan-web/nicheone/games/mario-kart/','mario.png'],
+      ['Grand Prix','#tab-garage','luigi.png'],
+      ['Item box','#tab-items','mushroom.png'],
+      ['Cups','#tab-cups','star.png']
+    ],
     stops: [
       [45,32,'Starting grid','Rocket Start','mushroom.png','In Mario Kart 8 Deluxe, start holding the accelerator as the second light comes on. A well-timed Rocket Start carries you past slower starters. Hit the accelerator too soon and your engine stalls.'],
       [17,51,'Hairpin','Mini-Turbo','yoshi.png','Start a drift as you turn into the bend. The sparks change from blue to orange and then purple as you charge a longer boost. Release the drift as the road straightens. Smart Steering limits the final charge.'],
@@ -57,7 +81,11 @@ export const worlds = {
     title: 'Shadow Fight', region: 'Eclipse pass', path: 'shadow-fighter', color: '#ff9b72',
     game: 'Mirror guard', goal: 'Block from the direction shown before the guard meter runs out. Survive ten strikes. Three misses end the round.',
     art: 'shadow-fighter', hub: [25,74],
-    links: [['Dojo arena','#tab-dojo'],['Armory','#tab-arsenal'],['Demon seals','#tab-bosses']],
+    links: [
+      ['Dojo arena','#tab-dojo','ninja-sai.png'],
+      ['Armory','#tab-arsenal','sai.png'],
+      ['Demon seals','#tab-bosses','silhouette-hero.png']
+    ],
     stops: [
       [14,73,'Outer gate','The story','silhouette-hero.png','Shadow Fight 2 opens with a warrior breaking the seal on the Gates of Shadows. Six demons escape and the warrior loses his physical form. His journey to reclaim the seals gives the silhouette fighting style a place in the story.'],
       [29,50,'Weapon smith','Reach','katana.jpg','A change of weapon changes the rhythm of a fight. A sword needs room to swing, while short blades work at close range. Watch the recovery after a missed strike to learn when it is safe to move again.'],
@@ -70,7 +98,11 @@ export const worlds = {
     title: 'Dragon Ball Z', region: 'Earth tour', path: 'dragon-ball-z', color: '#ffb846',
     game: 'Ki control', goal: 'Stop the moving spark inside the gold zone. Land five charges before three misses. The target shrinks after each hit.',
     art: 'dragon-ball-z', hub: [71,18],
-    links: [['Scouter lab','#tab-scouter'],['Dragon Radar','#tab-radar'],['Z-Fighters','#tab-roster']],
+    links: [
+      ['Scouter lab','#tab-scouter','goku-base-render.png'],
+      ['Dragon Radar','#tab-radar','4_Star_Dragon_Ball_Edit.png'],
+      ['Z-Fighters','#tab-roster','goku-ssj-render.png']
+    ],
     stops: [
       [86,73,'Kame House','Turtle School','muten-roushi.jpg','Master Roshi lives in a little pink house on an island in the southern seas. Goku and Krillin come here to ask for training. The house later becomes a meeting point for friends scattered across Earth.'],
       [48,54,'Tournament ring','Tenkaichi Budokai','kuririn.jpg','The World Martial Arts Tournament takes place on Papaya Island. Preliminary fights narrow the field before the outdoor finals. A ring-out can end a match, so even a much stronger fighter has to watch the edge.'],
@@ -83,7 +115,10 @@ export const worlds = {
     title: 'Avengers', region: 'Manhattan at night', path: 'marvel', color: '#88ccff',
     game: 'Grid rescue', goal: 'Restore the city grid. Tap a panel to switch it and its neighbors above, below and beside it. Light all nine panels in the fewest moves.',
     art: 'marvel', hub: [14,44],
-    links: [['Assemble squad','#tab-squad'],['Infinity Stones','#tab-stones']],
+    links: [
+      ['Assemble squad','#tab-squad','iron-man.png'],
+      ['Infinity Stones','#tab-stones','avengers-a.png']
+    ],
     stops: [
       [55,35,'Stark Tower','The Avengers · 2012','iron-man.png','Tony Stark’s tower sits at the center of the Battle of New York. On its roof, Erik Selvig uses the Tesseract to open a portal above Manhattan. The invasion gives six very different heroes a common target.'],
       [23,27,'Bridge patrol','Street defense','captain-america.jpg','Captain America organizes the defense at street level. He directs the police to move civilians out of danger and gives the team a perimeter to hold. The plan keeps the fighting concentrated around the portal.'],
