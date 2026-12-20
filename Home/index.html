@@ -3,9 +3,26 @@
   <head><meta name="referrer" content="no-referrer">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4eddd">
+    <meta name="theme-color" content="#17141d">
     <meta name="description" content="Two Worlds, a split-screen gateway to Niche, my personal archive, and Portfolio, my professional work.">
     <title>Lochan</title>
+    <style>
+      html { background: #17141d; }
+      html.intro-pending body { background: linear-gradient(100deg, #10182d, #17141d 51%, #271621); }
+      html.intro-pending .landing { visibility: hidden; }
+    </style>
+    <script>
+      // Keep the doors from flashing before the deferred animation is ready.
+      if (location.hash !== "#cover" && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        document.documentElement.classList.add("intro-pending");
+        const reveal = () => document.documentElement.classList.remove("intro-pending");
+        const fallback = setTimeout(reveal, 3000);
+        document.addEventListener("DOMContentLoaded", () => {
+          clearTimeout(fallback);
+          reveal();
+        }, { once: true });
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="assets/lochan-icon.svg">
     <link rel="stylesheet" href="styles.css?v=landing-clean">
     <link rel="preload" href="assets/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
