@@ -10,67 +10,64 @@
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/shrines/pokemon/landing.css" rel="stylesheet" type="text/css" media="all">
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/atlas.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/worlds.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/arcade.js">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/scripts/controls.js"></script>
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/bulbasaur.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/charmander.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/chikorita.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/cubone.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/cyndaquil.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/eevee.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/machop.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/meowth.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/mudkip.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/pikachu.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/psyduck.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/skitty.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/squirtle.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/torchic.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/totodile.png">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/pokemon/landing/backgrounds/treecko.png">
+    <script src="/Lochan-web/nicheone/shrines/monster-catching/pokemon/scripts/controls.js?v=atlas"></script>
+    <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/shrines/atlas.css">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/atlas/kanto.webp">
+    <script>
+      if (!location.hash || location.hash === "#map") {
+        document.documentElement.classList.add('atlas-boot');
+        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      }
+    </script>
+    <script defer src="/Lochan-web/Home/assets/vendor/gsap.min.js"></script>
+    <script type="module" src="/Lochan-web/nicheone/shrines/scripts/atlas.js"></script>
   </head>
-  <body class="pokemon-shrine-home">
+  <body data-atlas="kanto" class="pokemon-shrine-home">
     <div id="header">
       <div id="sections">
         <a href="games/overview">
-          <img class="games-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <img loading="lazy" class="games-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
           <span>Games</span>
-          <img class="games-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <img loading="lazy" class="games-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
         </a>
         <a href="favourites/pokemon">
-          <img class="favourites-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
+          <img loading="lazy" class="favourites-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
           <span>Favourites</span>
-          <img class="favourites-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
+          <img loading="lazy" class="favourites-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/wacan.png" />
         </a>
         <a href="misc/trainer-card">
-          <img class="misc-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
+          <img loading="lazy" class="misc-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
           <span>Misc</span>
-          <img class="misc-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
+          <img loading="lazy" class="misc-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/payapa.png" />
         </a>
         <a href="friend-areas">
-          <img class="friendareas-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
+          <img loading="lazy" class="friendareas-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
           <span>Friend Areas</span>
-          <img class="friendareas-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
+          <img loading="lazy" class="friendareas-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/sitrus.png" />
         </a>
         <a href="berry-garden/">
-          <img class="berrygarden-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/kee.png" />
+          <img loading="lazy" class="berrygarden-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/kee.png" />
           <span>Berry Garden</span>
-          <img class="berrygarden-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/kee.png" />
+          <img loading="lazy" class="berrygarden-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/kee.png" />
         </a>
         <a href="maps/">
-          <img class="maps-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
+          <img loading="lazy" class="maps-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
           <span>Maps</span>
-          <img class="maps-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
+          <img loading="lazy" class="maps-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/bluk.png" />
         </a>
         <a href="team-base/">
-          <img class="teambase-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <img loading="lazy" class="teambase-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
           <span>Team Base</span>
-          <img class="teambase-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
+          <img loading="lazy" class="teambase-icon" alt="" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/berry-icons/chesto.png" />
         </a>
       </div>
       <div id="theme">
         <button id="theme-menu-btn" onclick="toggleThemeMenu()">
-          <img id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
+          <img loading="lazy" id="selected-theme-icon" title="Theme" alt="Selected theme: skitty" src="/Lochan-web/nicheone/assets/shrines/pokemon/landing/pokemon-icons/skitty.png" />
         </button>
         <div id="theme-menu">
         </div>
@@ -100,6 +97,6 @@
   </body>
   <script>
     initPage();
-    initHome();
+    if (location.hash === "#collection") initHome();
   </script>
 </html>

@@ -448,8 +448,9 @@ function loadThemeList () {
 }
 
 function presetTheme () {
-  const previousTheme = localStorage.getItem(THEME_STORAGE_KEY) || 'bulbasaur';
-  theme = previousTheme;
+  let previousTheme
+  try { previousTheme = localStorage.getItem(THEME_STORAGE_KEY) } catch {}
+  theme = THEME_NAMES.includes(previousTheme) ? previousTheme : 'bulbasaur';
 
   changeTheme(theme, true);
 }
@@ -537,7 +538,7 @@ function changeTheme (newTheme, isInit) {
   }
 
   // Save it for future visits
-  localStorage.setItem(THEME_STORAGE_KEY, theme);
+  try { localStorage.setItem(THEME_STORAGE_KEY, theme); } catch {}
 
   if (!isInit) {
     toggleThemeMenu();

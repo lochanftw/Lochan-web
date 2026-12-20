@@ -3,29 +3,42 @@
   <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Niche - Shadow Fighter Shrine</title>
+    <title>Niche - Shadow Fight Shrine</title>
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/shadow-fighter.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/atlas.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/worlds.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/arcade.js">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
     <script src="/Lochan-web/nicheone/shrines/scripts/showcase.js"></script>
+    <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/shrines/atlas.css">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/atlas/dojo.webp">
+    <script>
+      if (!location.hash || location.hash === "#map") {
+        document.documentElement.classList.add('atlas-boot');
+        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      }
+    </script>
+    <script defer src="/Lochan-web/Home/assets/vendor/gsap.min.js"></script>
+    <script type="module" src="/Lochan-web/nicheone/shrines/scripts/atlas.js"></script>
   </head>
-  <body class="shrine-universe sf-page has-medallion-hub">
+  <body data-atlas="dojo" class="shrine-universe sf-page has-medallion-hub">
     <section class="medallion-hub" aria-label="Shadow Fighter Shrine">
       <h1>Shadow Fighter Shrine</h1>
       <div class="medallion-list">
         <a class="medallion-card" href="#tab-dojo" data-open-tab="dojo">
-          <img src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/ninja-sai.png" alt="Dojo Arena" />
+          <img loading="lazy" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/ninja-sai.png" alt="Dojo Arena" />
           <span class="medallion-name">Dojo Arena</span>
         </a>
         <a class="medallion-card" href="#tab-arsenal" data-open-tab="arsenal">
-          <img src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/sai.png" alt="Blacksmith Armory" />
+          <img loading="lazy" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/sai.png" alt="Blacksmith Armory" />
           <span class="medallion-name">Armory</span>
         </a>
         <a class="medallion-card" href="#tab-bosses" data-open-tab="bosses">
-          <img class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/silhouette-hero.png" alt="Demon Seals" />
+          <img loading="lazy" class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/silhouette-hero.png" alt="Demon Seals" />
           <span class="medallion-name">Demon Seals</span>
         </a>
       </div>
@@ -36,7 +49,7 @@
       <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Shadow Fighter Shrine</button>
       <header class="shrine-topbar">
         <div class="shrine-brand">
-          <img class="shrine-logo-img" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/ninja-sai.png" alt="Shadow Fighter Crest" />
+          <img loading="lazy" class="shrine-logo-img" src="/Lochan-web/nicheone/assets/shrines/shadow-fighter/ninja-sai.png" alt="Shadow Fighter Crest" />
           <div class="shrine-title-group">
             <span class="shrine-eyebrow">SHRINE 05 // CRIMSON ECLIPSE DOJO</span>
             <h1>Shadow Fighter</h1>
@@ -140,7 +153,7 @@
           const card = document.createElement('button');
           card.type = 'button';
           card.className = `sf-tile roster-card${w.id === selectedWeapon.id ? ' selected' : ''}`;
-          card.innerHTML = `<div class="sf-tile-thumb"><img src="${w.img}" alt="${w.name}" decoding="async" /></div><p class="roster-name">${w.name}</p><p class="roster-meta">${w.style}</p>`;
+          card.innerHTML = `<div class="sf-tile-thumb"><img loading="lazy" src="${w.img}" alt="${w.name}" decoding="async" /></div><p class="roster-name">${w.name}</p><p class="roster-meta">${w.style}</p>`;
           card.addEventListener('click', () => {
             selectedWeapon = w;
             playShrineTone(420, 0.06, 'sawtooth', 0.03);
@@ -256,7 +269,7 @@
           b.addEventListener('click', () => triggerMove(b.dataset.move));
         });
         document.addEventListener('keydown', (e) => {
-          if (!document.getElementById('tab-dojo').classList.contains('active')) return;
+          if (!document.body.classList.contains('shrine-section-open') || !document.getElementById('tab-dojo').classList.contains('active')) return;
           const k = e.key.toLowerCase();
           if (k === 'j') triggerMove('slash');
           else if (k === 'k') triggerMove('kick');
@@ -265,7 +278,7 @@
         });
 
         function renderFrame () {
-          if (document.hidden || !document.getElementById('tab-dojo').classList.contains('active')) {
+          if (document.hidden || !document.body.classList.contains('shrine-section-open') || !document.getElementById('tab-dojo').classList.contains('active')) {
             setTimeout(() => requestAnimationFrame(renderFrame), 250);
             return;
           }

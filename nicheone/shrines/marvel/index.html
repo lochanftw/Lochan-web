@@ -3,29 +3,42 @@
   <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Niche - Marvel Shrine</title>
+    <title>Niche - Avengers Shrine</title>
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/showcase.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/marvel.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/shrines/medallion-hub.css" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/atlas.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/worlds.js">
+    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/arcade.js">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
     <script src="/Lochan-web/nicheone/shrines/scripts/showcase.js"></script>
+    <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/shrines/atlas.css">
+    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/atlas/city.webp">
+    <script>
+      if (!location.hash || location.hash === "#map") {
+        document.documentElement.classList.add('atlas-boot');
+        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      }
+    </script>
+    <script defer src="/Lochan-web/Home/assets/vendor/gsap.min.js"></script>
+    <script type="module" src="/Lochan-web/nicheone/shrines/scripts/atlas.js"></script>
   </head>
-  <body class="shrine-universe mv-page has-medallion-hub">
+  <body data-atlas="city" class="shrine-universe mv-page has-medallion-hub">
     <section class="medallion-hub" aria-label="Marvel Shrine">
       <h1>Marvel Shrine</h1>
       <div class="medallion-list">
         <a class="medallion-card" href="#tab-squad" data-open-tab="squad">
-          <img class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/marvel/spider-man.png" alt="Avengers Squad" />
+          <img loading="lazy" class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/marvel/spider-man.png" alt="Avengers Squad" />
           <span class="medallion-name">Avengers</span>
         </a>
         <a class="medallion-card" href="#tab-squad" data-open-tab="squad">
-          <img class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/marvel/iron-man.png" alt="Iron Lab" />
+          <img loading="lazy" class="medallion-img-cover" src="/Lochan-web/nicheone/assets/shrines/marvel/iron-man.png" alt="Iron Lab" />
           <span class="medallion-name">Strike Squad</span>
         </a>
         <a class="medallion-card" href="#tab-stones" data-open-tab="stones">
-          <img src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-a.png" alt="Infinity Stones Vault" />
+          <img loading="lazy" src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-a.png" alt="Infinity Stones Vault" />
           <span class="medallion-name">Stones Vault</span>
         </a>
       </div>
@@ -36,7 +49,7 @@
       <button type="button" id="hub-return-btn" class="hub-return-btn">← Back to Marvel Shrine</button>
       <header class="shrine-topbar">
         <div class="shrine-brand">
-          <img class="shrine-logo-img" src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-logo.png" alt="Marvel Avengers" />
+          <img loading="lazy" class="shrine-logo-img" src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-logo.png" alt="Marvel Avengers" />
           <div class="shrine-title-group">
             <span class="shrine-eyebrow">SHRINE 07 // STARK MULTIVERSE CONSOLE</span>
             <h1>Marvel Multiverse</h1>
@@ -98,7 +111,7 @@
             </div>
             <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;flex-wrap:wrap;">
               <div class="mv-gauntlet-ring" aria-hidden="true">
-                <img src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-a.png" alt="" />
+                <img loading="lazy" src="/Lochan-web/nicheone/assets/shrines/marvel/avengers-a.png" alt="" />
               </div>
               <p style="margin:0;color:rgba(226,232,240,0.85);max-width:520px;line-height:1.5;">
                 Activate any of the six primordial Infinity Singularities below to inspect its cosmic resonance across Earth-616 and Earth-199999.
@@ -149,7 +162,7 @@
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = `mv-hero-tile roster-card${inSquad ? ' selected' : ''}`;
-          btn.innerHTML = `<div class="mv-hero-frame"><img src="${h.img}" alt="${h.name}" decoding="async" /></div><p class="roster-name">${h.name}</p><p class="roster-meta">${h.alias}</p>`;
+          btn.innerHTML = `<div class="mv-hero-frame"><img loading="lazy" src="${h.img}" alt="${h.name}" decoding="async" /></div><p class="roster-name">${h.name}</p><p class="roster-meta">${h.alias}</p>`;
           btn.addEventListener('click', () => {
             if (inSquad) squad = squad.filter((x) => x !== h.key);
             else if (squad.length < 4) squad.push(h.key);
