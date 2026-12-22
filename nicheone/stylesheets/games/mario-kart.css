@@ -2,15 +2,56 @@
   position: absolute;
   top: -86px;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  text-decoration: none;
+  gap: 12px;
 }
 
 #mk-title img {
+  display: block;
   width: 240px;
   height: auto;
   filter: drop-shadow(3px 3px 0 rgba(0, 0, 0, 0.45));
+}
+
+#mk-title .mk-map-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  flex: none;
+  padding: 4px 10px;
+  border: 1px solid #86afff;
+  border-radius: 6px;
+  background: #0b163d;
+  color: white;
+  font: 700 14px/1.2 var(--font-mono);
+  text-decoration: none;
+}
+
+#mk-title .mk-map-link:hover {
+  background: #d6ff2b;
+  color: #0b163d;
+}
+
+@media (max-width: 900px), (max-height: 620px), (pointer: coarse) {
+  #mk-title {
+    position: static;
+    grid-area: 1 / 2 / auto / -1;
+    justify-self: end;
+    min-width: 0;
+    gap: 6px;
+  }
+
+  #mk-title img {
+    width: min(26vw, 150px);
+    max-height: 54px;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 540px) and (orientation: portrait) {
+  body.mk-race-page {
+    justify-content: flex-start;
+  }
 }
 
 .mk-game-container {
@@ -46,10 +87,19 @@
   display: none;
 }
 
-.mk-logo-badge {
-  width: 175px;
-  height: auto;
-  margin-bottom: 6px;
+#switch-screen #mk-menu-overlay.mk-ready {
+  inset: 0 0 auto;
+  padding-block: 12px;
+  background: linear-gradient(#081138d9, transparent);
+}
+
+.mk-game-container:has(.mk-overlay:not(.hidden)) :is(.mk-top-bar, .mk-hud-controls) {
+  visibility: hidden;
+}
+
+.mk-ready :is(.mk-driver-grid, .mk-subtitle),
+#mk-menu-overlay:not(.mk-ready) #mk-driver-select {
+  display: none;
 }
 
 .mk-subtitle {
