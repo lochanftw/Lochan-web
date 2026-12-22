@@ -2,12 +2,12 @@
 // Each stop has a title, a short subject heading, a local illustration and a field entry.
 export const worlds = {
   island: {
-    title: 'Animal Crossing', region: 'Summer island', path: 'animal-crossing', color: '#7ff1b6',
+    title: 'Animal Crossing', region: 'Summer island', path: 'animal-crossing', mapPath: 'animal-crossing/map', color: '#7ff1b6',
     game: 'Pier fishing', goal: 'Cast your line. Wait for the float to sink, then reel in. Catch three fish before you miss three bites.',
     art: 'animal-crossing/icons', hub: [85, 48],
     links: [
       ['Play in town','/Lochan-web/nicheone/games/animal-crossing/','/Lochan-web/nicheone/assets/games/ac-leaf.png'],
-      ['Radio','radio/','/Lochan-web/nicheone/assets/shrines/animal-crossing/radio_button.png'],
+      ['Radio','/Lochan-web/nicheone/shrines/animal-crossing/','/Lochan-web/nicheone/assets/shrines/animal-crossing/radio_button.png'],
       ['My island','/Lochan-web/nicheone/gallery/animal-crossing-nh/','/Lochan-web/nicheone/assets/shrines/animal-crossing/island_screenshots_button.png'],
       ['My sprites','/Lochan-web/nicheone/gallery/sprites/','/Lochan-web/nicheone/assets/shrines/animal-crossing/sprites_button.png']
     ],

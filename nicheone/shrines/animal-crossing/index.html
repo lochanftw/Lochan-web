@@ -1,60 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head lang="en"><meta name="referrer" content="no-referrer">
+  <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shrine dedicated to Animal Crossing">
-    <meta name="keywords" content="animal crossing, shrine">
+    <meta name="description" content="Listen to Animal Crossing music and explore the island.">
+    <meta name="keywords" content="animal crossing, animal, crossing, radio, nintendo">
     <meta name="author" content="Kolala">
     <title>Niche - Animal Crossing Shrine</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/Lochan-web/nicheone/stylesheets/shrines/animal-crossing/landing.css" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/atlas.js?v=tiles-1">
-    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/worlds.js?v=tiles-1">
-    <link rel="modulepreload" href="/Lochan-web/nicheone/shrines/scripts/arcade.js?v=touch-2">
-    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
-    <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/shrines/atlas.css?v=tiles-1">
-    <link rel="preload" as="image" href="/Lochan-web/nicheone/assets/shrines/atlas/island.png">
     <script>
-      if (!location.hash || location.hash === "#map") {
-        document.documentElement.classList.add('atlas-boot');
-        setTimeout(() => document.documentElement.classList.remove('atlas-boot'), 2600);
+      // Keep the older map and field guide deep links working.
+      const shrineURL = new URL(location.href);
+      if (shrineURL.hash === '#map' || shrineURL.searchParams.has('stop')) {
+        const mapURL = new URL('./map/', shrineURL);
+        mapURL.search = shrineURL.search;
+        location.replace(mapURL);
       }
     </script>
-    <script defer src="/Lochan-web/Home/assets/vendor/gsap.min.js"></script>
-    <script type="module" src="/Lochan-web/nicheone/shrines/scripts/atlas.js?v=tiles-1"></script>
+    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/animal-crossing/radio.css?v=shrine-radio" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
+    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/data.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/video-controls.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/music-controls.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/island-music.js"></script>
+    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/album-music.js"></script>
   </head>
-  <body data-atlas="island">
-    <h1>Animal Crossing Shrine</h1>
-    <div id="pages-list">
-      <a class="page-link" id="radio" href="/Lochan-web/nicheone/shrines/animal-crossing/radio">
-        <img loading="lazy"
-          alt="Link to the Animal Crossing music player."
-          height="200"
-          src="/Lochan-web/nicheone/assets/shrines/animal-crossing/radio_button.png"
-        />
-        <span class="page-name">Radio</span>
-      </a>
-      <a class="page-link" id="acnh-island" href="/Lochan-web/nicheone/gallery/animal-crossing-nh">
-        <img loading="lazy"
-          alt="Link to my Animal Crossing New Horizon island gallery."
-          height="250"
-          src="/Lochan-web/nicheone/assets/shrines/animal-crossing/island_screenshots_button.png"
-        />
-        <span class="page-name">My Island</span>
-      </a>
-      <a class="page-link" id="ac-sprites" href="/Lochan-web/nicheone/gallery/sprites">
-        <img loading="lazy"
-          alt="Link to my custom Animal Crossing sprites."
-          height="250"
-          src="/Lochan-web/nicheone/assets/shrines/animal-crossing/sprites_button.png"
-        />
-        <span class="page-name">My Sprites</span>
-      </a>
-    </div>
+  <body class="animal-crossing-radio">
+    <main class="ac-radio">
+      <header class="ac-radio-header">
+        <h1>Animal Crossing Radio</h1>
+        <nav class="ac-radio-links" aria-label="Shrine navigation">
+          <a href="./map/">World map <span aria-hidden="true">&#8599;</span></a>
+          <a href="/Lochan-web/nicheone/shrines/">All shrines</a>
+        </nav>
+      </header>
+      <div id="radio-container">
+        <div id="video-player">
+          <img id="gif-playing" width="800" alt="" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/the-roost.webp" />
+          <div id="video-controls">
+            <button class="gif-button" onclick="prevGif()">
+              <img alt="Previous GIF" title="Previous GIF" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+              <span>Prev GIF</span>
+            </button>
+            <button class="gif-button" onclick="nextGif()">
+              <span>Next GIF</span>
+              <img alt="Next GIF" title="Next GIF" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/next-icon.svg" />
+            </button>
+          </div>
+
+          <div id="loading-text"><p>Loading track…</p></div>
+        </div>
+        <div id="music-player">
+          <div id="music-types">
+            <button id="type-island" class="music-type-button active" onclick="changeMusicType('island')">
+              <img alt="" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/palm-icon.png" width="32" />
+              <span>Island</span>
+            </button>
+            <button id="type-album" class="music-type-button" onclick="changeMusicType('album')">
+              <img alt="" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/music-icon.png" width="32" />
+              <span>Albums</span>
+            </button>
+          </div>
+          <div id="music-controls">
+            <div id="track-controls">
+              <div id="control-buttons">
+                <button id="control-prev" class="control-button" onclick="playPrevTrack()">
+                  <img alt="Previous track" title="Previous track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
+                </button>
+                <button id="control-play" class="control-button" onclick="playPauseTrack()">
+                  <img alt="Play" title="Play" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/play-icon.svg" />
+                </button>
+                <button id="control-pause" class="control-button hidden" onclick="playPauseTrack()">
+                  <img alt="Pause" title="Pause" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/pause-icon.svg" />
+                </button>
+                <button id="control-next" class="control-button" onclick="playNextTrack()">
+                  <img alt="Next track" title="Next track" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/next-icon.svg" />
+                </button>
+              </div>
+              <p id="control-track-name" aria-live="polite">Choose a track or press Play.</p>
+            </div>
+            <div id="play-mode-buttons">
+              <button id="play-mode-playAll" class="play-mode-button" onclick="changePlayMode('playAll')">
+                <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/singing-icon.png" />
+                <span>Play all</span>
+              </button>
+              <button id="play-mode-repeat" class="play-mode-button" onclick="changePlayMode('repeat')">
+                <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/heart-icon.png" />
+                <span>Repeat</span>
+              </button>
+              <button id="play-mode-randomize" class="play-mode-button" onclick="changePlayMode('randomize')">
+                <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/question-icon.png" />
+                <span>Randomize</span>
+              </button>
+            </div>
+          </div>
+          <div id="general-music-controls">
+            <div id="island-music-controls" class="specific-music-controls">
+              <p>Choose the time and weather:</p>
+              <div id="weather-buttons">
+                <button id="weather-sunny" class="weather-button" onclick="changeWeather('sunny')">
+                  <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/orange-cosmos-icon.png" />
+                  <span>Sunny</span>
+                </button>
+                <button id="weather-rainy" class="weather-button" onclick="changeWeather('rainy')">
+                  <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/blue-pansy-icon.png" />
+                  <span>Rainy</span>
+                </button>
+                <button id="weather-snowy" class="weather-button" onclick="changeWeather('snowy')">
+                  <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/white-windflower-icon.png" />
+                  <span>Snowy</span>
+                </button>
+              </div>
+              <div id="clock-container">
+                <div id="am-pm-buttons">
+                  <button id="button-am" class="am-pm-button" onclick="changeAmPm('am')">
+                    <span>AM</span>
+                  </button>
+                  <button id="button-pm" class="am-pm-button" onclick="changeAmPm('pm')">
+                    <span>PM</span>
+                  </button>
+                </div>
+                <div id="clock-outline">
+                  <div id="clock-background-outline"></div>
+                  <div id="clock-background"></div>
+                  <div id="inner-decor-outline"></div>
+                  <div id="inner-decor-background" class="clock-am"></div>
+                  <img id="am-pm-icon" alt="" width="72" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/sun-icon.png" />
+                  <span id="minute-hand">↑</span>
+                  <span id="hour-hand" class="hour-7">➙</span>
+                  <button id="button-1" class="hour-button" onclick="changeTime(1)">1</button>
+                  <button id="button-2" class="hour-button" onclick="changeTime(2)">2</button>
+                  <button id="button-3" class="hour-button" onclick="changeTime(3)">3</button>
+                  <button id="button-4" class="hour-button" onclick="changeTime(4)">4</button>
+                  <button id="button-5" class="hour-button" onclick="changeTime(5)">5</button>
+                  <button id="button-6" class="hour-button" onclick="changeTime(6)">6</button>
+                  <button id="button-7" class="hour-button" onclick="changeTime(7)">7</button>
+                  <button id="button-8" class="hour-button" onclick="changeTime(8)">8</button>
+                  <button id="button-9" class="hour-button" onclick="changeTime(9)">9</button>
+                  <button id="button-10" class="hour-button" onclick="changeTime(10)">10</button>
+                  <button id="button-11" class="hour-button" onclick="changeTime(11)">11</button>
+                  <button id="button-12" class="hour-button" onclick="changeTime(0)">12</button>
+                </div>
+              </div>
+            </div>
+            <div id="album-music-controls" class="specific-music-controls hidden">
+              <div>
+                <p>Choose a style:</p>
+                <div id="variant-buttons">
+                  <button id="variant-vocals" class="variant-button" onclick="changeVariant('vocals')">
+                    <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/k.k.-slider-icon.png" />
+                    <span>Vocals</span>
+                  </button>
+                  <button id="variant-instrumental" class="variant-button" onclick="changeVariant('instrumental')">
+                    <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/ocarina-icon.png" />
+                    <span>Instrumental</span>
+                  </button>
+                  <button id="variant-music-box" class="variant-button" onclick="changeVariant('music-box')">
+                    <img alt="" width="32" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/light-blue-star-icon.png" />
+                    <span>Music Box</span>
+                  </button>
+                </div>
+              </div>
+              <div>
+                <p>Choose an album:</p>
+                <div id="album-list">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="background-image"></div>
+    <script>
+      initPage();
+      renderAlbumCovers();
+      initVideoUI();
+      initMusicUI();
+    </script>
   </body>
-  <script>
-    initPage();
-  </script>
 </html>

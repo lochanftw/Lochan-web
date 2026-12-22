@@ -1,4 +1,4 @@
-import { worlds } from './worlds.js?v=tiles-1'
+import { worlds } from './worlds.js?v=radio-1'
 import { makeArcade } from './arcade.js?v=touch-2'
 
 const id = document.body.dataset.atlas
@@ -85,7 +85,7 @@ const results = find('.at-results')
 const ordered = hub ? names : [world,...names.filter(w=>w!==world)]
 const catalog = ordered.flatMap(w => w.stops.map(([, , title, subject, , text],i) => {
   const item = document.createElement('a')
-  item.href = root + w.path + '/?stop=' + (i+1)
+  item.href = root + (w.mapPath || w.path) + '/?stop=' + (i+1)
   item.innerHTML = `<small>${w.title} / ${subject}</small><b>${title} ↗</b><p>${text}</p>`
   if (w === world) item.addEventListener('click',e=>{
     if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return
