@@ -1,4 +1,4 @@
-import { worlds } from './worlds.js?v=radio-1'
+import { worlds } from './worlds.js?v=racing-1'
 import { makeArcade } from './arcade.js?v=touch-2'
 
 const id = document.body.dataset.atlas

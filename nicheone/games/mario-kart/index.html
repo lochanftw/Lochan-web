@@ -7,15 +7,15 @@
     <title>Niche - Mario Kart Grand Prix</title>
     <link href="/style.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/stylesheets/games/landing.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/stylesheets/games/mario-kart.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/stylesheets/games/mario-kart.css?v=racing-1" rel="stylesheet" type="text/css" media="all" />
     <link rel="icon" href="/assets/niche-icon.png?v=3" type="image/png">
     <script src="/scripts/common.js?v=android-1"></script>
     <link rel="modulepreload" href="/scripts/game-canvas.js?v=android-1">
-    <script type="module" src="/games/mario-kart/mario-kart.js?v=android-1"></script>
+    <script type="module" src="/games/mario-kart/mario-kart.js?v=racing-1"></script>
     <link rel="stylesheet" href="/stylesheets/games/mobile-console.css">
     <script defer src="/scripts/mobile-console.js"></script>
   </head>
-  <body>
+  <body class="mk-race-page">
     <div id="switch">
       <img
         id="switch-frame"
@@ -23,9 +23,12 @@
         src="/assets/games/switch-frame.png"
         width="850"
       />
-      <a id="mk-title" href="/games" title="Back to Games Hub">
-        <img src="/assets/shrines/mario-kart/logo.png" alt="Mario Kart Grand Prix — Back to Games" />
-      </a>
+      <nav id="mk-title" aria-label="Mario Kart navigation">
+        <a href="/games/" title="Back to Games Hub">
+          <img src="/assets/shrines/mario-kart/logo.png" alt="Mario Kart Grand Prix — Back to Games" />
+        </a>
+        <a class="mk-map-link" href="/shrines/mario-kart/map/">World map</a>
+      </nav>
 
       <div id="switch-screen">
         <div class="mk-game-container">
@@ -47,12 +50,12 @@
           </div>
 
           <!-- Driver Selection Menu -->
-          <div id="mk-menu-overlay" class="mk-overlay">
-            <img class="mk-logo-badge" src="/assets/shrines/mario-kart/logo.png" alt="Mario Kart" />
-            <p class="mk-subtitle">Select Your Racer // 3-Lap Circuit</p>
+          <div id="mk-menu-overlay" class="mk-overlay mk-ready">
+            <p class="mk-subtitle">Select your racer</p>
             <div id="mk-driver-grid" class="mk-driver-grid"></div>
             <div class="mk-btn-row">
               <button type="button" id="mk-start-btn" class="mk-btn" disabled>Loading…</button>
+              <button type="button" id="mk-driver-select" class="mk-btn mk-btn--secondary">Choose driver</button>
             </div>
           </div>
 

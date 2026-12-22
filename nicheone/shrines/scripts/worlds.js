@@ -60,7 +60,7 @@ export const worlds = {
     ]
   },
   circuit: {
-    title: 'Mario Kart', region: 'Riverside circuit', path: 'mario-kart', color: '#ffda58',
+    title: 'Mario Kart', region: 'Riverside circuit', path: 'mario-kart', mapPath: 'mario-kart/map', color: '#ffda58',
     game: 'Lane shift', goal: 'Steer the blue racer through the gaps. Dodge twelve barriers with three lives. Use the left and right buttons or arrow keys.',
     art: 'mario-kart', hub: [49,45],
     links: [

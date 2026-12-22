@@ -181,7 +181,8 @@ import { fitGameCanvas } from '/scripts/game-canvas.js?v=android-1';
     state.phase = 'menu';
     stopRaceLoop();
     document.getElementById('mk-finish-overlay')?.classList.add('hidden');
-    document.getElementById('mk-menu-overlay')?.classList.remove('hidden');
+    document.getElementById('mk-menu-overlay')?.classList.remove('hidden', 'mk-ready');
+    document.querySelector('.mk-driver-card.selected')?.focus({ preventScroll: true });
     render();
   }
 
@@ -666,6 +667,7 @@ import { fitGameCanvas } from '/scripts/game-canvas.js?v=android-1';
 
     document.getElementById('mk-restart-btn')?.addEventListener('click', startRace);
     document.getElementById('mk-menu-btn')?.addEventListener('click', backToMenu);
+    document.getElementById('mk-driver-select')?.addEventListener('click', backToMenu);
     document.getElementById('mk-boost-btn')?.addEventListener('click', useHeldItem);
     document.getElementById('mk-sound-btn')?.addEventListener('click', (e) => {
       audioEnabled = !audioEnabled;
