@@ -66,7 +66,7 @@ function deferredAudio (url) {
 const PAGES = [
   { title: 'Home', path: '/' },
   { title: 'Games I Played', path: '/my-games' },
-  { title: 'About Me', path: '/about-me/' },
+  { title: 'About Me', path: '/about-me' },
   { title: 'Games You Can Play', path: '/games' },
   { title: 'Shrines', path: '/shrines' },
   { title: 'Gallery', path: '/gallery' },
@@ -128,7 +128,7 @@ function initNav () {
   const currentPath = getNichePath();
   PAGES.forEach((page, idx) => {
     const navLink = document.createElement('a');
-    navLink.href = page.path === '/' ? siteBase + '/nicheone/' : nicheBase + page.path;
+    navLink.href = page.path === '/' ? siteBase + '/nicheone/' : nicheBase + page.path + '/';
     navLink.innerText = page.title;
     navLink.dataset.index = String(idx + 1).padStart(2, '0');
     navLink.style.setProperty('--nav-i', String(idx));

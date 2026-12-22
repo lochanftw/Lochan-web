@@ -235,7 +235,7 @@
   #switch {
     position: relative;
     aspect-ratio: 1257 / 545;
-    background: url("/Lochan-web/nicheone/assets/games/switch-frame.png") center / contain no-repeat;
+    background: url("/Lochan-web/nicheone/assets/games/switch-frame.webp") center / contain no-repeat;
     filter: drop-shadow(0 12px 18px #23382145);
   }
 

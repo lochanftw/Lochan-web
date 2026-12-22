@@ -19,34 +19,39 @@
     return 0.14 + clamp((distance - 0.72) / 0.65) * 0.86;
   }
 
-  function prepareWaves(columns, mirrored) {
+  function prepareWaves(columns, rows, mirrored) {
     const bands = 6;
-    const curves = new Float32Array(columns * bands);
-    const echoes = new Float32Array(columns);
+    const strengths = new Float32Array(columns * rows);
     const weights = Array.from({ length: bands }, (_, line) => 0.54 + 0.39 * Math.sin((line + 1) * Math.PI / 7));
+    const lastRow = rows - 1;
+
+    function addBand(column, center, radius, weight) {
+      const first = Math.max(0, Math.ceil((center - radius) * lastRow));
+      const last = Math.min(lastRow, Math.floor((center + radius) * lastRow));
+      for (let row = first; row <= last; row += 1) {
+        const cell = row * columns + column;
+        const ridge = (1 - Math.abs(row / lastRow - center) / radius) * weight;
+        if (ridge > strengths[cell]) strengths[cell] = ridge;
+      }
+    }
 
     return {
       update(time) {
+        strengths.fill(0);
         for (let column = 0; column < columns; column += 1) {
           const normalized = column / (columns - 1);
           const x = mirrored ? 1 - normalized : normalized;
           const envelope = 0.45 + 0.55 * Math.sin(x * Math.PI);
           for (let line = 0; line < bands; line += 1) {
-            curves[column * bands + line] = 0.59 + (line - 2.5) * 0.037
+            const center = 0.59 + (line - 2.5) * 0.037
               + envelope * (0.14 * Math.sin(tau * (x * 1.13 + line * 0.051 - time * 0.115))
               + 0.062 * Math.sin(tau * (x * 2.45 - line * 0.038 + time * 0.088)));
+            addBand(column, center, 0.038, weights[line]);
           }
-          echoes[column] = 0.20 + 0.045 * Math.sin(tau * (x * 2 - 0.22 + time * 0.14));
+          addBand(column, 0.20 + 0.045 * Math.sin(tau * (x * 2 - 0.22 + time * 0.14)), 0.029, 0.45);
         }
+        return strengths;
       },
-      sample(column, y) {
-        let strength = clamp(1 - Math.abs(y - echoes[column]) / 0.029) * 0.45;
-        for (let line = 0; line < bands; line += 1) {
-          const ridge = clamp(1 - Math.abs(y - curves[column * bands + line]) / 0.038);
-          strength = Math.max(strength, ridge * weights[line]);
-        }
-        return strength;
-      }
     };
   }
 
@@ -56,6 +61,7 @@
   }));
 
   function resizeFields() {
+    let resized = false;
     for (const field of fields) {
       if (!field.element.clientWidth || !field.element.clientHeight) continue;
 
@@ -64,9 +70,10 @@
       const rows = Math.max(2, Math.floor(field.element.clientHeight / (font * 1.25)));
       if (columns === field.columns && rows === field.rows) continue;
 
+      resized = true;
       field.columns = columns;
       field.rows = rows;
-      field.pattern = prepareWaves(columns, field.mirrored);
+      field.pattern = prepareWaves(columns, rows, field.mirrored);
       field.weights = new Float32Array(columns * rows);
       field.specks = new Uint8Array(columns * rows);
 
@@ -80,21 +87,20 @@
         }
       }
     }
-    drawFields();
+    if (resized && !intro.open && (paused || reducedMotion.matches)) drawFields();
   }
 
   function drawFields() {
     for (const { element, columns, rows, pattern, weights, specks } of fields) {
       if (!pattern) continue;
 
-      pattern.update(elapsed);
+      const strengths = pattern.update(elapsed);
       const lines = [];
       for (let row = 0; row < rows; row += 1) {
-        const y = row / (rows - 1);
         let line = "";
         for (let column = 0; column < columns; column += 1) {
           const cell = row * columns + column;
-          const tone = Math.round(pattern.sample(column, y) * weights[cell]);
+          const tone = Math.round(strengths[cell] * weights[cell]);
           line += tone === 0 && specks[cell] ? "." : ramp[tone];
         }
         lines.push(line.trimEnd());
@@ -120,6 +126,7 @@
     if (paused || reducedMotion.matches || document.hidden || introCoversHome) {
       cancelAnimationFrame(frame);
       frame = 0;
+      if (reducedMotion.matches && !intro.open) drawFields();
       return;
     }
     if (!frame) {

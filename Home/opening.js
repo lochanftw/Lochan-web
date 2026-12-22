@@ -21,30 +21,40 @@
   const tileExit = 2.36;
   const fadeDuration = 0.88;
   const duration = tileExit + fadeDuration;
+  const compact = matchMedia("(pointer: coarse)").matches;
+  const tileColumns = compact ? 6 : 8;
+  const tileRows = compact ? 4 : 6;
   let timeline;
   let replaying = false;
+  let frames;
+  let cells;
 
-  for (let index = 0; index < 9; index += 1) {
-    const frame = document.createElement("div");
-    const firstWord = document.createElement("span");
-    const secondWord = document.createElement("span");
-    frame.className = "tunnel-frame";
-    firstWord.textContent = "Two";
-    secondWord.textContent = "Worlds.";
-    frame.append(firstWord, secondWord);
-    tunnel.append(frame);
+  function prepareOpening() {
+    if (frames) return;
+    const frameCount = compact ? 6 : 9;
+    frames = Array.from({ length: frameCount }, () => {
+      const frame = document.createElement("div");
+      const firstWord = document.createElement("span");
+      const secondWord = document.createElement("span");
+      frame.className = "tunnel-frame";
+      firstWord.textContent = "Two";
+      secondWord.textContent = "Worlds.";
+      frame.append(firstWord, secondWord);
+      return frame;
+    });
+    tunnel.append(...frames);
+
+    tiles.style.setProperty("--columns", tileColumns);
+    tiles.style.setProperty("--rows", tileRows);
+    cells = Array.from({ length: tileColumns * tileRows }, (_, index) => {
+      const tile = document.createElement("div");
+      tile.className = "film-cell";
+      const colors = index % tileColumns < tileColumns / 2 ? blueTiles : redTiles;
+      tile.style.setProperty("--cell", colors[(index + Math.floor(index / tileColumns)) % colors.length]);
+      return tile;
+    });
+    tiles.append(...cells);
   }
-
-  for (let index = 0; index < 48; index += 1) {
-    const tile = document.createElement("div");
-    tile.className = "film-cell";
-    const colors = index % 8 < 4 ? blueTiles : redTiles;
-    tile.style.setProperty("--cell", colors[(index + Math.floor(index / 8)) % colors.length]);
-    tiles.append(tile);
-  }
-
-  const frames = Array.from(tunnel.children);
-  const cells = Array.from(tiles.children);
 
   function closeOpening() {
     if (!intro.open) return;
@@ -60,23 +70,26 @@
   function playOpening(fromReplay = false) {
     if (reducedMotion.matches || intro.open) return;
 
+    prepareOpening();
     replaying = fromReplay;
+    const depth = index => index * 8 / (frames.length - 1);
     gsap.set(intro, { opacity: 1 });
     gsap.set(tunnel, { opacity: 1 });
     gsap.set(frames, {
-      scale: index => 0.14 + (index ** 1.75) * 0.032,
-      rotation: index => -20 + index * 5,
-      opacity: index => 0.34 + index * 0.075
+      scale: index => 0.14 + (depth(index) ** 1.75) * 0.032,
+      rotation: index => -20 + depth(index) * 5,
+      opacity: index => 0.34 + depth(index) * 0.075
     });
     gsap.set(cells, { scale: 0, opacity: 0, rotation: -22 });
     gsap.set(progress, { scaleX: 0 });
-    const tileOrder = { grid: [6, 8], from: "center", amount: 0.55 };
+    const tileGrid = [tileRows, tileColumns];
+    const tileOrder = { grid: tileGrid, from: "center", amount: 0.55 };
     timeline = gsap.timeline({ paused: true, onComplete: closeOpening });
     timeline
       .to(progress, { scaleX: 1, duration, ease: "none" }, 0)
       .to(frames, {
-        scale: index => 0.44 + (index ** 1.7) * 0.13,
-        rotation: index => 22 + index * 4,
+        scale: index => 0.44 + (depth(index) ** 1.7) * 0.13,
+        rotation: index => 22 + depth(index) * 4,
         duration: 1.85,
         ease: "power2.in"
       }, 0)
@@ -88,7 +101,7 @@
         scale: 0.2,
         rotation: 26,
         opacity: 0,
-        stagger: { grid: [6, 8], from: "edges", amount: 0.38 },
+        stagger: { grid: tileGrid, from: "edges", amount: 0.38 },
         duration: 0.42,
         ease: "power3.inOut"
       }, tileExit)

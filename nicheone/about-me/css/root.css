@@ -129,38 +129,38 @@ a * {
 @font-face {
   font-display: swap;
   font-family: "blue";
-  src: url("/Lochan-web/nicheone/about-me/fonts/blue.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/blue.woff2");
 }
 
 @font-face {
   font-display: swap;
   font-family: "ginga";
-  src: url("/Lochan-web/nicheone/about-me/fonts/ginga.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/ginga.woff2");
 }
 @font-face {
   font-display: swap;
   font-family: "Pixelplay";
-  src: url("/Lochan-web/nicheone/about-me/fonts/pixelplay.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/pixelplay.woff2");
 }
 @font-face {
   font-display: swap;
   font-family: "shaggy";
-  src: url("/Lochan-web/nicheone/about-me/fonts/shaggy.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/shaggy.woff2");
 }
 @font-face {
   font-display: swap;
   font-family: "lady";
-  src: url("/Lochan-web/nicheone/about-me/fonts/AdorableLady.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/AdorableLady.woff2");
 }
 @font-face {
   font-display: swap;
   font-family: "PE";
-  src: url("/Lochan-web/nicheone/about-me/fonts/pe.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/pe.woff2");
 }
 @font-face {
   font-display: swap;
   font-family: "moskito";
-  src: url("/Lochan-web/nicheone/about-me/fonts/moskito.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/moskito.woff2");
 }
 
 .knight {
@@ -401,19 +401,19 @@ footer {
 @font-face {
   font-display: swap;
   font-family: "wobble";
-  src: url("/Lochan-web/nicheone/about-me/fonts/wobble.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/wobble.woff2");
 }
 
 @font-face {
   font-display: swap;
   font-family: "Kuchi";
-  src: url("/Lochan-web/nicheone/about-me/fonts/kuchi.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/kuchi.woff2");
 }
 
 @font-face {
   font-display: swap;
   font-family: "romance";
-  src: url("/Lochan-web/nicheone/about-me/fonts/RomanceA.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/RomanceA.woff2");
 }
 
 .sidebar1 {
@@ -1190,6 +1190,21 @@ h15 {
   }
 }
 
+@media (max-width: 600px), (pointer: coarse) {
+  #popup3 {
+    position: fixed;
+    inset: max(12px, env(safe-area-inset-top)) 12px auto;
+    z-index: 120;
+    max-width: 480px;
+    margin-inline: auto;
+  }
+
+  #popup3 .win98popup { width: 100%; box-sizing: border-box; }
+  #popup3 section { max-height: 72dvh; overflow: auto; }
+  #popup3 .bar { align-items: center; height: auto; }
+  #popup3 .bar .close-btn { width: 44px; height: 44px; flex: none; }
+}
+
 #popup2 {
   display: none;
   position: absolute;
@@ -1962,7 +1977,7 @@ hr.hurr {
 @font-face {
   font-display: swap;
   font-family: "dep";
-  src: url("/Lochan-web/nicheone/about-me/fonts/DepartureMono-Regular.woff");
+  src: url("/Lochan-web/nicheone/about-me/fonts/DepartureMono-Regular.woff2");
 }
 
 .but {

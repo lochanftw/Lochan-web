@@ -321,21 +321,23 @@ function renderCategoryPills () {
   });
 }
 
+let catalogFrame = 0;
+
 function renderCatalog () {
   clearTimeout(catalogSearchTimer);
+  cancelAnimationFrame(catalogFrame);
+  catalogFrame = 0;
   const root = document.getElementById('categories-root');
   const stats = document.getElementById('sticker-stats');
   if (!root) return;
 
-  const catalog = document.createDocumentFragment();
   const q = searchQuery.trim().toLowerCase();
   const scoped = getGroupFilteredCatalog();
 
   let shownStickers = 0;
-  let shownCategories = 0;
 
-  scoped.forEach((cat, idx) => {
-    if (activeCategory !== 'all' && cat.slug !== activeCategory) return;
+  const matches = scoped.flatMap((cat, idx) => {
+    if (activeCategory !== 'all' && cat.slug !== activeCategory) return [];
 
     const groupName = getCatGroup(cat);
     const matchingItems = q
@@ -348,11 +350,14 @@ function renderCatalog () {
         )
       : cat.items;
 
-    if (!matchingItems.length) return;
+    if (!matchingItems.length) return [];
 
-    shownCategories++;
     shownStickers += matchingItems.length;
+    return [{ cat, idx, groupName, matchingItems }];
+  });
+  const shownCategories = matches.length;
 
+  function createSection ({ cat, idx, groupName, matchingItems }) {
     const section = document.createElement('section');
     section.className = 'sticker-category-section';
     section.id = `cat-${cat.slug}`;
@@ -384,7 +389,7 @@ function renderCatalog () {
 
       const title = document.createElement('p');
       title.className = 'sticker-card-title';
-      title.innerText = item.name;
+      title.textContent = item.name;
 
       const actions = document.createElement('div');
       actions.className = 'sticker-card-actions';
@@ -392,7 +397,7 @@ function renderCatalog () {
       const stickBtn = document.createElement('button');
       stickBtn.type = 'button';
       stickBtn.className = 'sticker-mini-btn sticker-mini-btn--stick';
-      stickBtn.innerText = 'Stick';
+      stickBtn.textContent = 'Stick';
       stickBtn.addEventListener('click', () => {
         addBoardSticker(item);
         saveScrapbook();
@@ -403,7 +408,7 @@ function renderCatalog () {
       dlLink.className = 'sticker-mini-btn';
       dlLink.href = item.src;
       dlLink.download = `${item.id}${item.src.slice(item.src.lastIndexOf('.'))}`;
-      dlLink.innerText = 'Save';
+      dlLink.textContent = 'Save';
 
       actions.appendChild(stickBtn);
       actions.appendChild(dlLink);
@@ -415,17 +420,28 @@ function renderCatalog () {
     });
 
     section.appendChild(grid);
-    catalog.appendChild(section);
-  });
+    return section;
+  }
 
+  root.replaceChildren();
   if (!shownStickers) {
     const empty = document.createElement('section');
     empty.className = 'sticker-category-section';
     empty.innerHTML = '<p class="sticker-empty">No matching stickers found. Try another English keyword or select All categories.</p>';
-    catalog.appendChild(empty);
+    root.appendChild(empty);
+  } else {
+    let next = 0;
+    function appendBatch () {
+      const batch = document.createDocumentFragment();
+      const until = performance.now() + 5;
+      do {
+        batch.appendChild(createSection(matches[next++]));
+      } while (next < matches.length && performance.now() < until);
+      root.appendChild(batch);
+      catalogFrame = next < matches.length ? requestAnimationFrame(appendBatch) : 0;
+    }
+    appendBatch();
   }
-
-  root.replaceChildren(catalog);
 
   if (stats) {
     const stickers = document.createElement('span');

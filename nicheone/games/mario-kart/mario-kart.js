@@ -3,26 +3,27 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js?v=and
 (() => {
   const BEST_KEY = 'nicheone-mk-best-ms-v1';
   const DRIVERS = [
-    { id: 'mario', name: 'Mario', trait: 'All-Round', maxSpeed: 340, grip: 1.0, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/mario.png', accent: '#EF4444' },
-    { id: 'luigi', name: 'Luigi', trait: 'Pro Grip', maxSpeed: 335, grip: 1.15, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/luigi.png', accent: '#22C55E' },
-    { id: 'yoshi', name: 'Yoshi', trait: 'Fast Accel', maxSpeed: 332, grip: 1.18, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/yoshi.png', accent: '#10B981' },
-    { id: 'toad', name: 'Toad', trait: 'Nimble Steer', maxSpeed: 325, grip: 1.25, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/toad.png', accent: '#3B82F6' },
-    { id: 'peach', name: 'Peach', trait: 'Smooth Drift', maxSpeed: 336, grip: 1.12, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/peach.png', accent: '#EC4899' },
-    { id: 'bowser', name: 'Bowser', trait: 'Top Speed', maxSpeed: 360, grip: 0.88, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/bowser.png', accent: '#F97316' },
+    { id: 'mario', name: 'Mario', trait: 'All-Round', maxSpeed: 340, grip: 1.0, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/mario.webp', accent: '#EF4444' },
+    { id: 'luigi', name: 'Luigi', trait: 'Pro Grip', maxSpeed: 335, grip: 1.15, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/luigi.webp', accent: '#22C55E' },
+    { id: 'yoshi', name: 'Yoshi', trait: 'Fast Accel', maxSpeed: 332, grip: 1.18, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/yoshi.webp', accent: '#10B981' },
+    { id: 'toad', name: 'Toad', trait: 'Nimble Steer', maxSpeed: 325, grip: 1.25, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/toad.webp', accent: '#3B82F6' },
+    { id: 'peach', name: 'Peach', trait: 'Smooth Drift', maxSpeed: 336, grip: 1.12, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/peach.webp', accent: '#EC4899' },
+    { id: 'bowser', name: 'Bowser', trait: 'Top Speed', maxSpeed: 360, grip: 0.88, img: '/Lochan-web/nicheone/assets/shrines/mario-kart/bowser.webp', accent: '#F97316' },
   ];
 
   const ITEM_SRCS = {
-    banana: '/Lochan-web/nicheone/assets/shrines/mario-kart/banana.png',
-    redShell: '/Lochan-web/nicheone/assets/shrines/mario-kart/redShell.png',
-    spinyShell: '/Lochan-web/nicheone/assets/shrines/mario-kart/spinyShell.png',
-    mushroom: '/Lochan-web/nicheone/assets/shrines/mario-kart/mushroom.png',
-    star: '/Lochan-web/nicheone/assets/shrines/mario-kart/star.png',
+    banana: '/Lochan-web/nicheone/assets/shrines/mario-kart/banana.webp',
+    redShell: '/Lochan-web/nicheone/assets/shrines/mario-kart/redShell.webp',
+    spinyShell: '/Lochan-web/nicheone/assets/shrines/mario-kart/spinyShell.webp',
+    mushroom: '/Lochan-web/nicheone/assets/shrines/mario-kart/mushroom.webp',
+    star: '/Lochan-web/nicheone/assets/shrines/mario-kart/star.webp',
   };
 
   const sprites = {};
   const keys = {};
   let canvas, ctx;
   let skyGradient;
+  let trackVisible = true;
   const trackWidth = 500;
   let trackHeight = 288;
   let horizon = 94;
@@ -619,7 +620,7 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js?v=and
   }
 
   function resumeRaceLoop () {
-    if (state.rafId !== null || document.hidden || (state.phase !== 'countdown' && state.phase !== 'racing')) return;
+    if (state.rafId !== null || !trackVisible || document.hidden || (state.phase !== 'countdown' && state.phase !== 'racing')) return;
     state.lastTick = 0;
     state.rafId = window.requestAnimationFrame(loop);
   }
@@ -651,6 +652,11 @@ import { fitGameCanvas } from '/Lochan-web/nicheone/scripts/game-canvas.js?v=and
     fitTrack();
     preloadAssets();
     renderDriverSelect();
+    new IntersectionObserver(([entry]) => {
+      trackVisible = entry.isIntersecting;
+      if (trackVisible) resumeRaceLoop();
+      else stopRaceLoop();
+    }).observe(canvas);
 
     const navKeys = new Set(['arrowleft', 'arrowright', 'arrowup', 'arrowdown', ' ']);
     window.addEventListener('keydown', (e) => {

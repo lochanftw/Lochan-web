@@ -1,5 +1,36 @@
 document.addEventListener("DOMContentLoaded", function () {
-  function setupPopup(clickSelector, popupId) {
+  let minesweeperLoad;
+
+  function loadMinesweeper() {
+    if (minesweeperLoad) return;
+    const area = document.getElementById('play_area');
+    const status = document.createElement('p');
+    status.setAttribute('role', 'status');
+    status.textContent = 'Loading Minesweeper…';
+    area.append(status);
+    const scripts = ['rocket.12.06.js', 'seedrandom.js', 'minesweeper.js?v=on-demand', 'tile.js', 'face.js', 'grid.js', 'ssd.js'];
+    minesweeperLoad = Promise.all(scripts.map(filename => new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.async = false;
+      script.src = area.dataset.scriptRoot + filename;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.append(script);
+    }))).then(() => {
+      status.remove();
+      window.initMinesweeper();
+    }).catch(() => {
+      status.textContent = 'Minesweeper could not load.';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.textContent = 'Reload page';
+      retry.addEventListener('click', () => location.reload());
+      status.append(' ', retry);
+      area.append(status);
+    });
+  }
+
+  function setupPopup(clickSelector, popupId, onOpen) {
     const clickableDiv = document.querySelector(clickSelector);
     const popup = document.getElementById(popupId);
     if (!clickableDiv || !popup) return;
@@ -10,6 +41,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     clickableDiv.addEventListener('click', () => {
       popup.style.display = 'block';
+      onOpen?.();
+      if (popupId === 'popup3' && matchMedia('(max-width: 600px), (pointer: coarse)').matches) {
+        popup.style.removeProperty('top');
+        popup.style.removeProperty('left');
+        return;
+      }
 
       const popupWidth = popup.offsetWidth;
       const popupHeight = popup.offsetHeight;
@@ -66,7 +103,7 @@ dragBar.addEventListener('mousedown', (e) => {
     });
   }
 
-  setupPopup('div.four', 'popup3');
+  setupPopup('div.four', 'popup3', loadMinesweeper);
   setupPopup('div.five', 'popup4');
   setupPopup('div.seven', 'popup5');
   setupPopup('div.eight', 'popup6');

@@ -10,6 +10,7 @@
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/gallery/landing.css" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css" rel="stylesheet">
+    <link rel="preload" as="fetch" href="/Lochan-web/nicheone/assets/gallery/games/mega-catalog.json" crossorigin>
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
   </head>
@@ -36,7 +37,7 @@
       <div id="gallery">
         <a href="/Lochan-web/nicheone/gallery/minecraft" data-cat="Archive Classics" data-title="minecraft">
           <div class="painting">
-            <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/minecraft/house-front-1.webp" alt="Minecraft gallery" decoding="async" /></div>
+            <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/minecraft/house-front-1-preview.webp" alt="Minecraft gallery" decoding="async" /></div>
             <div class="painting-tag"><p>Minecraft</p></div>
           </div>
         </a>
@@ -54,7 +55,7 @@
         </a>
         <a href="/Lochan-web/nicheone/gallery/valorant" data-cat="Shooters" data-title="valorant">
           <div class="painting">
-            <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/valorant/shot-2.webp" alt="Valorant" decoding="async" /></div>
+            <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/valorant/shot-2-preview.webp" alt="Valorant" decoding="async" /></div>
             <div class="painting-tag"><p>Valorant</p></div>
           </div>
         </a>
@@ -117,7 +118,7 @@
             a.dataset.title = `${g.title} ${g.slug} ${g.developer}`.toLowerCase();
             const image = a.querySelector('img');
             if (index < eagerCovers) image.loading = 'eager';
-            image.src = g.cover;
+            image.src = g.preview || g.cover;
             a.querySelector('p').textContent = g.title;
             frag.appendChild(a);
           });

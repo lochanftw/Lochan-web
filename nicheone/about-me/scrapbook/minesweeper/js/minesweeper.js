@@ -232,7 +232,7 @@ arcade.minesweeper.prototype.restart = function() {
   this.new_game(this.width, this.height, this.number_mines);
 }
 
-$.ready(function() {
+window.initMinesweeper = function() {
   var minesweeper = new arcade.minesweeper($("#play_area"));
   minesweeper.new_game(16, 16, 40);
 
@@ -345,4 +345,4 @@ $.ready(function() {
     .addEventListener("keydown", function() {
 
     });
-});
+};

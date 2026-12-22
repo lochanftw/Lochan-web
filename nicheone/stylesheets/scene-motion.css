@@ -239,6 +239,12 @@ body[data-scene] .scene-toggle[hidden] { display: none; }
   [data-scene="shelf"] .scene-motion::after,
   [data-scene="meadow"] .scene-motion::after { content: none; }
 
+  [data-scene="shelf"] .scene-motion::before {
+    inset: -5% auto -5% -12%;
+    width: 58%;
+    background: linear-gradient(109deg, transparent 12%, #de9e675e 37%, #f6c69434 61%, transparent 86%);
+  }
+
   [data-scene="stickers"] .scene-motion::before {
     top: 20px;
     left: 44%;
