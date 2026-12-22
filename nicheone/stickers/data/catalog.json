@@ -15,12 +15,14 @@
           "id": "op-onepiece02_zoro_bandana",
           "name": "Roronoa Zoro",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece02_zoro_bandana.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece02_zoro_bandana-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
           "id": "op-onepiece03_nami",
           "name": "Nami",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece03_nami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece03_nami-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
@@ -39,6 +41,7 @@
           "id": "op-onepiece06_chopper",
           "name": "Tony Tony Chopper",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece06_chopper.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece06_chopper-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
@@ -69,6 +72,7 @@
           "id": "op-onepiece11_arlong",
           "name": "Arlong",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece11_arlong.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece11_arlong-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
@@ -93,6 +97,7 @@
           "id": "op-onepiece15_lucci",
           "name": "Lucci",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece15_lucci.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece15_lucci-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
@@ -111,6 +116,7 @@
           "id": "op-onepiece18_linlin_kaido",
           "name": "Kaido",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece18_linlin_kaido.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece18_linlin_kaido-preview.webp",
           "source": "Irasutoya Collaboration"
         },
         {
@@ -123,6 +129,7 @@
           "id": "op-onepiece20_santaisyou",
           "name": "Three Admirals",
           "src": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece20_santaisyou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-piece/onepiece20_santaisyou-preview.webp",
           "source": "Irasutoya Collaboration"
         }
       ]
@@ -136,30 +143,35 @@
           "id": "dragon-ball-z-246",
           "name": "Gokuu Son",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/gokuu-son.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/gokuu-son-preview.webp",
           "source": "Dragon Ball Z"
         },
         {
           "id": "dragon-ball-z-913",
           "name": "Vegeta",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/vegeta.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/vegeta-preview.webp",
           "source": "Dragon Ball Z"
         },
         {
           "id": "dragon-ball-z-2707",
           "name": "Trunks",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/trunks.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/trunks-preview.webp",
           "source": "Dragon Ball Z"
         },
         {
           "id": "dragon-ball-z-2093",
           "name": "Gohan Son",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/gohan-son.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/gohan-son-preview.webp",
           "source": "Dragon Ball Z"
         },
         {
           "id": "dragon-ball-z-914",
           "name": "Piccolo",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/piccolo.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/piccolo-preview.webp",
           "source": "Dragon Ball Z"
         },
         {
@@ -178,6 +190,7 @@
           "id": "dragon-ball-z-3694",
           "name": "Freeza",
           "src": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/freeza.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dragon-ball-z/freeza-preview.webp",
           "source": "Dragon Ball Z"
         }
       ]
@@ -191,48 +204,56 @@
           "id": "naruto-14",
           "name": "Itachi Uchiha",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/itachi-uchiha.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/itachi-uchiha-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-85",
           "name": "Kakashi Hatake",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/kakashi-hatake.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/kakashi-hatake-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-17",
           "name": "Naruto Uzumaki",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/naruto-uzumaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/naruto-uzumaki-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-13",
           "name": "Sasuke Uchiha",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/sasuke-uchiha.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/sasuke-uchiha-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-2007",
           "name": "Shikamaru Nara",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/shikamaru-nara.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/shikamaru-nara-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-1662",
           "name": "Gaara",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/gaara.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/gaara-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-2423",
           "name": "Jiraiya",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/jiraiya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/jiraiya-preview.webp",
           "source": "Naruto"
         },
         {
           "id": "naruto-2535",
           "name": "Minato Namikaze",
           "src": "/Lochan-web/nicheone/assets/stickers/naruto/minato-namikaze.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/naruto/minato-namikaze-preview.webp",
           "source": "Naruto"
         }
       ]
@@ -246,12 +267,14 @@
           "id": "death-note-71",
           "name": "L Lawliet",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/l-lawliet.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/l-lawliet-preview.webp",
           "source": "Death Note"
         },
         {
           "id": "death-note-80",
           "name": "Light Yagami",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/light-yagami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/light-yagami-preview.webp",
           "source": "Death Note"
         },
         {
@@ -264,18 +287,21 @@
           "id": "death-note-835",
           "name": "Misa Amane",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/misa-amane.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/misa-amane-preview.webp",
           "source": "Death Note"
         },
         {
           "id": "death-note-464",
           "name": "Nate River",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/nate-river.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/nate-river-preview.webp",
           "source": "Death Note"
         },
         {
           "id": "death-note-463",
           "name": "Mihael Keehl",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/mihael-keehl.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/mihael-keehl-preview.webp",
           "source": "Death Note"
         },
         {
@@ -288,6 +314,7 @@
           "id": "death-note-1906",
           "name": "Touta Matsuda",
           "src": "/Lochan-web/nicheone/assets/stickers/death-note/touta-matsuda.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/death-note/touta-matsuda-preview.webp",
           "source": "Death Note"
         }
       ]
@@ -301,30 +328,35 @@
           "id": "black-clover-124440",
           "name": "Yami Sukehiro",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/yami-sukehiro.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/yami-sukehiro-preview.webp",
           "source": "Black Clover"
         },
         {
           "id": "black-clover-123285",
           "name": "Asta",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/asta.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/asta-preview.webp",
           "source": "Black Clover"
         },
         {
           "id": "black-clover-123283",
           "name": "Noelle Silva",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/noelle-silva.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/noelle-silva-preview.webp",
           "source": "Black Clover"
         },
         {
           "id": "black-clover-123284",
           "name": "Yuno",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/yuno.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/yuno-preview.webp",
           "source": "Black Clover"
         },
         {
           "id": "black-clover-124522",
           "name": "Mereoleona Vermillion",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/mereoleona-vermillion.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/mereoleona-vermillion-preview.webp",
           "source": "Black Clover"
         },
         {
@@ -337,6 +369,7 @@
           "id": "black-clover-124449",
           "name": "Luck Voltia",
           "src": "/Lochan-web/nicheone/assets/stickers/black-clover/luck-voltia.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/black-clover/luck-voltia-preview.webp",
           "source": "Black Clover"
         },
         {
@@ -356,12 +389,14 @@
           "id": "one-punch-man-73935",
           "name": "Saitama",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/saitama.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/saitama-preview.webp",
           "source": "One-Punch Man"
         },
         {
           "id": "one-punch-man-81929",
           "name": "Tatsumaki",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/tatsumaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/tatsumaki-preview.webp",
           "source": "One-Punch Man"
         },
         {
@@ -374,30 +409,35 @@
           "id": "one-punch-man-89277",
           "name": "Garou",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/garou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/garou-preview.webp",
           "source": "One-Punch Man"
         },
         {
           "id": "one-punch-man-81931",
           "name": "Fubuki",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/fubuki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/fubuki-preview.webp",
           "source": "One-Punch Man"
         },
         {
           "id": "one-punch-man-74167",
           "name": "Onsoku no Sonic",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/onsoku-no-sonic.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/onsoku-no-sonic-preview.webp",
           "source": "One-Punch Man"
         },
         {
           "id": "one-punch-man-81935",
           "name": "Satoru",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/satoru.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/satoru-preview.webp",
           "source": "One-Punch Man"
         },
         {
           "id": "one-punch-man-89156",
           "name": "Bad",
           "src": "/Lochan-web/nicheone/assets/stickers/one-punch-man/bad.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/one-punch-man/bad-preview.webp",
           "source": "One-Punch Man"
         }
       ]
@@ -411,12 +451,14 @@
           "id": "demon-slayer-126071",
           "name": "Tanjirou Kamado",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/tanjirou-kamado.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/tanjirou-kamado-preview.webp",
           "source": "Demon Slayer"
         },
         {
           "id": "demon-slayer-127518",
           "name": "Nezuko Kamado",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/nezuko-kamado.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/nezuko-kamado-preview.webp",
           "source": "Demon Slayer"
         },
         {
@@ -429,30 +471,35 @@
           "id": "demon-slayer-129131",
           "name": "Zenitsu Agatsuma",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/zenitsu-agatsuma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/zenitsu-agatsuma-preview.webp",
           "source": "Demon Slayer"
         },
         {
           "id": "demon-slayer-130050",
           "name": "Giyuu Tomioka",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/giyuu-tomioka.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/giyuu-tomioka-preview.webp",
           "source": "Demon Slayer"
         },
         {
           "id": "demon-slayer-129133",
           "name": "Kyoujurou Rengoku",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/kyoujurou-rengoku.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/kyoujurou-rengoku-preview.webp",
           "source": "Demon Slayer"
         },
         {
           "id": "demon-slayer-136070",
           "name": "Shinobu Kochou",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/shinobu-kochou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/shinobu-kochou-preview.webp",
           "source": "Demon Slayer"
         },
         {
           "id": "demon-slayer-136071",
           "name": "Tengen Uzui",
           "src": "/Lochan-web/nicheone/assets/stickers/demon-slayer/tengen-uzui.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/demon-slayer/tengen-uzui-preview.webp",
           "source": "Demon Slayer"
         }
       ]
@@ -466,48 +513,56 @@
           "id": "jujutsu-kaisen-127691",
           "name": "Satoru Gojou",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/satoru-gojou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/satoru-gojou-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-127212",
           "name": "Yuuji Itadori",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/yuuji-itadori.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/yuuji-itadori-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-126635",
           "name": "Megumi Fushiguro",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/megumi-fushiguro.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/megumi-fushiguro-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-133704",
           "name": "Kento Nanami",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/kento-nanami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/kento-nanami-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-133700",
           "name": "Nobara Kugisaki",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/nobara-kugisaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/nobara-kugisaki-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-134167",
           "name": "Maki Zenin",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/maki-zenin.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/maki-zenin-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-133701",
           "name": "Sukuna",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/sukuna.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/sukuna-preview.webp",
           "source": "Jujutsu Kaisen"
         },
         {
           "id": "jujutsu-kaisen-129571",
           "name": "Yuuta Okkotsu",
           "src": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/yuuta-okkotsu.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jujutsu-kaisen/yuuta-okkotsu-preview.webp",
           "source": "Jujutsu Kaisen"
         }
       ]
@@ -521,24 +576,28 @@
           "id": "my-hero-academia-89220",
           "name": "Shouto Todoroki",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/shouto-todoroki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/shouto-todoroki-preview.webp",
           "source": "My Hero Academia"
         },
         {
           "id": "my-hero-academia-88892",
           "name": "Katsuki Bakugou",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/katsuki-bakugou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/katsuki-bakugou-preview.webp",
           "source": "My Hero Academia"
         },
         {
           "id": "my-hero-academia-89028",
           "name": "Izuku Midoriya",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/izuku-midoriya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/izuku-midoriya-preview.webp",
           "source": "My Hero Academia"
         },
         {
           "id": "my-hero-academia-89225",
           "name": "Shouta Aizawa",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/shouta-aizawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/shouta-aizawa-preview.webp",
           "source": "My Hero Academia"
         },
         {
@@ -551,18 +610,21 @@
           "id": "my-hero-academia-89243",
           "name": "Eijirou Kirishima",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/eijirou-kirishima.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/eijirou-kirishima-preview.webp",
           "source": "My Hero Academia"
         },
         {
           "id": "my-hero-academia-89221",
           "name": "Ochako Uraraka",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/ochako-uraraka.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/ochako-uraraka-preview.webp",
           "source": "My Hero Academia"
         },
         {
           "id": "my-hero-academia-89226",
           "name": "Tomura Shigaraki",
           "src": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/tomura-shigaraki.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/my-hero-academia/tomura-shigaraki-preview.webp",
           "source": "My Hero Academia"
         }
       ]
@@ -576,24 +638,28 @@
           "id": "mob-psycho-100-89334",
           "name": "Arataka Reigen",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/arataka-reigen.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/arataka-reigen-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
           "id": "mob-psycho-100-89616",
           "name": "Shigeo Kageyama",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/shigeo-kageyama.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/shigeo-kageyama-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
           "id": "mob-psycho-100-89617",
           "name": "Ekubo",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/ekubo.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/ekubo-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
           "id": "mob-psycho-100-89621",
           "name": "Teruki Hanazawa",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/teruki-hanazawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/teruki-hanazawa-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
@@ -606,18 +672,21 @@
           "id": "mob-psycho-100-89618",
           "name": "Ritsu Kageyama",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/ritsu-kageyama.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/ritsu-kageyama-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
           "id": "mob-psycho-100-132972",
           "name": "Musashi Gouda",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/musashi-gouda.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/musashi-gouda-preview.webp",
           "source": "Mob Psycho 100"
         },
         {
           "id": "mob-psycho-100-89620",
           "name": "Tome Kurata",
           "src": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/tome-kurata.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mob-psycho-100/tome-kurata-preview.webp",
           "source": "Mob Psycho 100"
         }
       ]
@@ -631,48 +700,56 @@
           "id": "attack-on-titan-45627",
           "name": "Levi",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/levi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/levi-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-40882",
           "name": "Eren Yeager",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/eren-yeager.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/eren-yeager-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-40881",
           "name": "Mikasa Ackerman",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/mikasa-ackerman.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/mikasa-ackerman-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-46494",
           "name": "Armin Arlert",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/armin-arlert.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/armin-arlert-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-71121",
           "name": "Hange Zoe",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/hange-zoe.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/hange-zoe-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-46496",
           "name": "Erwin Smith",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/erwin-smith.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/erwin-smith-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-45887",
           "name": "Sasha Blouse",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/sasha-blouse.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/sasha-blouse-preview.webp",
           "source": "Attack on Titan"
         },
         {
           "id": "attack-on-titan-46484",
           "name": "Reiner Braun",
           "src": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/reiner-braun.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/attack-on-titan/reiner-braun-preview.webp",
           "source": "Attack on Titan"
         }
       ]
@@ -692,18 +769,21 @@
           "id": "hunter-x-hunter-28",
           "name": "Kurapika",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/kurapika.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/kurapika-preview.webp",
           "source": "Hunter x Hunter"
         },
         {
           "id": "hunter-x-hunter-30",
           "name": "Gon Freecss",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/gon-freecss.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/gon-freecss-preview.webp",
           "source": "Hunter x Hunter"
         },
         {
           "id": "hunter-x-hunter-31",
           "name": "Hisoka Morow",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/hisoka-morow.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/hisoka-morow-preview.webp",
           "source": "Hunter x Hunter"
         },
         {
@@ -716,18 +796,21 @@
           "id": "hunter-x-hunter-23277",
           "name": "Meruem",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/meruem.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/meruem-preview.webp",
           "source": "Hunter x Hunter"
         },
         {
           "id": "hunter-x-hunter-29",
           "name": "Leorio Paradinight",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/leorio-paradinight.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/leorio-paradinight-preview.webp",
           "source": "Hunter x Hunter"
         },
         {
           "id": "hunter-x-hunter-3195",
           "name": "Feitan Portor",
           "src": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/feitan-portor.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hunter-x-hunter/feitan-portor-preview.webp",
           "source": "Hunter x Hunter"
         }
       ]
@@ -741,30 +824,35 @@
           "id": "vinland-saga-10138",
           "name": "Thorfinn Karlsefni",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thorfinn-karlsefni.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thorfinn-karlsefni-preview.webp",
           "source": "Vinland Saga"
         },
         {
           "id": "vinland-saga-13020",
           "name": "Askeladd",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/askeladd.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/askeladd-preview.webp",
           "source": "Vinland Saga"
         },
         {
           "id": "vinland-saga-17440",
           "name": "Thorkell",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thorkell.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thorkell-preview.webp",
           "source": "Vinland Saga"
         },
         {
           "id": "vinland-saga-17438",
           "name": "Canute Svenson",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/canute-svenson.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/canute-svenson-preview.webp",
           "source": "Vinland Saga"
         },
         {
           "id": "vinland-saga-13021",
           "name": "Thors Snorresson",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thors-snorresson.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/thors-snorresson-preview.webp",
           "source": "Vinland Saga"
         },
         {
@@ -777,12 +865,14 @@
           "id": "vinland-saga-19486",
           "name": "Leif Erikson",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/leif-erikson.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/leif-erikson-preview.webp",
           "source": "Vinland Saga"
         },
         {
           "id": "vinland-saga-19485",
           "name": "Bjorn",
           "src": "/Lochan-web/nicheone/assets/stickers/vinland-saga/bjorn.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/vinland-saga/bjorn-preview.webp",
           "source": "Vinland Saga"
         }
       ]
@@ -796,30 +886,35 @@
           "id": "dr-stone-124142",
           "name": "Senkuu Ishigami",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/senkuu-ishigami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/senkuu-ishigami-preview.webp",
           "source": "Dr. Stone"
         },
         {
           "id": "dr-stone-127445",
           "name": "Gen Asagiri",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/gen-asagiri.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/gen-asagiri-preview.webp",
           "source": "Dr. Stone"
         },
         {
           "id": "dr-stone-124143",
           "name": "Kohaku",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/kohaku.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/kohaku-preview.webp",
           "source": "Dr. Stone"
         },
         {
           "id": "dr-stone-124145",
           "name": "Chrome",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/chrome.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/chrome-preview.webp",
           "source": "Dr. Stone"
         },
         {
           "id": "dr-stone-124162",
           "name": "Suika",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/suika.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/suika-preview.webp",
           "source": "Dr. Stone"
         },
         {
@@ -832,12 +927,14 @@
           "id": "dr-stone-124144",
           "name": "Tsukasa Shishiou",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/tsukasa-shishiou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/tsukasa-shishiou-preview.webp",
           "source": "Dr. Stone"
         },
         {
           "id": "dr-stone-145064",
           "name": "Ukyou Saionji",
           "src": "/Lochan-web/nicheone/assets/stickers/dr-stone/ukyou-saionji.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dr-stone/ukyou-saionji-preview.webp",
           "source": "Dr. Stone"
         }
       ]
@@ -851,42 +948,49 @@
           "id": "bleach-5",
           "name": "Ichigo Kurosaki",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/ichigo-kurosaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/ichigo-kurosaki-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-210",
           "name": "Kisuke Urahara",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/kisuke-urahara.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/kisuke-urahara-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-6",
           "name": "Rukia Kuchiki",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/rukia-kuchiki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/rukia-kuchiki-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-908",
           "name": "Yoruichi Shihouin",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/yoruichi-shihouin.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/yoruichi-shihouin-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-1086",
           "name": "Sousuke Aizen",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/sousuke-aizen.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/sousuke-aizen-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-909",
           "name": "Kenpachi Zaraki",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/kenpachi-zaraki.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/kenpachi-zaraki-preview.webp",
           "source": "Bleach"
         },
         {
           "id": "bleach-1081",
           "name": "Ulquiorra Cifer",
           "src": "/Lochan-web/nicheone/assets/stickers/bleach/ulquiorra-cifer.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bleach/ulquiorra-cifer-preview.webp",
           "source": "Bleach"
         },
         {
@@ -906,48 +1010,56 @@
           "id": "chainsaw-man-137080",
           "name": "Makima",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/makima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/makima-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-130102",
           "name": "Denji",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/denji.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/denji-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-137079",
           "name": "Power",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/power.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/power-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-137081",
           "name": "Aki Hayakawa",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/aki-hayakawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/aki-hayakawa-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-148740",
           "name": "Reze",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/reze.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/reze-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-170266",
           "name": "Pochita",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/pochita.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/pochita-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-144594",
           "name": "Kobeni Higashiyama",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/kobeni-higashiyama.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/kobeni-higashiyama-preview.webp",
           "source": "Chainsaw Man"
         },
         {
           "id": "chainsaw-man-152231",
           "name": "Tenshi no Akuma",
           "src": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/tenshi-no-akuma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/chainsaw-man/tenshi-no-akuma-preview.webp",
           "source": "Chainsaw Man"
         }
       ]
@@ -961,18 +1073,21 @@
           "id": "your-name-121514",
           "name": "Mitsuha Miyamizu",
           "src": "/Lochan-web/nicheone/assets/stickers/your-name/mitsuha-miyamizu.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-name/mitsuha-miyamizu-preview.webp",
           "source": "Your Name"
         },
         {
           "id": "your-name-121516",
           "name": "Taki Tachibana",
           "src": "/Lochan-web/nicheone/assets/stickers/your-name/taki-tachibana.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-name/taki-tachibana-preview.webp",
           "source": "Your Name"
         },
         {
           "id": "your-name-79465",
           "name": "Yukari Yukino",
           "src": "/Lochan-web/nicheone/assets/stickers/your-name/yukari-yukino.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-name/yukari-yukino-preview.webp",
           "source": "Your Name"
         },
         {
@@ -1016,36 +1131,42 @@
           "id": "jojos-bizarre-adventure-6356",
           "name": "Joseph Joestar",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/joseph-joestar.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/joseph-joestar-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
           "id": "jojos-bizarre-adventure-4003",
           "name": "Joutarou Kuujou",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/joutarou-kuujou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/joutarou-kuujou-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
           "id": "jojos-bizarre-adventure-4004",
           "name": "Dio Brando",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/dio-brando.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/dio-brando-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
           "id": "jojos-bizarre-adventure-8087",
           "name": "Jonathan Joestar",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/jonathan-joestar.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/jonathan-joestar-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
           "id": "jojos-bizarre-adventure-21959",
           "name": "Caesar Zeppeli",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/caesar-zeppeli.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/caesar-zeppeli-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
           "id": "jojos-bizarre-adventure-21938",
           "name": "Robert E. O. Speedwagon",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/robert-e-o-speedwagon.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/robert-e-o-speedwagon-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         },
         {
@@ -1058,6 +1179,7 @@
           "id": "jojos-bizarre-adventure-21960",
           "name": "Lisa Lisa",
           "src": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/lisa-lisa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/jojos-bizarre-adventure/lisa-lisa-preview.webp",
           "source": "JoJo's Bizarre Adventure"
         }
       ]
@@ -1071,48 +1193,56 @@
           "id": "blue-lock-162213",
           "name": "Meguru Bachira",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/meguru-bachira.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/meguru-bachira-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-162969",
           "name": "Seishirou Nagi",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/seishirou-nagi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/seishirou-nagi-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-140856",
           "name": "Yoichi Isagi",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/yoichi-isagi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/yoichi-isagi-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-167444",
           "name": "Hyouma Chigiri",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/hyouma-chigiri.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/hyouma-chigiri-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-169395",
           "name": "Rin Itoshi",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/rin-itoshi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/rin-itoshi-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-169401",
           "name": "Shouei Barou",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/shouei-barou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/shouei-barou-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-162214",
           "name": "Rensuke Kunigami",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/rensuke-kunigami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/rensuke-kunigami-preview.webp",
           "source": "Blue Lock"
         },
         {
           "id": "blue-lock-169394",
           "name": "Reo Mikage",
           "src": "/Lochan-web/nicheone/assets/stickers/blue-lock/reo-mikage.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/blue-lock/reo-mikage-preview.webp",
           "source": "Blue Lock"
         }
       ]
@@ -1136,7 +1266,8 @@
         {
           "id": "fma-brotherhood-roy-mustang",
           "name": "Roy Mustang",
-          "src": "/Lochan-web/nicheone/assets/stickers/fma-brotherhood/roy-mustang.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fma-brotherhood/roy-mustang.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fma-brotherhood/roy-mustang-preview.webp"
         },
         {
           "id": "fma-brotherhood-winry-rockbell",
@@ -1154,22 +1285,26 @@
         {
           "id": "solo-leveling-jin-u-seong",
           "name": "Jin-U Seong",
-          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/jin-u-seong.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/jin-u-seong.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/solo-leveling/jin-u-seong-preview.webp"
         },
         {
           "id": "solo-leveling-hae-in-cha",
           "name": "Hae-In Cha",
-          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/hae-in-cha.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/hae-in-cha.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/solo-leveling/hae-in-cha-preview.webp"
         },
         {
           "id": "solo-leveling-igris",
           "name": "Igris",
-          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/igris.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/igris.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/solo-leveling/igris-preview.webp"
         },
         {
           "id": "solo-leveling-ju-hui-lee",
           "name": "Ju-Hui Lee",
-          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/ju-hui-lee.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/solo-leveling/ju-hui-lee.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/solo-leveling/ju-hui-lee-preview.webp"
         }
       ]
     },
@@ -1182,22 +1317,26 @@
         {
           "id": "tokyo-ghoul-ken-kaneki",
           "name": "Ken Kaneki",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/ken-kaneki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/ken-kaneki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/ken-kaneki-preview.webp"
         },
         {
           "id": "tokyo-ghoul-touka-kirishima",
           "name": "Touka Kirishima",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/touka-kirishima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/touka-kirishima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/touka-kirishima-preview.webp"
         },
         {
           "id": "tokyo-ghoul-juuzou-suzuya",
           "name": "Juuzou Suzuya",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/juuzou-suzuya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/juuzou-suzuya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/juuzou-suzuya-preview.webp"
         },
         {
           "id": "tokyo-ghoul-hideyoshi-nagachika",
           "name": "Hideyoshi Nagachika",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/hideyoshi-nagachika.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/hideyoshi-nagachika.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-ghoul/hideyoshi-nagachika-preview.webp"
         }
       ]
     },
@@ -1210,22 +1349,26 @@
         {
           "id": "fire-force-iris",
           "name": "Iris",
-          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/iris.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/iris.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fire-force/iris-preview.webp"
         },
         {
           "id": "fire-force-shinra-kusakabe",
           "name": "Shinra Kusakabe",
-          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/shinra-kusakabe.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/shinra-kusakabe.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fire-force/shinra-kusakabe-preview.webp"
         },
         {
           "id": "fire-force-arthur-boyle",
           "name": "Arthur Boyle",
-          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/arthur-boyle.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/arthur-boyle.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fire-force/arthur-boyle-preview.webp"
         },
         {
           "id": "fire-force-maki-oze",
           "name": "Maki Oze",
-          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/maki-oze.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fire-force/maki-oze.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fire-force/maki-oze-preview.webp"
         }
       ]
     },
@@ -1243,17 +1386,20 @@
         {
           "id": "fairy-tail-natsu-dragneel",
           "name": "Natsu Dragneel",
-          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/natsu-dragneel.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/natsu-dragneel.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fairy-tail/natsu-dragneel-preview.webp"
         },
         {
           "id": "fairy-tail-lucy-heartfilia",
           "name": "Lucy Heartfilia",
-          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/lucy-heartfilia.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/lucy-heartfilia.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fairy-tail/lucy-heartfilia-preview.webp"
         },
         {
           "id": "fairy-tail-gray-fullbuster",
           "name": "Gray Fullbuster",
-          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/gray-fullbuster.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/fairy-tail/gray-fullbuster.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/fairy-tail/gray-fullbuster-preview.webp"
         }
       ]
     },
@@ -1266,22 +1412,26 @@
         {
           "id": "bungou-stray-dogs-osamu-dazai",
           "name": "Osamu Dazai",
-          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/osamu-dazai.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/osamu-dazai.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/osamu-dazai-preview.webp"
         },
         {
           "id": "bungou-stray-dogs-ryuunosuke-akutagawa",
           "name": "Ryuunosuke Akutagawa",
-          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/ryuunosuke-akutagawa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/ryuunosuke-akutagawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/ryuunosuke-akutagawa-preview.webp"
         },
         {
           "id": "bungou-stray-dogs-atsushi-nakajima",
           "name": "Atsushi Nakajima",
-          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/atsushi-nakajima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/atsushi-nakajima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/atsushi-nakajima-preview.webp"
         },
         {
           "id": "bungou-stray-dogs-doppo-kunikida",
           "name": "Doppo Kunikida",
-          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/doppo-kunikida.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/doppo-kunikida.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bungou-stray-dogs/doppo-kunikida-preview.webp"
         }
       ]
     },
@@ -1294,22 +1444,26 @@
         {
           "id": "soul-eater-death-the-kid",
           "name": "Death the Kid",
-          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/death-the-kid.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/death-the-kid.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/soul-eater/death-the-kid-preview.webp"
         },
         {
           "id": "soul-eater-maka-albarn",
           "name": "Maka Albarn",
-          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/maka-albarn.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/maka-albarn.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/soul-eater/maka-albarn-preview.webp"
         },
         {
           "id": "soul-eater-soul-eater-evans",
           "name": "Soul Eater Evans",
-          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/soul-eater-evans.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/soul-eater-evans.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/soul-eater/soul-eater-evans-preview.webp"
         },
         {
           "id": "soul-eater-black-star",
           "name": "Black☆Star",
-          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/black-star.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/soul-eater/black-star.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/soul-eater/black-star-preview.webp"
         }
       ]
     },
@@ -1322,17 +1476,20 @@
         {
           "id": "kaiju-no-8-kafka-hibino",
           "name": "Kafka Hibino",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kafka-hibino.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kafka-hibino.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kafka-hibino-preview.webp"
         },
         {
           "id": "kaiju-no-8-reno-ichikawa",
           "name": "Reno Ichikawa",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/reno-ichikawa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/reno-ichikawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/reno-ichikawa-preview.webp"
         },
         {
           "id": "kaiju-no-8-kikoru-shinomiya",
           "name": "Kikoru Shinomiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kikoru-shinomiya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kikoru-shinomiya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaiju-no-8/kikoru-shinomiya-preview.webp"
         },
         {
           "id": "kaiju-no-8-soushirou-hoshina",
@@ -1350,22 +1507,26 @@
         {
           "id": "dandadan-momo-ayase",
           "name": "Momo Ayase",
-          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/momo-ayase.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/momo-ayase.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dandadan/momo-ayase-preview.webp"
         },
         {
           "id": "dandadan-ken-takakura",
           "name": "Ken Takakura",
-          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/ken-takakura.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/ken-takakura.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dandadan/ken-takakura-preview.webp"
         },
         {
           "id": "dandadan-aira-shiratori",
           "name": "Aira Shiratori",
-          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/aira-shiratori.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/aira-shiratori.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dandadan/aira-shiratori-preview.webp"
         },
         {
           "id": "dandadan-seiko-ayase",
           "name": "Seiko Ayase",
-          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/seiko-ayase.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/dandadan/seiko-ayase.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/dandadan/seiko-ayase-preview.webp"
         }
       ]
     },
@@ -1378,22 +1539,26 @@
         {
           "id": "hells-paradise-gabimaru",
           "name": "Gabimaru",
-          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/gabimaru.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/gabimaru.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hells-paradise/gabimaru-preview.webp"
         },
         {
           "id": "hells-paradise-sagiri",
           "name": "Sagiri",
-          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/sagiri.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/sagiri.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hells-paradise/sagiri-preview.webp"
         },
         {
           "id": "hells-paradise-yuzuriha",
           "name": "Yuzuriha",
-          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/yuzuriha.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/yuzuriha.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hells-paradise/yuzuriha-preview.webp"
         },
         {
           "id": "hells-paradise-shion",
           "name": "Shion",
-          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/shion.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/hells-paradise/shion.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/hells-paradise/shion-preview.webp"
         }
       ]
     },
@@ -1406,12 +1571,14 @@
         {
           "id": "frieren-frieren",
           "name": "Frieren",
-          "src": "/Lochan-web/nicheone/assets/stickers/frieren/frieren.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/frieren/frieren.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/frieren/frieren-preview.webp"
         },
         {
           "id": "frieren-fern",
           "name": "Fern",
-          "src": "/Lochan-web/nicheone/assets/stickers/frieren/fern.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/frieren/fern.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/frieren/fern-preview.webp"
         },
         {
           "id": "frieren-stark",
@@ -1421,7 +1588,8 @@
         {
           "id": "frieren-himmel",
           "name": "Himmel",
-          "src": "/Lochan-web/nicheone/assets/stickers/frieren/himmel.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/frieren/himmel.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/frieren/himmel-preview.webp"
         }
       ]
     },
@@ -1434,22 +1602,26 @@
         {
           "id": "sword-art-online-asuna-yuuki",
           "name": "Asuna Yuuki",
-          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/asuna-yuuki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/asuna-yuuki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sword-art-online/asuna-yuuki-preview.webp"
         },
         {
           "id": "sword-art-online-kazuto-kirigaya",
           "name": "Kazuto Kirigaya",
-          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/kazuto-kirigaya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/kazuto-kirigaya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sword-art-online/kazuto-kirigaya-preview.webp"
         },
         {
           "id": "sword-art-online-suguha-kirigaya",
           "name": "Suguha Kirigaya",
-          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/suguha-kirigaya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/suguha-kirigaya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sword-art-online/suguha-kirigaya-preview.webp"
         },
         {
           "id": "sword-art-online-yui",
           "name": "Yui",
-          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/yui.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/sword-art-online/yui.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sword-art-online/yui-preview.webp"
         }
       ]
     },
@@ -1467,17 +1639,20 @@
         {
           "id": "rezero-rem",
           "name": "Rem",
-          "src": "/Lochan-web/nicheone/assets/stickers/rezero/rem.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/rezero/rem.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/rezero/rem-preview.webp"
         },
         {
           "id": "rezero-subaru-natsuki",
           "name": "Subaru Natsuki",
-          "src": "/Lochan-web/nicheone/assets/stickers/rezero/subaru-natsuki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/rezero/subaru-natsuki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/rezero/subaru-natsuki-preview.webp"
         },
         {
           "id": "rezero-ram",
           "name": "Ram",
-          "src": "/Lochan-web/nicheone/assets/stickers/rezero/ram.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/rezero/ram.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/rezero/ram-preview.webp"
         }
       ]
     },
@@ -1490,22 +1665,26 @@
         {
           "id": "tensura-rimuru-tempest",
           "name": "Rimuru Tempest",
-          "src": "/Lochan-web/nicheone/assets/stickers/tensura/rimuru-tempest.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tensura/rimuru-tempest.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tensura/rimuru-tempest-preview.webp"
         },
         {
           "id": "tensura-milim-nava",
           "name": "Milim Nava",
-          "src": "/Lochan-web/nicheone/assets/stickers/tensura/milim-nava.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tensura/milim-nava.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tensura/milim-nava-preview.webp"
         },
         {
           "id": "tensura-shion",
           "name": "Shion",
-          "src": "/Lochan-web/nicheone/assets/stickers/tensura/shion.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tensura/shion.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tensura/shion-preview.webp"
         },
         {
           "id": "tensura-diablo",
           "name": "Diablo",
-          "src": "/Lochan-web/nicheone/assets/stickers/tensura/diablo.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/tensura/diablo.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tensura/diablo-preview.webp"
         }
       ]
     },
@@ -1518,12 +1697,14 @@
         {
           "id": "seven-deadly-sins-hawk",
           "name": "Hawk",
-          "src": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/hawk.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/hawk.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/hawk-preview.webp"
         },
         {
           "id": "seven-deadly-sins-elaine",
           "name": "Elaine",
-          "src": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/elaine.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/elaine.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/seven-deadly-sins/elaine-preview.webp"
         }
       ]
     },
@@ -1536,22 +1717,26 @@
         {
           "id": "mushoku-tensei-roxy-migurdia",
           "name": "Roxy Migurdia",
-          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/roxy-migurdia.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/roxy-migurdia.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/roxy-migurdia-preview.webp"
         },
         {
           "id": "mushoku-tensei-rudeus-greyrat",
           "name": "Rudeus Greyrat",
-          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/rudeus-greyrat.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/rudeus-greyrat.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/rudeus-greyrat-preview.webp"
         },
         {
           "id": "mushoku-tensei-eris-boreas-greyrat",
           "name": "Eris Boreas Greyrat",
-          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/eris-boreas-greyrat.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/eris-boreas-greyrat.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/eris-boreas-greyrat-preview.webp"
         },
         {
           "id": "mushoku-tensei-sylphiette",
           "name": "Sylphiette",
-          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/sylphiette.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/sylphiette.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mushoku-tensei/sylphiette-preview.webp"
         }
       ]
     },
@@ -1564,22 +1749,26 @@
         {
           "id": "overlord-momonga",
           "name": "Momonga",
-          "src": "/Lochan-web/nicheone/assets/stickers/overlord/momonga.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/overlord/momonga.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/overlord/momonga-preview.webp"
         },
         {
           "id": "overlord-albedo",
           "name": "Albedo",
-          "src": "/Lochan-web/nicheone/assets/stickers/overlord/albedo.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/overlord/albedo.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/overlord/albedo-preview.webp"
         },
         {
           "id": "overlord-shalltear-bloodfallen",
           "name": "Shalltear Bloodfallen",
-          "src": "/Lochan-web/nicheone/assets/stickers/overlord/shalltear-bloodfallen.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/overlord/shalltear-bloodfallen.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/overlord/shalltear-bloodfallen-preview.webp"
         },
         {
           "id": "overlord-demiurge",
           "name": "Demiurge",
-          "src": "/Lochan-web/nicheone/assets/stickers/overlord/demiurge.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/overlord/demiurge.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/overlord/demiurge-preview.webp"
         }
       ]
     },
@@ -1592,22 +1781,26 @@
         {
           "id": "noragami-yato",
           "name": "Yato",
-          "src": "/Lochan-web/nicheone/assets/stickers/noragami/yato.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/noragami/yato.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/noragami/yato-preview.webp"
         },
         {
           "id": "noragami-hiyori-iki",
           "name": "Hiyori Iki",
-          "src": "/Lochan-web/nicheone/assets/stickers/noragami/hiyori-iki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/noragami/hiyori-iki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/noragami/hiyori-iki-preview.webp"
         },
         {
           "id": "noragami-yukine",
           "name": "Yukine",
-          "src": "/Lochan-web/nicheone/assets/stickers/noragami/yukine.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/noragami/yukine.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/noragami/yukine-preview.webp"
         },
         {
           "id": "noragami-bishamon",
           "name": "Bishamon",
-          "src": "/Lochan-web/nicheone/assets/stickers/noragami/bishamon.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/noragami/bishamon.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/noragami/bishamon-preview.webp"
         }
       ]
     },
@@ -1620,22 +1813,26 @@
         {
           "id": "code-geass-lelouch-lamperouge",
           "name": "Lelouch Lamperouge",
-          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/lelouch-lamperouge.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/lelouch-lamperouge.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/code-geass/lelouch-lamperouge-preview.webp"
         },
         {
           "id": "code-geass-c-c",
           "name": "C.C.",
-          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/c-c.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/c-c.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/code-geass/c-c-preview.webp"
         },
         {
           "id": "code-geass-kallen-stadtfeld",
           "name": "Kallen Stadtfeld",
-          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/kallen-stadtfeld.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/kallen-stadtfeld.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/code-geass/kallen-stadtfeld-preview.webp"
         },
         {
           "id": "code-geass-suzaku-kururugi",
           "name": "Suzaku Kururugi",
-          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/suzaku-kururugi.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/code-geass/suzaku-kururugi.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/code-geass/suzaku-kururugi-preview.webp"
         }
       ]
     },
@@ -1648,22 +1845,26 @@
         {
           "id": "steins-gate-kurisu-makise",
           "name": "Kurisu Makise",
-          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/kurisu-makise.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/kurisu-makise.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/steins-gate/kurisu-makise-preview.webp"
         },
         {
           "id": "steins-gate-rintarou-okabe",
           "name": "Rintarou Okabe",
-          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/rintarou-okabe.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/rintarou-okabe.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/steins-gate/rintarou-okabe-preview.webp"
         },
         {
           "id": "steins-gate-mayuri-shiina",
           "name": "Mayuri Shiina",
-          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/mayuri-shiina.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/mayuri-shiina.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/steins-gate/mayuri-shiina-preview.webp"
         },
         {
           "id": "steins-gate-suzuha-amane",
           "name": "Suzuha Amane",
-          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/suzuha-amane.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/steins-gate/suzuha-amane.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/steins-gate/suzuha-amane-preview.webp"
         }
       ]
     },
@@ -1681,17 +1882,20 @@
         {
           "id": "monster-kenzou-tenma",
           "name": "Kenzou Tenma",
-          "src": "/Lochan-web/nicheone/assets/stickers/monster/kenzou-tenma.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/monster/kenzou-tenma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/monster/kenzou-tenma-preview.webp"
         },
         {
           "id": "monster-wolfgang-grimmer",
           "name": "Wolfgang Grimmer",
-          "src": "/Lochan-web/nicheone/assets/stickers/monster/wolfgang-grimmer.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/monster/wolfgang-grimmer.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/monster/wolfgang-grimmer-preview.webp"
         },
         {
           "id": "monster-heinrich-runge",
           "name": "Heinrich Runge",
-          "src": "/Lochan-web/nicheone/assets/stickers/monster/heinrich-runge.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/monster/heinrich-runge.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/monster/heinrich-runge-preview.webp"
         }
       ]
     },
@@ -1704,22 +1908,26 @@
         {
           "id": "evangelion-asuka-langley-souryuu",
           "name": "Asuka Langley Souryuu",
-          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/asuka-langley-souryuu.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/asuka-langley-souryuu.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/evangelion/asuka-langley-souryuu-preview.webp"
         },
         {
           "id": "evangelion-rei-ayanami",
           "name": "Rei Ayanami",
-          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/rei-ayanami.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/rei-ayanami.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/evangelion/rei-ayanami-preview.webp"
         },
         {
           "id": "evangelion-shinji-ikari",
           "name": "Shinji Ikari",
-          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/shinji-ikari.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/shinji-ikari.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/evangelion/shinji-ikari-preview.webp"
         },
         {
           "id": "evangelion-misato-katsuragi",
           "name": "Misato Katsuragi",
-          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/misato-katsuragi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/evangelion/misato-katsuragi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/evangelion/misato-katsuragi-preview.webp"
         }
       ]
     },
@@ -1737,7 +1945,8 @@
         {
           "id": "edgerunners-david-martinez",
           "name": "David Martinez",
-          "src": "/Lochan-web/nicheone/assets/stickers/edgerunners/david-martinez.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/edgerunners/david-martinez.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/edgerunners/david-martinez-preview.webp"
         },
         {
           "id": "edgerunners-rebecca",
@@ -1747,7 +1956,8 @@
         {
           "id": "edgerunners-maine",
           "name": "Maine",
-          "src": "/Lochan-web/nicheone/assets/stickers/edgerunners/maine.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/edgerunners/maine.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/edgerunners/maine-preview.webp"
         }
       ]
     },
@@ -1760,22 +1970,26 @@
         {
           "id": "parasyte-shinichi-izumi",
           "name": "Shinichi Izumi",
-          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/shinichi-izumi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/shinichi-izumi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/parasyte/shinichi-izumi-preview.webp"
         },
         {
           "id": "parasyte-migi",
           "name": "Migi",
-          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/migi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/migi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/parasyte/migi-preview.webp"
         },
         {
           "id": "parasyte-kana-kimishima",
           "name": "Kana Kimishima",
-          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/kana-kimishima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/kana-kimishima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/parasyte/kana-kimishima-preview.webp"
         },
         {
           "id": "parasyte-ryouko-tamiya",
           "name": "Ryouko Tamiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/ryouko-tamiya.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/parasyte/ryouko-tamiya.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/parasyte/ryouko-tamiya-preview.webp"
         }
       ]
     },
@@ -1788,17 +2002,20 @@
         {
           "id": "spy-x-family-yor-forger",
           "name": "Yor Forger",
-          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/yor-forger.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/yor-forger.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spy-x-family/yor-forger-preview.webp"
         },
         {
           "id": "spy-x-family-anya-forger",
           "name": "Anya Forger",
-          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/anya-forger.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/anya-forger.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spy-x-family/anya-forger-preview.webp"
         },
         {
           "id": "spy-x-family-loid-forger",
           "name": "Loid Forger",
-          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/loid-forger.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spy-x-family/loid-forger.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spy-x-family/loid-forger-preview.webp"
         },
         {
           "id": "spy-x-family-narrator",
@@ -1816,22 +2033,26 @@
         {
           "id": "haikyuu-shouyou-hinata",
           "name": "Shouyou Hinata",
-          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/shouyou-hinata.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/shouyou-hinata.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/haikyuu/shouyou-hinata-preview.webp"
         },
         {
           "id": "haikyuu-tobio-kageyama",
           "name": "Tobio Kageyama",
-          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/tobio-kageyama.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/tobio-kageyama.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/haikyuu/tobio-kageyama-preview.webp"
         },
         {
           "id": "haikyuu-yuu-nishinoya",
           "name": "Yuu Nishinoya",
-          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/yuu-nishinoya.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/yuu-nishinoya.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/haikyuu/yuu-nishinoya-preview.webp"
         },
         {
           "id": "haikyuu-kiyoko-shimizu",
           "name": "Kiyoko Shimizu",
-          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/kiyoko-shimizu.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/haikyuu/kiyoko-shimizu.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/haikyuu/kiyoko-shimizu-preview.webp"
         }
       ]
     },
@@ -1844,22 +2065,26 @@
         {
           "id": "kurokos-basketball-tetsuya-kuroko",
           "name": "Tetsuya Kuroko",
-          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/tetsuya-kuroko.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/tetsuya-kuroko.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/tetsuya-kuroko-preview.webp"
         },
         {
           "id": "kurokos-basketball-taiga-kagami",
           "name": "Taiga Kagami",
-          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/taiga-kagami.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/taiga-kagami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/taiga-kagami-preview.webp"
         },
         {
           "id": "kurokos-basketball-teppei-kiyoshi",
           "name": "Teppei Kiyoshi",
-          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/teppei-kiyoshi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/teppei-kiyoshi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/teppei-kiyoshi-preview.webp"
         },
         {
           "id": "kurokos-basketball-junpei-hyuuga",
           "name": "Junpei Hyuuga",
-          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/junpei-hyuuga.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/junpei-hyuuga.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kurokos-basketball/junpei-hyuuga-preview.webp"
         }
       ]
     },
@@ -1872,22 +2097,26 @@
         {
           "id": "kaguya-sama-kaguya-shinomiya",
           "name": "Kaguya Shinomiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/kaguya-shinomiya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/kaguya-shinomiya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/kaguya-shinomiya-preview.webp"
         },
         {
           "id": "kaguya-sama-chika-fujiwara",
           "name": "Chika Fujiwara",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/chika-fujiwara.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/chika-fujiwara.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/chika-fujiwara-preview.webp"
         },
         {
           "id": "kaguya-sama-miko-iino",
           "name": "Miko Iino",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/miko-iino.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/miko-iino.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/miko-iino-preview.webp"
         },
         {
           "id": "kaguya-sama-yuu-ishigami",
           "name": "Yuu Ishigami",
-          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/yuu-ishigami.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/yuu-ishigami.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kaguya-sama/yuu-ishigami-preview.webp"
         }
       ]
     },
@@ -1900,22 +2129,26 @@
         {
           "id": "horimiya-izumi-miyamura",
           "name": "Izumi Miyamura",
-          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/izumi-miyamura.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/izumi-miyamura.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/horimiya/izumi-miyamura-preview.webp"
         },
         {
           "id": "horimiya-kyouko-hori",
           "name": "Kyouko Hori",
-          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/kyouko-hori.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/kyouko-hori.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/horimiya/kyouko-hori-preview.webp"
         },
         {
           "id": "horimiya-yuki-yoshikawa",
           "name": "Yuki Yoshikawa",
-          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/yuki-yoshikawa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/yuki-yoshikawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/horimiya/yuki-yoshikawa-preview.webp"
         },
         {
           "id": "horimiya-remi-ayasaki",
           "name": "Remi Ayasaki",
-          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/remi-ayasaki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/horimiya/remi-ayasaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/horimiya/remi-ayasaki-preview.webp"
         }
       ]
     },
@@ -1928,22 +2161,26 @@
         {
           "id": "bocchi-the-rock-hitori-gotou",
           "name": "Hitori Gotou",
-          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/hitori-gotou.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/hitori-gotou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/hitori-gotou-preview.webp"
         },
         {
           "id": "bocchi-the-rock-nijika-ijichi",
           "name": "Nijika Ijichi",
-          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/nijika-ijichi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/nijika-ijichi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/nijika-ijichi-preview.webp"
         },
         {
           "id": "bocchi-the-rock-ryou-yamada",
           "name": "Ryou Yamada",
-          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ryou-yamada.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ryou-yamada.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ryou-yamada-preview.webp"
         },
         {
           "id": "bocchi-the-rock-ikuyo-kita",
           "name": "Ikuyo Kita",
-          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ikuyo-kita.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ikuyo-kita.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/bocchi-the-rock/ikuyo-kita-preview.webp"
         }
       ]
     },
@@ -1956,22 +2193,26 @@
         {
           "id": "spirited-away-haku",
           "name": "Haku",
-          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/haku.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/haku.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spirited-away/haku-preview.webp"
         },
         {
           "id": "spirited-away-chihiro-ogino",
           "name": "Chihiro Ogino",
-          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/chihiro-ogino.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/chihiro-ogino.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spirited-away/chihiro-ogino-preview.webp"
         },
         {
           "id": "spirited-away-kaonashi",
           "name": "Kaonashi",
-          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/kaonashi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/kaonashi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spirited-away/kaonashi-preview.webp"
         },
         {
           "id": "spirited-away-makkuro-kurosuke",
           "name": "Makkuro-Kurosuke",
-          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/makkuro-kurosuke.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/spirited-away/makkuro-kurosuke.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/spirited-away/makkuro-kurosuke-preview.webp"
         }
       ]
     },
@@ -1984,7 +2225,8 @@
         {
           "id": "totoro-totoro",
           "name": "Totoro",
-          "src": "/Lochan-web/nicheone/assets/stickers/totoro/totoro.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/totoro/totoro.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/totoro/totoro-preview.webp"
         },
         {
           "id": "totoro-satsuki-kusakabe",
@@ -1999,7 +2241,8 @@
         {
           "id": "totoro-makkuro-kurosuke",
           "name": "Makkuro-Kurosuke",
-          "src": "/Lochan-web/nicheone/assets/stickers/totoro/makkuro-kurosuke.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/totoro/makkuro-kurosuke.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/totoro/makkuro-kurosuke-preview.webp"
         }
       ]
     },
@@ -2012,12 +2255,14 @@
         {
           "id": "howls-moving-castle-howl",
           "name": "Howl",
-          "src": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/howl.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/howl.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/howl-preview.webp"
         },
         {
           "id": "howls-moving-castle-sophie-hatter",
           "name": "Sophie Hatter",
-          "src": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/sophie-hatter.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/sophie-hatter.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/howls-moving-castle/sophie-hatter-preview.webp"
         },
         {
           "id": "howls-moving-castle-calcifer",
@@ -2040,22 +2285,26 @@
         {
           "id": "princess-mononoke-san",
           "name": "San",
-          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/san.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/san.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/san-preview.webp"
         },
         {
           "id": "princess-mononoke-ashitaka",
           "name": "Ashitaka",
-          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/ashitaka.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/ashitaka.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/ashitaka-preview.webp"
         },
         {
           "id": "princess-mononoke-moro-no-kimi",
           "name": "Moro no Kimi",
-          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/moro-no-kimi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/moro-no-kimi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/moro-no-kimi-preview.webp"
         },
         {
           "id": "princess-mononoke-eboshi-gozen",
           "name": "Eboshi Gozen",
-          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/eboshi-gozen.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/eboshi-gozen.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/princess-mononoke/eboshi-gozen-preview.webp"
         }
       ]
     },
@@ -2068,22 +2317,26 @@
         {
           "id": "ponyo-ponyo",
           "name": "Ponyo",
-          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/ponyo.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/ponyo.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/ponyo/ponyo-preview.webp"
         },
         {
           "id": "ponyo-sousuke",
           "name": "Sousuke",
-          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/sousuke.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/sousuke.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/ponyo/sousuke-preview.webp"
         },
         {
           "id": "ponyo-fujimoto",
           "name": "Fujimoto",
-          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/fujimoto.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/fujimoto.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/ponyo/fujimoto-preview.webp"
         },
         {
           "id": "ponyo-lisa",
           "name": "Lisa",
-          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/lisa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/ponyo/lisa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/ponyo/lisa-preview.webp"
         }
       ]
     },
@@ -2096,22 +2349,26 @@
         {
           "id": "kikis-delivery-service-kiki",
           "name": "Kiki",
-          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/kiki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/kiki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/kiki-preview.webp"
         },
         {
           "id": "kikis-delivery-service-jiji",
           "name": "Jiji",
-          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/jiji.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/jiji.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/jiji-preview.webp"
         },
         {
           "id": "kikis-delivery-service-ursula",
           "name": "Ursula",
-          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/ursula.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/ursula.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/ursula-preview.webp"
         },
         {
           "id": "kikis-delivery-service-tombo-kopoli",
           "name": "Tombo Kopoli",
-          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/tombo-kopoli.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/tombo-kopoli.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kikis-delivery-service/tombo-kopoli-preview.webp"
         }
       ]
     },
@@ -2124,22 +2381,26 @@
         {
           "id": "assassination-classroom-karma-akabane",
           "name": "Karma Akabane",
-          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/karma-akabane.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/karma-akabane.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/karma-akabane-preview.webp"
         },
         {
           "id": "assassination-classroom-koro-sensei",
           "name": "Koro-sensei",
-          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/koro-sensei.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/koro-sensei.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/koro-sensei-preview.webp"
         },
         {
           "id": "assassination-classroom-nagisa-shiota",
           "name": "Nagisa Shiota",
-          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/nagisa-shiota.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/nagisa-shiota.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/nagisa-shiota-preview.webp"
         },
         {
           "id": "assassination-classroom-tadaomi-karasuma",
           "name": "Tadaomi Karasuma",
-          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/tadaomi-karasuma.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/tadaomi-karasuma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/assassination-classroom/tadaomi-karasuma-preview.webp"
         }
       ]
     },
@@ -2152,22 +2413,26 @@
         {
           "id": "classroom-of-the-elite-kiyotaka-ayanokouji",
           "name": "Kiyotaka Ayanokouji",
-          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kiyotaka-ayanokouji.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kiyotaka-ayanokouji.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kiyotaka-ayanokouji-preview.webp"
         },
         {
           "id": "classroom-of-the-elite-suzune-horikita",
           "name": "Suzune Horikita",
-          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/suzune-horikita.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/suzune-horikita.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/suzune-horikita-preview.webp"
         },
         {
           "id": "classroom-of-the-elite-airi-sakura",
           "name": "Airi Sakura",
-          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/airi-sakura.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/airi-sakura.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/airi-sakura-preview.webp"
         },
         {
           "id": "classroom-of-the-elite-kikyou-kushida",
           "name": "Kikyou Kushida",
-          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kikyou-kushida.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kikyou-kushida.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/classroom-of-the-elite/kikyou-kushida-preview.webp"
         }
       ]
     },
@@ -2180,22 +2445,26 @@
         {
           "id": "tokyo-revengers-manjirou-sano",
           "name": "Manjirou Sano",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/manjirou-sano.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/manjirou-sano.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/manjirou-sano-preview.webp"
         },
         {
           "id": "tokyo-revengers-ken-ryuuguji",
           "name": "Ken Ryuuguji",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/ken-ryuuguji.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/ken-ryuuguji.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/ken-ryuuguji-preview.webp"
         },
         {
           "id": "tokyo-revengers-takemichi-hanagaki",
           "name": "Takemichi Hanagaki",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/takemichi-hanagaki.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/takemichi-hanagaki.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/takemichi-hanagaki-preview.webp"
         },
         {
           "id": "tokyo-revengers-hinata-tachibana",
           "name": "Hinata Tachibana",
-          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/hinata-tachibana.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/hinata-tachibana.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/tokyo-revengers/hinata-tachibana-preview.webp"
         }
       ]
     },
@@ -2208,7 +2477,8 @@
         {
           "id": "apothecary-diaries-maomao",
           "name": "Maomao",
-          "src": "/Lochan-web/nicheone/assets/stickers/apothecary-diaries/maomao.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/apothecary-diaries/maomao.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/apothecary-diaries/maomao-preview.webp"
         },
         {
           "id": "apothecary-diaries-jinshi",
@@ -2236,22 +2506,26 @@
         {
           "id": "sakamoto-days-tarou-sakamoto",
           "name": "Tarou Sakamoto",
-          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/tarou-sakamoto.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/tarou-sakamoto.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/tarou-sakamoto-preview.webp"
         },
         {
           "id": "sakamoto-days-shin-asakura",
           "name": "Shin Asakura",
-          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/shin-asakura.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/shin-asakura.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/shin-asakura-preview.webp"
         },
         {
           "id": "sakamoto-days-yoichi-nagumo",
           "name": "Yoichi Nagumo",
-          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/yoichi-nagumo.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/yoichi-nagumo.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/yoichi-nagumo-preview.webp"
         },
         {
           "id": "sakamoto-days-osaragi",
           "name": "Osaragi",
-          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/osaragi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/osaragi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/sakamoto-days/osaragi-preview.webp"
         }
       ]
     },
@@ -2264,22 +2538,26 @@
         {
           "id": "gintama-gintoki-sakata",
           "name": "Gintoki Sakata",
-          "src": "/Lochan-web/nicheone/assets/stickers/gintama/gintoki-sakata.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/gintama/gintoki-sakata.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/gintama/gintoki-sakata-preview.webp"
         },
         {
           "id": "gintama-kagura",
           "name": "Kagura",
-          "src": "/Lochan-web/nicheone/assets/stickers/gintama/kagura.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/gintama/kagura.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/gintama/kagura-preview.webp"
         },
         {
           "id": "gintama-shinpachi-shimura",
           "name": "Shinpachi Shimura",
-          "src": "/Lochan-web/nicheone/assets/stickers/gintama/shinpachi-shimura.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/gintama/shinpachi-shimura.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/gintama/shinpachi-shimura-preview.webp"
         },
         {
           "id": "gintama-sadaharu",
           "name": "Sadaharu",
-          "src": "/Lochan-web/nicheone/assets/stickers/gintama/sadaharu.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/gintama/sadaharu.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/gintama/sadaharu-preview.webp"
         }
       ]
     },
@@ -2305,12 +2583,14 @@
           "id": "initial-d-3",
           "name": "Ryousuke Takahashi",
           "src": "/Lochan-web/nicheone/assets/stickers/initial-d/char-3.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/initial-d/char-3-preview.webp",
           "source": "AniList"
         },
         {
           "id": "initial-d-4",
           "name": "Keisuke Takahashi",
           "src": "/Lochan-web/nicheone/assets/stickers/initial-d/char-4.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/initial-d/char-4-preview.webp",
           "source": "AniList"
         }
       ]
@@ -2324,22 +2604,26 @@
         {
           "id": "cowboy-bebop-spike-spiegel",
           "name": "Spike Spiegel",
-          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/spike-spiegel.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/spike-spiegel.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/spike-spiegel-preview.webp"
         },
         {
           "id": "cowboy-bebop-faye-valentine",
           "name": "Faye Valentine",
-          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/faye-valentine.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/faye-valentine.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/faye-valentine-preview.webp"
         },
         {
           "id": "cowboy-bebop-edward-wong-hau-pepelu-tivrusky-iv",
           "name": "Edward Wong Hau Pepelu Tivrusky IV",
-          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/edward-wong-hau-pepelu-tivrusky-iv.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/edward-wong-hau-pepelu-tivrusky-iv.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/edward-wong-hau-pepelu-tivrusky-iv-preview.webp"
         },
         {
           "id": "cowboy-bebop-jet-black",
           "name": "Jet Black",
-          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/jet-black.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/jet-black.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/cowboy-bebop/jet-black-preview.webp"
         }
       ]
     },
@@ -2352,12 +2636,14 @@
         {
           "id": "trigun-vash-the-stampede",
           "name": "Vash the Stampede",
-          "src": "/Lochan-web/nicheone/assets/stickers/trigun/vash-the-stampede.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/trigun/vash-the-stampede.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/trigun/vash-the-stampede-preview.webp"
         },
         {
           "id": "trigun-nicholas-d-wolfwood",
           "name": "Nicholas D. Wolfwood",
-          "src": "/Lochan-web/nicheone/assets/stickers/trigun/nicholas-d-wolfwood.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/trigun/nicholas-d-wolfwood.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/trigun/nicholas-d-wolfwood-preview.webp"
         },
         {
           "id": "trigun-milly-thompson",
@@ -2385,17 +2671,20 @@
         {
           "id": "pokemon-anime-satoshi",
           "name": "Satoshi",
-          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/satoshi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/satoshi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/satoshi-preview.webp"
         },
         {
           "id": "pokemon-anime-pikachu",
           "name": "Pikachu",
-          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/pikachu.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/pikachu.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/pikachu-preview.webp"
         },
         {
           "id": "pokemon-anime-kojirou",
           "name": "Kojirou",
-          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/kojirou.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/kojirou.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/pokemon-anime/kojirou-preview.webp"
         }
       ]
     },
@@ -2408,17 +2697,20 @@
         {
           "id": "yugioh-yami-yuugi",
           "name": "Yami Yuugi",
-          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/yami-yuugi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/yami-yuugi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/yugioh/yami-yuugi-preview.webp"
         },
         {
           "id": "yugioh-seto-kaiba",
           "name": "Seto Kaiba",
-          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/seto-kaiba.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/seto-kaiba.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/yugioh/seto-kaiba-preview.webp"
         },
         {
           "id": "yugioh-katsuya-jonouchi",
           "name": "Katsuya Jonouchi",
-          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/katsuya-jonouchi.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/yugioh/katsuya-jonouchi.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/yugioh/katsuya-jonouchi-preview.webp"
         },
         {
           "id": "yugioh-yuugi-mutou",
@@ -2436,22 +2728,26 @@
         {
           "id": "beyblade-kai-hiwatari",
           "name": "Kai Hiwatari",
-          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/kai-hiwatari.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/kai-hiwatari.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/beyblade/kai-hiwatari-preview.webp"
         },
         {
           "id": "beyblade-takao-kinomiya",
           "name": "Takao Kinomiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/takao-kinomiya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/takao-kinomiya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/beyblade/takao-kinomiya-preview.webp"
         },
         {
           "id": "beyblade-rei-kon",
           "name": "Rei Kon",
-          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/rei-kon.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/rei-kon.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/beyblade/rei-kon-preview.webp"
         },
         {
           "id": "beyblade-max-mizuhara",
           "name": "Max Mizuhara",
-          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/max-mizuhara.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/beyblade/max-mizuhara.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/beyblade/max-mizuhara-preview.webp"
         }
       ]
     },
@@ -2464,22 +2760,26 @@
         {
           "id": "inuyasha-inuyasha",
           "name": "Inuyasha",
-          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/inuyasha.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/inuyasha.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/inuyasha/inuyasha-preview.webp"
         },
         {
           "id": "inuyasha-kagome-higurashi",
           "name": "Kagome Higurashi",
-          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/kagome-higurashi.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/kagome-higurashi.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/inuyasha/kagome-higurashi-preview.webp"
         },
         {
           "id": "inuyasha-sango",
           "name": "Sango",
-          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/sango.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/sango.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/inuyasha/sango-preview.webp"
         },
         {
           "id": "inuyasha-miroku",
           "name": "Miroku",
-          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/miroku.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/inuyasha/miroku.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/inuyasha/miroku-preview.webp"
         }
       ]
     },
@@ -2492,22 +2792,26 @@
         {
           "id": "baki-baki-hanma",
           "name": "Baki Hanma",
-          "src": "/Lochan-web/nicheone/assets/stickers/baki/baki-hanma.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/baki/baki-hanma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/baki/baki-hanma-preview.webp"
         },
         {
           "id": "baki-yuujirou-hanma",
           "name": "Yuujirou Hanma",
-          "src": "/Lochan-web/nicheone/assets/stickers/baki/yuujirou-hanma.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/baki/yuujirou-hanma.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/baki/yuujirou-hanma-preview.webp"
         },
         {
           "id": "baki-kaoru-hanayama",
           "name": "Kaoru Hanayama",
-          "src": "/Lochan-web/nicheone/assets/stickers/baki/kaoru-hanayama.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/baki/kaoru-hanayama.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/baki/kaoru-hanayama-preview.webp"
         },
         {
           "id": "baki-oliva-biscuit",
           "name": "Oliva Biscuit",
-          "src": "/Lochan-web/nicheone/assets/stickers/baki/oliva-biscuit.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/baki/oliva-biscuit.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/baki/oliva-biscuit-preview.webp"
         }
       ]
     },
@@ -2520,12 +2824,14 @@
         {
           "id": "kengan-ashura-ouma-tokita",
           "name": "Ouma Tokita",
-          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/ouma-tokita.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/ouma-tokita.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/ouma-tokita-preview.webp"
         },
         {
           "id": "kengan-ashura-kazuo-yamashita",
           "name": "Kazuo Yamashita",
-          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/kazuo-yamashita.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/kazuo-yamashita.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/kazuo-yamashita-preview.webp"
         },
         {
           "id": "kengan-ashura-narrator",
@@ -2535,7 +2841,8 @@
         {
           "id": "kengan-ashura-cosmo-imai",
           "name": "Cosmo Imai",
-          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/cosmo-imai.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/cosmo-imai.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/kengan-ashura/cosmo-imai-preview.webp"
         }
       ]
     },
@@ -2548,12 +2855,14 @@
         {
           "id": "wind-breaker-haruka-sakura",
           "name": "Haruka Sakura",
-          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/haruka-sakura.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/haruka-sakura.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/wind-breaker/haruka-sakura-preview.webp"
         },
         {
           "id": "wind-breaker-hayato-suou",
           "name": "Hayato Suou",
-          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/hayato-suou.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/hayato-suou.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/wind-breaker/hayato-suou-preview.webp"
         },
         {
           "id": "wind-breaker-hajime-umemiya",
@@ -2563,7 +2872,8 @@
         {
           "id": "wind-breaker-jou-togame",
           "name": "Jou Togame",
-          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/jou-togame.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/wind-breaker/jou-togame.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/wind-breaker/jou-togame-preview.webp"
         }
       ]
     },
@@ -2576,22 +2886,26 @@
         {
           "id": "mashle-mash-burnedead",
           "name": "Mash Burnedead",
-          "src": "/Lochan-web/nicheone/assets/stickers/mashle/mash-burnedead.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/mashle/mash-burnedead.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mashle/mash-burnedead-preview.webp"
         },
         {
           "id": "mashle-lance-crown",
           "name": "Lance Crown",
-          "src": "/Lochan-web/nicheone/assets/stickers/mashle/lance-crown.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/mashle/lance-crown.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mashle/lance-crown-preview.webp"
         },
         {
           "id": "mashle-dot-barrett",
           "name": "Dot Barrett",
-          "src": "/Lochan-web/nicheone/assets/stickers/mashle/dot-barrett.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/mashle/dot-barrett.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mashle/dot-barrett-preview.webp"
         },
         {
           "id": "mashle-finn-ames",
           "name": "Finn Ames",
-          "src": "/Lochan-web/nicheone/assets/stickers/mashle/finn-ames.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/mashle/finn-ames.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mashle/finn-ames-preview.webp"
         }
       ]
     },
@@ -2604,17 +2918,20 @@
         {
           "id": "promised-neverland-ray",
           "name": "Ray",
-          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/ray.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/ray.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/promised-neverland/ray-preview.webp"
         },
         {
           "id": "promised-neverland-norman",
           "name": "Norman",
-          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/norman.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/norman.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/promised-neverland/norman-preview.webp"
         },
         {
           "id": "promised-neverland-emma",
           "name": "Emma",
-          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/emma.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/promised-neverland/emma.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/promised-neverland/emma-preview.webp"
         },
         {
           "id": "promised-neverland-phil",
@@ -2632,7 +2949,8 @@
         {
           "id": "oshi-no-ko-kana-arima",
           "name": "Kana Arima",
-          "src": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/kana-arima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/kana-arima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/kana-arima-preview.webp"
         },
         {
           "id": "oshi-no-ko-aquamarine-hoshino",
@@ -2647,7 +2965,8 @@
         {
           "id": "oshi-no-ko-akane-kurokawa",
           "name": "Akane Kurokawa",
-          "src": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/akane-kurokawa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/akane-kurokawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/oshi-no-ko/akane-kurokawa-preview.webp"
         }
       ]
     },
@@ -2660,12 +2979,14 @@
         {
           "id": "a-silent-voice-shouko-nishimiya",
           "name": "Shouko Nishimiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouko-nishimiya.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouko-nishimiya.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouko-nishimiya-preview.webp"
         },
         {
           "id": "a-silent-voice-shouya-ishida",
           "name": "Shouya Ishida",
-          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouya-ishida.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouya-ishida.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/shouya-ishida-preview.webp"
         },
         {
           "id": "a-silent-voice-naoka-ueno",
@@ -2675,7 +2996,8 @@
         {
           "id": "a-silent-voice-yuzuru-nishimiya",
           "name": "Yuzuru Nishimiya",
-          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/yuzuru-nishimiya.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/yuzuru-nishimiya.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/a-silent-voice/yuzuru-nishimiya-preview.webp"
         }
       ]
     },
@@ -2688,22 +3010,26 @@
         {
           "id": "weathering-with-you-hina-amano",
           "name": "Hina Amano",
-          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hina-amano.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hina-amano.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hina-amano-preview.webp"
         },
         {
           "id": "weathering-with-you-hodaka-morishima",
           "name": "Hodaka Morishima",
-          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hodaka-morishima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hodaka-morishima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/hodaka-morishima-preview.webp"
         },
         {
           "id": "weathering-with-you-mitsuha-miyamizu",
           "name": "Mitsuha Miyamizu",
-          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/mitsuha-miyamizu.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/mitsuha-miyamizu.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/mitsuha-miyamizu-preview.webp"
         },
         {
           "id": "weathering-with-you-taki-tachibana",
           "name": "Taki Tachibana",
-          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/taki-tachibana.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/taki-tachibana.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/weathering-with-you/taki-tachibana-preview.webp"
         }
       ]
     },
@@ -2716,12 +3042,14 @@
         {
           "id": "suzume-suzume-iwato",
           "name": "Suzume Iwato",
-          "src": "/Lochan-web/nicheone/assets/stickers/suzume/suzume-iwato.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/suzume/suzume-iwato.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/suzume/suzume-iwato-preview.webp"
         },
         {
           "id": "suzume-souta-munakata",
           "name": "Souta Munakata",
-          "src": "/Lochan-web/nicheone/assets/stickers/suzume/souta-munakata.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/suzume/souta-munakata.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/suzume/souta-munakata-preview.webp"
         },
         {
           "id": "suzume-daijin",
@@ -2731,7 +3059,8 @@
         {
           "id": "suzume-tomoya-serizawa",
           "name": "Tomoya Serizawa",
-          "src": "/Lochan-web/nicheone/assets/stickers/suzume/tomoya-serizawa.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/suzume/tomoya-serizawa.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/suzume/tomoya-serizawa-preview.webp"
         }
       ]
     },
@@ -2744,17 +3073,20 @@
         {
           "id": "violet-evergarden-violet-evergarden",
           "name": "Violet Evergarden",
-          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/violet-evergarden.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/violet-evergarden.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/violet-evergarden-preview.webp"
         },
         {
           "id": "violet-evergarden-gilbert-bougainvillea",
           "name": "Gilbert Bougainvillea",
-          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/gilbert-bougainvillea.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/gilbert-bougainvillea.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/gilbert-bougainvillea-preview.webp"
         },
         {
           "id": "violet-evergarden-benedict-blue",
           "name": "Benedict Blue",
-          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/benedict-blue.jpg"
+          "src": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/benedict-blue.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/violet-evergarden/benedict-blue-preview.webp"
         },
         {
           "id": "violet-evergarden-cattleya-baudelaire",
@@ -2772,22 +3104,26 @@
         {
           "id": "your-lie-in-april-kaori-miyazono",
           "name": "Kaori Miyazono",
-          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kaori-miyazono.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kaori-miyazono.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kaori-miyazono-preview.webp"
         },
         {
           "id": "your-lie-in-april-kousei-arima",
           "name": "Kousei Arima",
-          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kousei-arima.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kousei-arima.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/kousei-arima-preview.webp"
         },
         {
           "id": "your-lie-in-april-ryouta-watari",
           "name": "Ryouta Watari",
-          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/ryouta-watari.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/ryouta-watari.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/ryouta-watari-preview.webp"
         },
         {
           "id": "your-lie-in-april-tsubaki-sawabe",
           "name": "Tsubaki Sawabe",
-          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/tsubaki-sawabe.png"
+          "src": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/tsubaki-sawabe.png",
+          "preview": "/Lochan-web/nicheone/assets/stickers/your-lie-in-april/tsubaki-sawabe-preview.webp"
         }
       ]
     },
@@ -2800,6 +3136,7 @@
           "id": "mint-armored-samurai-mech-transparent",
           "name": "Armored Samurai Mech",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/armored-samurai-mech-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/armored-samurai-mech-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2812,12 +3149,14 @@
           "id": "mint-cyber-ninja-character-transparent",
           "name": "Cyber Ninja Character",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/cyber-ninja-character-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/cyber-ninja-character-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-cyber-samurai-character-transparent",
           "name": "Cyber Samurai Character",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/cyber-samurai-character-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/cyber-samurai-character-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2830,36 +3169,42 @@
           "id": "mint-female-samurai-warrior-transparent",
           "name": "Female Samurai Warrior",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/female-samurai-warrior-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/female-samurai-warrior-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-samurai-warrior-character-transparent",
           "name": "Samurai Warrior Character",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/samurai-warrior-character-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/samurai-warrior-character-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-wandering-ronin-samurai-transparent",
           "name": "Wandering Ronin Samurai",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/wandering-ronin-samurai-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/wandering-ronin-samurai-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-action-figure-transparent",
           "name": "Anime Action Figure",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-action-figure-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-action-figure-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-android-girl-transparent",
           "name": "Anime Android Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-android-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-android-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-angel-girl-transparent",
           "name": "Anime Angel Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-angel-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-angel-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2878,12 +3223,14 @@
           "id": "mint-anime-basketball-player-transparent",
           "name": "Anime Basketball Player",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-basketball-player-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-basketball-player-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-boxer-character-transparent",
           "name": "Anime Boxer Character",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-boxer-character-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-boxer-character-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2944,6 +3291,7 @@
           "id": "mint-anime-boy-with-sword-transparent",
           "name": "Anime Boy With Sword",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-boy-with-sword-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-boy-with-sword-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2974,18 +3322,21 @@
           "id": "mint-anime-cyberpunk-girl-transparent",
           "name": "Anime Cyberpunk Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-cyberpunk-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-cyberpunk-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-demon-girl-transparent",
           "name": "Anime Demon Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-demon-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-demon-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-demon-lord-character-transparent",
           "name": "Anime Demon Lord Character",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-demon-lord-character-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-demon-lord-character-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -2998,12 +3349,14 @@
           "id": "mint-anime-dragon-girl-transparent",
           "name": "Anime Dragon Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-dragon-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-dragon-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
           "id": "mint-anime-elf-girl-transparent",
           "name": "Anime Elf Girl",
           "src": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-elf-girl-transparent.webp",
+          "preview": "/Lochan-web/nicheone/assets/stickers/mint-chibi/anime-elf-girl-transparent-preview.webp",
           "source": "Mint.gg 3D Cutout"
         },
         {
@@ -3023,6 +3376,7 @@
           "id": "natsu-hoodie",
           "name": "Hoodie Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/hoodie.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/hoodie-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/hoodie"
         },
@@ -3030,6 +3384,7 @@
           "id": "natsu-ribbon",
           "name": "Ribbon Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/ribbon.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/ribbon-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/ribbon"
         },
@@ -3037,6 +3392,7 @@
           "id": "natsu-checked",
           "name": "Checked Outfit Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/checked.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/checked-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/checked"
         },
@@ -3044,6 +3400,7 @@
           "id": "natsu-pigtails",
           "name": "Pigtails Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/pigtails.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/pigtails-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/pigtails"
         },
@@ -3051,6 +3408,7 @@
           "id": "natsu-hat",
           "name": "Hat Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/hat.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/hat-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/hat"
         },
@@ -3058,6 +3416,7 @@
           "id": "natsu-cloak",
           "name": "Cloak Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/cloak.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/cloak-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/cloak"
         },
@@ -3065,6 +3424,7 @@
           "id": "natsu-kuro",
           "name": "Kuro Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/kuro.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/kuro-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/kuro"
         },
@@ -3072,6 +3432,7 @@
           "id": "natsu-pastel",
           "name": "Pastel Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/pastel.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/pastel-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/pastel"
         },
@@ -3079,6 +3440,7 @@
           "id": "natsu-gin",
           "name": "Gin Character Pack",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/gin.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/gin-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/gin"
         },
@@ -3086,6 +3448,7 @@
           "id": "natsu-symbol01",
           "name": "Hand-Drawn UI Symbols (32)",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/symbol01.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/symbol01-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/symbol01"
         },
@@ -3093,6 +3456,7 @@
           "id": "natsu-item01",
           "name": "Fantasy Item Icons (32)",
           "src": "/Lochan-web/nicheone/assets/stickers/natsuyaya/item01.jpg",
+          "preview": "/Lochan-web/nicheone/assets/stickers/natsuyaya/item01-preview.webp",
           "source": "Natsuyaya Gumroad",
           "link": "https://natsuyaya.gumroad.com/l/item01"
         }

@@ -308,7 +308,7 @@ function renderCategoryPills () {
   );
 
   scoped.forEach((cat, idx) => {
-    const thumb = cat.items[0]?.src || '';
+    const thumb = cat.items[0]?.preview || cat.items[0]?.src || '';
     wrap.appendChild(
       createStitchedButton(
         cat.slug,
@@ -374,50 +374,21 @@ function renderCatalog () {
     const grid = document.createElement('div');
     grid.className = 'sticker-grid';
 
-    matchingItems.forEach((item) => {
-      const card = document.createElement('article');
-      card.className = 'sticker-card';
-
-      const imgWrap = document.createElement('div');
-      imgWrap.className = 'sticker-card-img-wrap';
-      const img = document.createElement('img');
-      img.loading = 'lazy';
-      img.decoding = 'async';
-      img.src = item.src;
-      img.alt = `${item.name} — ${cat.title} sticker`;
-      imgWrap.appendChild(img);
-
-      const title = document.createElement('p');
-      title.className = 'sticker-card-title';
-      title.textContent = item.name;
-
-      const actions = document.createElement('div');
-      actions.className = 'sticker-card-actions';
-
-      const stickBtn = document.createElement('button');
-      stickBtn.type = 'button';
-      stickBtn.className = 'sticker-mini-btn sticker-mini-btn--stick';
-      stickBtn.textContent = 'Stick';
-      stickBtn.addEventListener('click', () => {
-        addBoardSticker(item);
-        saveScrapbook();
-        renderScrapbook();
-      });
-
-      const dlLink = document.createElement('a');
-      dlLink.className = 'sticker-mini-btn';
-      dlLink.href = item.src;
-      dlLink.download = `${item.id}${item.src.slice(item.src.lastIndexOf('.'))}`;
-      dlLink.textContent = 'Save';
-
-      actions.appendChild(stickBtn);
-      actions.appendChild(dlLink);
-
-      card.appendChild(imgWrap);
-      card.appendChild(title);
-      card.appendChild(actions);
-      grid.appendChild(card);
-    });
+    grid.innerHTML = matchingItems.map(item => {
+      const alt = escapeHtml(`${item.name} — ${cat.title} sticker`);
+      const filename = escapeHtml(item.id + item.src.slice(item.src.lastIndexOf('.')));
+      return `
+        <article class="sticker-card">
+          <div class="sticker-card-img-wrap">
+            <img loading="lazy" decoding="async" src="${escapeHtml(item.preview || item.src)}" alt="${alt}">
+          </div>
+          <p class="sticker-card-title">${escapeHtml(item.name)}</p>
+          <div class="sticker-card-actions">
+            <button type="button" class="sticker-mini-btn sticker-mini-btn--stick" data-sticker-id="${escapeHtml(item.id)}">Stick</button>
+            <a class="sticker-mini-btn" href="${escapeHtml(item.src)}" download="${filename}">Save</a>
+          </div>
+        </article>`;
+    }).join('');
 
     section.appendChild(grid);
     return section;
@@ -465,7 +436,7 @@ async function initStickersPage () {
 
   const stats = document.getElementById('sticker-stats');
   try {
-    const res = await fetch('/Lochan-web/nicheone/stickers/data/catalog.json');
+    const res = await fetch('/Lochan-web/nicheone/stickers/data/catalog.json?v=previews');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const rawCats = data.categories || [];
@@ -480,6 +451,16 @@ async function initStickersPage () {
     console.error(err);
     return;
   }
+
+  const itemsById = new Map(catalogData.flatMap(category => category.items.map(item => [item.id, item])));
+  document.getElementById('categories-root').addEventListener('click', event => {
+    const button = event.target.closest('[data-sticker-id]');
+    const item = button && itemsById.get(button.dataset.stickerId);
+    if (!item) return;
+    addBoardSticker(item);
+    saveScrapbook();
+    renderScrapbook();
+  });
 
   loadScrapbook();
   renderGroupTabs();
