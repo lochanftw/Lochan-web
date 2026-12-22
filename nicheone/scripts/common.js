@@ -331,25 +331,64 @@ function initSceneMotion (body) {
   else body.prepend(button);
 
   const storageKey = 'niche-background-motion';
+  const deviceKey = 'niche-motion-budget-' + body.dataset.scene;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const touch = matchMedia('(pointer: coarse)');
   let paused = false;
+  let hasPreference = false;
+  let autoPaused = false;
+  let probeFrame = 0;
+  let probeTimer = 0;
+
+  try {
+    autoPaused = touch.matches && sessionStorage.getItem(deviceKey) === 'paused';
+  } catch {}
 
   function readPreference () {
     try {
-      paused = localStorage.getItem(storageKey) === 'paused';
+      const preference = localStorage.getItem(storageKey);
+      hasPreference = preference !== null;
+      paused = preference === 'paused';
     } catch {}
   }
 
   function syncScene () {
-    const enabled = !reduced.matches && !paused;
+    const enabled = !reduced.matches && !paused && !(autoPaused && !hasPreference);
     body.toggleAttribute('data-scene-playing', enabled && !document.hidden);
     button.hidden = reduced.matches;
     button.setAttribute('aria-pressed', String(enabled));
     button.title = enabled ? 'Pause background motion' : 'Play background motion';
   }
 
+  function checkFrameBudget () {
+    if (!touch.matches || document.hidden || reduced.matches || hasPreference || autoPaused) return;
+    let previous = 0;
+    let sampled = 0;
+    let slow = 0;
+    function measure (timestamp) {
+      if (document.hidden || reduced.matches || hasPreference) return;
+      if (previous) {
+        sampled++;
+        if (timestamp - previous > 38) slow++;
+      }
+      previous = timestamp;
+      if (sampled < 24) {
+        probeFrame = requestAnimationFrame(measure);
+        return;
+      }
+      if (slow < 15) return;
+      autoPaused = true;
+      try {
+        sessionStorage.setItem(deviceKey, 'paused');
+      } catch {}
+      syncScene();
+    }
+    probeFrame = requestAnimationFrame(measure);
+  }
+
   button.addEventListener('click', () => {
-    paused = !paused;
+    paused = button.getAttribute('aria-pressed') === 'true';
+    hasPreference = true;
     try {
       localStorage.setItem(storageKey, paused ? 'paused' : 'playing');
     } catch {}
@@ -361,7 +400,11 @@ function initSceneMotion (body) {
     readPreference();
     syncScene();
   });
-  window.addEventListener('pagehide', () => body.removeAttribute('data-scene-playing'));
+  window.addEventListener('pagehide', () => {
+    body.removeAttribute('data-scene-playing');
+    cancelAnimationFrame(probeFrame);
+    clearTimeout(probeTimer);
+  });
   window.addEventListener('pageshow', () => {
     readPreference();
     syncScene();
@@ -370,6 +413,11 @@ function initSceneMotion (body) {
   reduced.addEventListener('change', syncScene);
   readPreference();
   syncScene();
+  function scheduleProbe () {
+    if (touch.matches && !hasPreference && !autoPaused) probeTimer = setTimeout(checkFrameBudget, 650);
+  }
+  if (document.readyState === 'complete') scheduleProbe();
+  else window.addEventListener('load', scheduleProbe, { once: true });
 }
 
 // Initializes foundry motion choreography without idle continuous CSS var invalidation
