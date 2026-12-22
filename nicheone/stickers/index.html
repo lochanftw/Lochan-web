@@ -4,20 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Anime & Chibi Stickers Collection — English Catalog & Interactive Sticker Book" />
-    <title>Stickers // Anime &amp; Chibi Specimen Vault</title>
+    <title>Niche // Stickers</title>
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/stickers.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css" rel="stylesheet">
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
     <script src="/Lochan-web/nicheone/stickers/scripts/stickers.js"></script>
   </head>
-  <body>
+  <body class="stickers-page" data-scene="stickers">
     <main id="stickers-shell">
       <header class="stickers-hero">
-        <div class="stickers-hero-eyebrow">
-          <span class="hero-sparkle" aria-hidden="true"></span>
-          <span>SPECIMEN VAULT // ENGLISH CATALOG</span>
-        </div>
         <h1>Stickers</h1>
         <p>
           Anime and chibi stickers from
@@ -34,7 +31,7 @@
             placeholder="Search stickers"
             aria-label="Search stickers"
           />
-          <span class="catalog-result-count" id="sticker-stats">Loading catalog...</span>
+          <span class="catalog-result-count" id="sticker-stats" role="status">Loading catalog...</span>
         </div>
 
         <div id="group-filter-bar" class="sticker-group-tabs" role="group" aria-label="Anime genre categories"></div>

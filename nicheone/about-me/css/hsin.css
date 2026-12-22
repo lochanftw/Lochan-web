@@ -1,0 +1,321 @@
+.hsin {
+    width: 100%;
+    height: 98vh;
+    background-image: url("/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/bg.webp");
+    background-position: center top;
+    position: relative;
+    box-sizing: border-box;
+    cursor: url("/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/hsin.cur"), auto;
+}
+
+.hsininner {
+    height: 98vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hsin a {
+    cursor: url("/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/hsinlink.cur"), auto;
+}
+
+.hsin::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 8px solid transparent;
+    border-image: url("/Lochan-web/nicheone/about-me/img/mb5.gif") 8 round;
+    border-image-outset: 2px;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.hsin .bggb {
+    z-index: 9999;
+    position: absolute;
+    bottom: -138px;
+    right: 150px;
+    margin: 0;
+    padding: 0;
+	pointer-events: none;
+	user-select:none;
+}
+
+.hsin .bggb > .bggb-inner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+	pointer-events: none;
+    transform:rotate(8deg);
+    filter: drop-shadow(0 0 30px rgba(0, 0, 0, 0.7));
+    image-rendering: pixelated;
+}
+
+.hsin .bggb > .bggb-inner {
+    clip-path: inset(0 0 calc(15.8vh - 1px) 0);
+}
+
+.hsin .bggb2 {
+    z-index: 100;
+    position: absolute;
+    bottom: -643px;
+    left: -380px;
+    margin: 0;
+    padding: 0;
+	pointer-events: none;
+	user-select:none;
+    filter: drop-shadow(0 0 30px rgba(0, 0, 0, 0.7));
+    clip-path: inset(0 0 calc(70.8vh - 1px) 0);
+}
+
+.hsin .bggb2 img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+	pointer-events: none;
+}
+
+.hsin .title {
+    font-family:'indigo';
+    font-size:4rem;
+    color:#ffff76;
+    filter:drop-shadow(4px 4px 0 #401523);
+    top:125px;
+    right:580px;
+    position:absolute;
+    z-index:9999;
+}
+
+@font-face {
+  font-display: swap;
+	font-family: 'indigo';
+	src: url('/Lochan-web/nicheone/about-me/fonts/indigo.woff');
+}
+
+.hsin .lyrics {
+    position:absolute;
+    top:190px;
+    right:550px;
+    width: 600px;
+    z-index:50;
+    height:505px;
+    overflow:hidden;
+    background-repeat: repeat;
+    background-position: center;
+    background-image:url('/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/question.gif');
+    filter:drop-shadow(4px 4px 0 #ffff76);
+    box-shadow: inset 0 0 30px rgba(221, 239, 254, 1);
+}
+
+.hsin .lyrics > .lyricsinner {
+    width: 100%;
+    padding: 3em;
+    font-size: 1.4rem;
+    text-shadow: 1px 1px 0 #52595f;
+    font-family:'Times New Roman';
+    color: #ddefff;
+    text-align: center;
+    overflow: visible;
+    height: auto;
+  }
+  
+.hsin .lyrics > .lyricsinner::-webkit-scrollbar {
+    display: none;
+  }
+
+  #toggleBtn {
+    margin: 10px;
+    padding: 8px 16px;
+    position: absolute;
+    bottom: 140px;
+    left: 970px;
+    font-family: monospace;
+    border: 1px dashed #000;
+    background-color: #dbf5df;
+    text-align: center;
+    width: 115px;
+    transition: background-color 0.3s, letter-spacing 0.3s;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.6));
+    animation: pulseShadow 1.5s infinite ease-in-out;
+}
+      
+      @keyframes pulseShadow {
+        0%, 100% {
+          filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
+        }
+        50% {
+          filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
+        }
+      }
+
+#toggleBtn:hover {
+    background-color: #bce4c2;
+    font-weight: 1000;
+    text-decoration: line-through;
+    letter-spacing: 0.1rem;
+    cursor: url("/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/hsinlink.cur"), auto;
+}
+
+#toggleBtn.paused {
+    background-color: #b8d2e9;
+    left: 970px;
+    filter:unset;
+    animation:unset;
+}
+
+#toggleBtn.paused:hover {
+    background-color: #91b0ca;
+    cursor: url("/Lochan-web/nicheone/about-me/scrapbook/collages/hsin/img/hsinlink.cur"), auto;
+    filter:unset;
+    animation:unset;
+}
+
+  #videoWrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+  }
+  
+  #videoWrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    mix-blend-mode: screen;
+    filter:grayscale(100%);
+    user-select: none;
+    pointer-events: none;
+  }
+
+.highlight {
+color: #ffff76;
+background: rgba(255, 255, 255, 0.1);
+font-weight: 1000;
+letter-spacing:0.1rem;
+padding: 0.2rem 0.4rem;
+}
+
+#song {
+    display:none;
+}
+
+.hsin .eyes {
+    top:-50px;
+    left:910px;
+    position:relative;
+    image-rendering: pixelated;
+    width:250px;
+    filter:invert(100%);
+    mix-blend-mode: exclusion;
+}
+
+.hsin .sun1 {
+    top:150px;
+    left:200px;
+    position:relative;
+    z-index:9999;
+    filter:drop-shadow(0 0 40px rgba(255,255,170,0.6));
+}
+
+.hsin .sun2 {
+    top:250px;
+    left:80px;
+    position:relative;
+    z-index:9999;
+    filter:drop-shadow(0 0 40px rgba(255,255,170,0.6));
+}
+
+.hsin .sun3 {
+    top:560px;
+    left:-210px;
+    position:relative;
+    z-index:9999;
+    filter:drop-shadow(0 0 40px rgba(255,255,170,0.6));
+}
+
+.hsin .love {
+    bottom:-89px;
+    left:750px;
+    position:absolute;
+    z-index:9999;
+    clip-path: inset(0 0 calc(10.5vh - 1px) 0);
+}
+
+.hsin .date {
+    font-family:monospace;
+    color:rgba(255,255,255,0.9);
+    right:0;
+    top:0;
+    position:absolute;
+    z-index:10000;
+    padding:1em 1.1em;
+    letter-spacing: 0.1rem;
+}
+
+@media (max-width: 1250px) {
+  .hsin {
+    background-position: 58% top;
+  }
+
+  .hsin, .hsininner {
+    height: max(540px, 90svh);
+  }
+
+  .hsin .title {
+    inset: 78px 16px auto;
+    text-align: center;
+    font-size: clamp(1.8rem, 7vw, 3.75rem);
+  }
+
+  .hsin .lyrics {
+    top: clamp(148px, 26%, 190px);
+    right: 50%;
+    width: min(600px, calc(100% - 28px));
+    height: clamp(225px, 48%, 450px);
+    transform: translateX(50%);
+  }
+
+  .hsin .lyrics > .lyricsinner {
+    padding: 1rem 0.8rem;
+    font-size: clamp(1rem, 3.5vw, 1.35rem);
+  }
+
+  #toggleBtn, #toggleBtn.paused {
+    z-index: 10000;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    min-height: 44px;
+    width: max-content;
+    min-width: 115px;
+    margin: 0;
+  }
+
+  .hsin .eyes, .hsin .sun1, .hsin .sun2, .hsin .sun3 {
+    display: none;
+  }
+
+  .hsin .love {
+    width: min(145px, 30%);
+    left: 8%;
+    bottom: 0;
+    clip-path: none;
+  }
+
+  .hsin .bggb {
+    right: -75px;
+    opacity: 0.55;
+  }
+}

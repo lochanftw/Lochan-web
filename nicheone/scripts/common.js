@@ -66,7 +66,7 @@ function deferredAudio (url) {
 const PAGES = [
   { title: 'Home', path: '/' },
   { title: 'Games I Played', path: '/my-games' },
-  { title: 'Thingy', path: '/toys' },
+  { title: 'About Me', path: '/about-me/' },
   { title: 'Games You Can Play', path: '/games' },
   { title: 'Shrines', path: '/shrines' },
   { title: 'Gallery', path: '/gallery' },
@@ -189,6 +189,7 @@ function hasNavigation () {
 
 // Lightweight ambient motion canvas behind hub pages (skipped on heavy catalogs & game HUDs)
 function initMotionField () {
+  if (document.body.hasAttribute('data-scene')) return;
   const path = getNichePath();
   const isLightHub = path === '/' || path === '/games/' || path === '/games' || path === '/blog/' || path === '/blog' || path === '/shrines/' || path === '/shrines';
   if (!isLightHub || GAME_HUD_PATHS.some((gp) => path.startsWith(gp))) return;
@@ -312,6 +313,65 @@ function initMotionField () {
   syncField();
 }
 
+// The page-specific scenery uses CSS transforms and can be paused across Niche pages.
+function initSceneMotion (body) {
+  if (!body.hasAttribute('data-scene')) return;
+
+  const layer = document.createElement('div');
+  layer.className = 'scene-motion';
+  layer.setAttribute('aria-hidden', 'true');
+  body.prepend(layer);
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'scene-toggle';
+  button.setAttribute('aria-label', 'Background motion');
+  const nav = document.getElementById('niche-navigation');
+  if (nav) nav.after(button);
+  else body.prepend(button);
+
+  const storageKey = 'niche-background-motion';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+
+  function readPreference () {
+    try {
+      paused = localStorage.getItem(storageKey) === 'paused';
+    } catch {}
+  }
+
+  function syncScene () {
+    const enabled = !reduced.matches && !paused;
+    body.toggleAttribute('data-scene-playing', enabled && !document.hidden);
+    button.hidden = reduced.matches;
+    button.setAttribute('aria-pressed', String(enabled));
+    button.title = enabled ? 'Pause background motion' : 'Play background motion';
+  }
+
+  button.addEventListener('click', () => {
+    paused = !paused;
+    try {
+      localStorage.setItem(storageKey, paused ? 'paused' : 'playing');
+    } catch {}
+    syncScene();
+  });
+
+  window.addEventListener('storage', event => {
+    if (event.key !== storageKey && event.key !== null) return;
+    readPreference();
+    syncScene();
+  });
+  window.addEventListener('pagehide', () => body.removeAttribute('data-scene-playing'));
+  window.addEventListener('pageshow', () => {
+    readPreference();
+    syncScene();
+  });
+  document.addEventListener('visibilitychange', syncScene);
+  reduced.addEventListener('change', syncScene);
+  readPreference();
+  syncScene();
+}
+
 // Initializes foundry motion choreography without idle continuous CSS var invalidation
 function initMotion () {
   const body = document.body;
@@ -321,6 +381,7 @@ function initMotion () {
   bar.id = 'scroll-progress-bar';
   bar.setAttribute('aria-hidden', 'true');
   body.appendChild(bar);
+  initSceneMotion(body);
 
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

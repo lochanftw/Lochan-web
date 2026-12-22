@@ -1,0 +1,635 @@
+/* Indian Gods & Sacred Temple Twilight Theme (Lord Hanuman Edition)
+ * Replaces Fragonard's "The Swing" Rococo layer with an authentic public-domain
+ * Ravi Varma Press lithograph of Mahaveer Hanuman carrying the Sanjeevani mountain,
+ * paired with a sindoor-saffron, antique gold, and deep twilight slate palette.
+ * Loaded after root.css, win98.css, fireflies.css, music.css.
+ */
+
+:root {
+  --temple-bg: #0c1016;
+  --temple-card: rgba(14, 18, 24, 0.76);
+  --temple-gold: #f2be52;
+  --temple-gold-soft: rgba(242, 190, 82, 0.80);
+  --temple-saffron: #e06a1b;
+  --temple-vermilion: #a82818;
+  --temple-ivory: #fff5de;
+  --temple-parchment: #fdf0d3;
+  --temple-ink: #3c1206;
+  --temple-peacock: #36c4c8;
+}
+
+body {
+  background-color: var(--temple-bg) !important;
+  background-image: none !important;
+}
+
+/* Dedicated vibrant art backdrop layer (color grade baked into hanuman-bg.webp — zero live filter lag!) */
+.hanuman-bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -12;
+  pointer-events: none;
+  background-color: var(--temple-bg);
+  background-image: url("/Lochan-web/nicheone/about-me/img/hanuman-bg.webp");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  transform: translate3d(0, 0, 0) scale(1.03);
+  contain: strict;
+  will-change: transform;
+}
+
+.niche-return {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 10px 12px 0;
+  padding: 0 14px;
+  border: 1px solid #dcb564;
+  background: #26150d;
+  color: #ffe6a9;
+  font: 600 0.88rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.niche-return:hover,
+.niche-return:focus-visible {
+  background: #ffe6a9;
+  color: #26150d;
+}
+
+.niche-return:focus-visible {
+  outline: 2px solid #fff4da;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .hanuman-bg-layer {
+    background-image: url("/Lochan-web/nicheone/about-me/img/hanuman-bg-mobile.webp");
+  }
+}
+
+/* Rotating celestial saffron-gold sunburst rays behind Hanuman's crown */
+.hanuman-sunrays {
+  position: fixed;
+  right: -12vw;
+  top: -18vh;
+  width: 78vmax;
+  height: 78vmax;
+  z-index: -10;
+  pointer-events: none;
+  opacity: 0.34;
+  mix-blend-mode: screen;
+  contain: strict;
+  will-change: transform;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255, 198, 76, 0.34) 0deg 6deg,
+    rgba(255, 110, 32, 0.0) 6deg 20deg
+  );
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.55) 38%, transparent 70%);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.55) 38%, transparent 70%);
+  animation: hanumanSpin 56s linear infinite;
+}
+
+/* Vibrant pulsing sunrise + cosmic twilight color blooms */
+.hanuman-aura-glow {
+  position: fixed;
+  inset: -4vh -4vw;
+  z-index: -9;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  contain: strict;
+  background:
+    radial-gradient(circle at 79% 38%, rgba(255, 162, 46, 0.36), rgba(224, 72, 24, 0.16) 28%, transparent 56%),
+    radial-gradient(circle at 18% 78%, rgba(44, 186, 196, 0.18), transparent 45%),
+    radial-gradient(circle at 52% 14%, rgba(168, 52, 138, 0.14), transparent 42%);
+  animation: hanumanBreathe 7.5s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+/* Live rising diya-embers, bokeh orbs, and sky streaks canvas */
+#hanuman-aura-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -6;
+  pointer-events: none;
+  contain: strict;
+}
+
+@keyframes hanumanSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes hanumanBreathe {
+  from { opacity: 0.72; }
+  to { opacity: 1; }
+}
+
+/* Smooth transition into true gOOdNiTe Moonlit Temple theme (no harsh filter: invert) */
+.hanuman-bg-layer,
+.hanuman-sunrays,
+.hanuman-aura-glow,
+.king,
+.whalecum,
+.peasant > .proceed,
+header,
+nav path {
+  transition: filter 0.55s ease, background-color 0.55s ease, border-color 0.55s ease, opacity 0.55s ease, stroke 0.55s ease;
+}
+
+body.goodnite-mode {
+  background-color: #050814 !important;
+}
+
+body.goodnite-mode .hanuman-bg-layer {
+  filter: brightness(0.72) contrast(1.14) saturate(0.95) hue-rotate(-14deg);
+}
+
+body.goodnite-mode .hanuman-sunrays {
+  opacity: 0.28;
+  animation-duration: 92s;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(164, 206, 255, 0.32) 0deg 6deg,
+    rgba(120, 86, 230, 0.0) 6deg 22deg
+  );
+}
+
+body.goodnite-mode .hanuman-aura-glow {
+  background:
+    radial-gradient(circle at 79% 36%, rgba(130, 178, 255, 0.34), rgba(88, 66, 204, 0.20) 30%, transparent 58%),
+    radial-gradient(circle at 22% 76%, rgba(62, 114, 214, 0.24), transparent 46%),
+    radial-gradient(circle at 50% 10%, rgba(168, 108, 240, 0.20), transparent 42%);
+}
+
+body.goodnite-mode header {
+  filter: drop-shadow(0 0 26px rgba(154, 198, 255, 0.90)) !important;
+}
+
+body.goodnite-mode header .headertext {
+  color: #eef4ff !important;
+}
+
+body.goodnite-mode nav path {
+  stroke: #9ec5ff !important;
+  filter: drop-shadow(0 0 8px rgba(134, 186, 255, 0.65)) drop-shadow(2px 2px 0 rgba(0, 0, 0, 0.7)) !important;
+}
+
+body.goodnite-mode nav ul li ul {
+  background-color: rgba(12, 18, 36, 0.94) !important;
+  border-color: rgba(158, 197, 255, 0.6) !important;
+}
+
+body.goodnite-mode nav ul li ul li a {
+  color: #e6eeff !important;
+}
+
+body.goodnite-mode .king {
+  background-color: rgba(8, 12, 26, 0.84) !important;
+  border-color: rgba(158, 197, 255, 0.58) !important;
+  color: #edf2ff !important;
+}
+
+body.goodnite-mode .whalecum {
+  background-color: rgba(14, 20, 42, 0.92) !important;
+  border-color: rgba(158, 197, 255, 0.65) !important;
+  color: #edf2ff !important;
+}
+
+body.goodnite-mode .highlight {
+  background-color: rgba(24, 34, 64, 0.92) !important;
+  color: #f4f7ff !important;
+  text-shadow: 0 0 6px rgba(134, 186, 255, 0.25) !important;
+}
+
+body.goodnite-mode .peasant > .proceed {
+  background-color: rgba(10, 15, 32, 0.90) !important;
+  background-image:
+    radial-gradient(circle at 14% 18%, rgba(134, 186, 255, 0.16), transparent 36%),
+    radial-gradient(circle at 86% 82%, rgba(168, 108, 240, 0.14), transparent 38%) !important;
+  border-color: rgba(158, 197, 255, 0.55) !important;
+  box-shadow: 0 8px 28px rgba(2, 4, 12, 0.65), inset 0 0 0 3px rgba(120, 148, 224, 0.18) !important;
+  color: #e4ecff !important;
+}
+
+body.goodnite-mode .peasant > .proceed .inside li span {
+  background-color: rgba(22, 32, 60, 0.90) !important;
+  color: #edf2ff !important;
+}
+
+body.goodnite-mode .peasant > .proceed h1 {
+  color: #b7d3ff !important;
+  text-shadow: 0 0 12px rgba(134, 186, 255, 0.55) !important;
+}
+
+body.goodnite-mode .steam {
+  background-color: rgba(12, 18, 36, 0.92) !important;
+  box-shadow: inset 0 0 0 3px rgba(134, 186, 255, 0.65), 0 8px 24px rgba(0, 0, 0, 0.6) !important;
+}
+
+body.goodnite-mode .hearttext {
+  color: #9ec5ff !important;
+}
+
+/* Remove the Rococo swinging lady, old butterfly, and spider accents */
+.foreground .swing,
+.foreground .butterfly,
+.spider {
+  display: none !important;
+}
+
+/* Subtle glowing saffron-gold diya crest in the bottom-right corner */
+.foreground::after {
+  content: "";
+  position: fixed;
+  right: 2.5vw;
+  bottom: 2.5vh;
+  width: 58px;
+  height: 58px;
+  opacity: 0.78;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23f5c863' stroke-width='2.2'%3E%3Ccircle cx='50' cy='50' r='44' stroke-dasharray='4 4' opacity='0.6'/%3E%3Cpath d='M50 18 C59 32 61 44 50 54 C39 44 41 32 50 18Z' fill='%23ff9429' fill-opacity='0.82' stroke='%23fff1b8'/%3E%3Cpath d='M50 28 C54 36 55 43 50 49 C45 43 46 36 50 28Z' fill='%23fff3c4' stroke='none'/%3E%3Cpath d='M22 58 Q50 76 78 58 Q72 78 50 80 Q28 78 22 58Z' fill='%23c4421a' fill-opacity='0.78' stroke='%23f5c863'/%3E%3C/g%3E%3C/svg%3E");
+  filter: drop-shadow(0 0 16px rgba(255, 148, 41, 0.92));
+}
+
+/* Warm antique-gold / sindoor halo header */
+header {
+  filter: drop-shadow(0 0 24px rgba(255, 152, 52, 0.88)) !important;
+}
+
+header .headertext {
+  color: var(--temple-ivory) !important;
+}
+
+/* Curved nav underlines shifted from neon yellow to burnished temple gold */
+nav path {
+  stroke: var(--temple-gold) !important;
+  filter: drop-shadow(0 0 6px rgba(240, 194, 92, 0.55)) drop-shadow(2px 2px 0 rgba(0, 0, 0, 0.6)) !important;
+}
+
+nav text {
+  fill: var(--temple-ivory) !important;
+}
+
+nav ul li ul {
+  border-color: var(--temple-gold-soft) !important;
+  background-color: rgba(253, 241, 214, 0.95) !important;
+  box-shadow: 0 8px 24px rgba(10, 14, 16, 0.55), inset 0 0 0 1px rgba(158, 42, 31, 0.25) !important;
+}
+
+nav ul li ul li a:hover {
+  color: var(--temple-vermilion) !important;
+}
+
+nav ul li ul li.about-me-note {
+  padding: 0.45em 0.6em;
+  text-align: center;
+  color: var(--temple-ink);
+  font-style: italic;
+  line-height: 1.35;
+  text-shadow: none;
+  cursor: default;
+  white-space: normal;
+  min-width: 190px;
+}
+
+body.goodnite-mode nav ul li ul li.about-me-note {
+  color: #edf2ff;
+}
+
+/* Main glass cards in deep temple emerald-indigo with gold dashed border */
+.king {
+  background-color: var(--temple-card) !important;
+  border: 1px dashed var(--temple-gold-soft) !important;
+  color: var(--temple-ivory) !important;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 8px 28px rgba(4, 10, 12, 0.45);
+}
+
+/* Welcome banner in warm sandstone parchment + saffron-vermilion border */
+.whalecum {
+  background-color: rgba(253, 241, 214, 0.93) !important;
+  background-image: none !important;
+  color: var(--temple-ink) !important;
+  border: 1.5px dotted var(--temple-saffron) !important;
+  opacity: 0.96 !important;
+}
+
+.highlight {
+  background-color: rgba(255, 246, 224, 0.94) !important;
+  color: var(--temple-ink) !important;
+  text-shadow: 0 1px 0 rgba(240, 194, 92, 0.35) !important;
+}
+
+.queen {
+  color: var(--temple-ivory) !important;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Divine animated liquid-gold shimmer for "Hanuman is Peak" */
+.hanuman-gold {
+  display: inline-block;
+  font-weight: 700;
+  background: linear-gradient(
+    110deg,
+    #d4952a 0%,
+    #ffd766 28%,
+    #fff7d4 46%,
+    #ffbe3b 62%,
+    #e87d24 82%,
+    #ffd766 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none !important;
+  filter: drop-shadow(0 0 8px rgba(255, 198, 66, 0.72)) drop-shadow(0 0 18px rgba(255, 128, 32, 0.40));
+  animation: hanumanGoldShine 3.6s linear infinite;
+}
+
+@keyframes hanumanGoldShine {
+  0% { background-position: 100% 0; }
+  100% { background-position: -120% 0; }
+}
+
+.corner-handle {
+  position: fixed;
+  left: 18px;
+  bottom: 16px;
+  z-index: 5;
+  font-family: "Pixelplay", monospace;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hanuman-gold {
+    animation: none !important;
+  }
+}
+
+/* Proceed box in warm temple parchment & bronze */
+.peasant > .proceed {
+  background-color: rgba(253, 241, 214, 0.94) !important;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(240, 194, 92, 0.22), transparent 36%),
+    radial-gradient(circle at 88% 82%, rgba(212, 98, 30, 0.16), transparent 38%) !important;
+  border: 2px solid var(--temple-gold-soft) !important;
+  box-shadow: 0 8px 24px rgba(5, 10, 12, 0.45), inset 0 0 0 3px rgba(158, 42, 31, 0.20) !important;
+  color: var(--temple-ink) !important;
+}
+
+.peasant > .proceed .inside li span {
+  background-color: rgba(245, 228, 188, 0.92) !important;
+  color: var(--temple-ink) !important;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+.peasant > .proceed h1 {
+  color: var(--temple-vermilion) !important;
+  text-shadow: 1px 1px 0 rgba(240, 194, 92, 0.65) !important;
+}
+
+/* Farewell & Piclog gold accents */
+.love {
+  color: var(--temple-ivory) !important;
+}
+
+.hearttext {
+  color: var(--temple-gold) !important;
+}
+
+/* Steam / media widget warm antique-brass framing */
+.steam {
+  box-shadow: inset 0 0 0 3px var(--temple-vermilion), 0 6px 20px rgba(0, 0, 0, 0.45) !important;
+  background-color: rgba(253, 241, 214, 0.94) !important;
+}
+
+/* Music player warm gold & peacock-teal progress styling */
+#myProgress {
+  background-color: rgba(47, 208, 200, 0.28) !important;
+}
+
+#myBar {
+  background-color: var(--temple-gold) !important;
+}
+
+.playlist-info-track,
+.playlist-duration {
+  color: #f6e4b8 !important;
+}
+
+.active-track {
+  background: rgba(240, 194, 92, 0.85) !important;
+  color: #1f0e06 !important;
+}
+
+/* Fireflies shifted to warm diya-gold and peacock-cyan (GPU opacity-only animation in fireflies.css) */
+
+/* Mobile fallback keeps Hanuman visible & readable */
+@media (max-width: 900px) {
+  .hanuman-bg-layer {
+    background-position: 78% top !important;
+  }
+  .hanuman-sunrays {
+    right: -28vw;
+    top: -12vh;
+    width: 105vw;
+    height: 105vw;
+    opacity: 0.24;
+  }
+}
+
+/* Remove excess bottom scroll space left by the deleted footer, Recent Updates, and Rococo shoe */
+.knight {
+  margin: 2% auto 2.5rem 14% !important;
+  grid-template-areas:
+    "header header header"
+    "nav nav nav"
+    "sidebar1 main sidebar2" !important;
+}
+
+.sidebar1 {
+  grid-template-areas:
+    "desktop"
+    "currently"
+    "music"
+    "you"
+    "theme" !important;
+}
+
+main {
+  min-height: 0 !important;
+  padding-bottom: 1.8em !important;
+}
+
+.shoe {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip !important;
+  }
+  .hanuman-bg-layer {
+    background-position: 76% top !important;
+  }
+  .hanuman-sunrays {
+    right: -28vw;
+    top: -12vh;
+    width: 105vw;
+    height: 105vw;
+    opacity: 0.24;
+  }
+  .knight {
+    width: 100% !important;
+    max-width: 100vw !important;
+    margin: 0 auto 3.5rem !important;
+    padding: 0 10px !important;
+    box-sizing: border-box !important;
+    row-gap: 1rem !important;
+    grid-template-columns: 1fr !important;
+    grid-template-areas:
+      "header"
+      "navmob"
+      "main"
+      "sidebar1"
+      "sidebar2" !important;
+  }
+  header {
+    width: 100% !important;
+    margin: 0.75rem auto 0.25rem !important;
+    text-align: center !important;
+  }
+  header .headertext {
+    font-size: clamp(1.75rem, 8.2vw, 2.75rem) !important;
+    letter-spacing: 0.14em !important;
+    margin-left: 0 !important;
+  }
+  .navmob .dropdown-nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+  .navmob .menu-item {
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navmob .menu-item > button {
+    min-height: 44px;
+    padding: 6px 14px;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-transform: inherit;
+  }
+
+  .navmob .dropdown:not([hidden]) {
+    min-width: max-content;
+    max-width: min(14rem, 90vw);
+    padding: 0.45rem 0.65rem;
+    background: #fff0c9;
+    color: #351a0e;
+    border: 1px solid #906536;
+    font: 600 0.88rem/1.4 system-ui, sans-serif;
+    text-shadow: none;
+  }
+
+  .navmob .dropdown-item {
+    display: block;
+    color: inherit;
+  }
+
+  .navmob .menu-item:last-child .dropdown {
+    left: auto;
+    right: 0;
+  }
+  main {
+    width: min(94vw, 560px) !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    padding: 1.4em 1em !important;
+  }
+  .sidebar1 {
+    width: min(94vw, 560px) !important;
+    margin: 0 auto !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-areas:
+      "desktop desktop"
+      "currently music"
+      "you you"
+      "theme theme" !important;
+    gap: 0.85rem !important;
+    justify-items: stretch !important;
+  }
+  .sidebar2 {
+    width: min(94vw, 560px) !important;
+    margin: 0 auto !important;
+    justify-items: stretch !important;
+  }
+  .corner-handle {
+    left: 12px;
+    bottom: 10px;
+    font-size: 0.88rem;
+  }
+  .foreground::after {
+    width: 42px;
+    height: 42px;
+    right: 10px;
+    bottom: 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .sidebar1 {
+    grid-template-columns: 1fr !important;
+    grid-template-areas:
+      "desktop"
+      "currently"
+      "music"
+      "you"
+      "theme" !important;
+  }
+  .bye {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+  }
+  .turd {
+    width: 100% !important;
+  }
+  .piclog {
+    margin: 0 auto !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hanuman-sunrays,
+  .hanuman-aura-glow {
+    animation: none !important;
+  }
+}
+

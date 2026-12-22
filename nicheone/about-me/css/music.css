@@ -1,0 +1,169 @@
+#myProgress {
+  width: 90%;
+  margin: 0 auto;
+  background-color: rgba(184,214,241,0.6);
+  cursor: url('/Lochan-web/nicheone/about-me/img/grc.cur'), auto;
+  border-radius: 10px;
+}
+
+#myBar {
+  width: 0%;
+  height: 5px;
+  background-color: #dcc86e;
+  border-radius: 10px;
+}
+
+.btn-action {
+  cursor: url('/Lochan-web/nicheone/about-me/img/grc.cur'), auto;
+  width: auto;
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+
+.btn-ctn, .infos-ctn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.infos-ctn {
+  font-size: 0.8rem;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btn-ctn > button {
+  margin: auto;
+}
+
+.infos-ctn > div {
+  margin-bottom: 8px;
+  color: #fdfced;
+}
+
+.first-btn {
+  margin-left: 3px;
+}
+
+.duration {
+  margin-left: 10px;
+}
+
+.title {
+  text-align: left;
+  flex-grow: 1;
+}
+
+.timer {
+  text-align: right;
+}
+
+.player-ctn {
+  border-radius: 15px;
+  width: 100%;
+  padding: 5px;
+  margin: auto;
+  text-shadow: 1px 1px 0 #000;
+}
+
+.playlist-track-ctn {
+  display: flex;
+  background-color: rgba(0,0,0,1);
+  margin-top: 3px;
+  text-align: left;
+  border-radius: 5px;
+  cursor: url('/Lochan-web/nicheone/about-me/img/grc.cur'), auto;
+}
+
+.playlist-track-ctn > span {
+  margin-left: 10px;
+}
+
+.playlist-info-track {
+  width: 100%;
+}
+
+.playlist-info-track, .playlist-duration {
+  padding-top: 4px;
+  padding-bottom: 4px;
+  color: #b8d6f1;
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.active-track {
+  background: rgba(184,214,241,0.5);
+  color: #000 !important;
+}
+
+.active-track > .playlist-info-track, .active-track > .playlist-duration, .active-track > .playlist-btn-play {
+  color: #000 !important;
+}
+
+.playlist-btn-play {
+  pointer-events: none;
+  padding-top: 3px;
+  padding-bottom: 5px;
+}
+
+.fas {
+  color: #5c0d4e;
+  font-size: 0.8rem;
+  -webkit-text-stroke: 1.8px rgba(220,200,110,0.7);
+}
+
+.fas {
+  color: #000;
+  cursor: url("/Lochan-web/nicheone/about-me/img/grc.cur"), auto;
+}
+
+.playlist-track-ctn.active-track .playlist-btn-play .fas {
+  color: #000;
+}
+
+.fas:hover {
+  filter: invert(100%) !important;
+}
+
+.playlist-track-ctn:hover {
+  filter: invert(100%) !important;
+}
+
+button.btn-action,
+button.btn-mute,
+button.playlist-track-ctn {
+  font: inherit;
+  border: 0;
+}
+
+button.btn-action,
+button.btn-mute {
+  padding: 0;
+  background: transparent;
+}
+
+button.playlist-track-ctn {
+  width: 100%;
+  padding: 0;
+}
+
+.fa-play::before { content: "▶"; }
+.fa-pause::before { content: "Ⅱ"; }
+.fa-step-backward::before { content: "◀❘"; }
+.fa-step-forward::before { content: "❘▶"; }
+.fa-volume-up::before { content: "♪"; }
+.fa-volume-mute::before { content: "×"; }
+
+@media (pointer: coarse) {
+  button.btn-action,
+  button.btn-mute,
+  button.playlist-track-ctn {
+    min-height: 44px;
+  }
+
+  button.btn-action,
+  button.btn-mute {
+    min-width: 44px;
+  }
+}

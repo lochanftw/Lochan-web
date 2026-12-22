@@ -3,26 +3,21 @@
   <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Main page of my galleries — curated game snapshots and exhibitions across 135+ titles.">
+    <meta name="description" content="Browse my game screenshots and exhibitions by title or genre.">
     <meta name="keywords" content="minecraft, digimon, animal crossing, spritesheets, screenshots, dbz kakarot, last of us, valorant, red dead redemption 2, god of war, spider-man, gallery">
     <meta name="author" content="Kolala">
     <title>Niche // Gallery</title>
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/gallery/landing.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css" rel="stylesheet">
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
   </head>
-  <body>
-    <div id="content">
-      <div class="page-title-container">
-        <img
-          id="title"
-          alt="Gallery"
-          src="/Lochan-web/nicheone/assets/gallery/title.webp"
-          width="250"
-        />
-        <img id="paint-roller" alt="" width="32" src="/Lochan-web/nicheone/assets/gallery/paint-roller.gif" />
-      </div>
+  <body class="gallery-index" data-scene="gallery">
+    <main id="content">
+      <header class="gallery-heading">
+        <h1>Gallery</h1>
+      </header>
 
       <div class="gallery-toolbar" id="gallery-toolbar">
         <div class="catalog-search-row">
@@ -33,153 +28,146 @@
             placeholder="Search games"
             aria-label="Search games in gallery"
           />
-          <span class="catalog-result-count gallery-count-pill" id="gallery-count-pill">Loading...</span>
+          <span class="catalog-result-count" id="gallery-count" role="status">Loading...</span>
         </div>
-        <div class="gallery-filter-pills" id="gallery-filters"></div>
+        <div class="gallery-filters" id="gallery-filters" role="group" aria-label="Filter galleries by genre"></div>
       </div>
 
       <div id="gallery">
         <a href="/Lochan-web/nicheone/gallery/minecraft" data-cat="Archive Classics" data-title="minecraft">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/minecraft/house-front-1.webp" alt="Minecraft gallery" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>Minecraft</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>Minecraft</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/dbz-kakarot" data-cat="Action" data-title="dbz kakarot dragon ball z kakarot">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/dbz-kakarot/cover.jpg" alt="Dragon Ball Z: Kakarot" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>DBZ: Kakarot</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>DBZ: Kakarot</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/last-of-us" data-cat="Story & Co-op" data-title="last of us the last of us">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/last-of-us/cover.webp" alt="The Last of Us Part I" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>Last of Us</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>Last of Us</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/valorant" data-cat="Shooters" data-title="valorant">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/valorant/shot-2.webp" alt="Valorant" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>Valorant</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>Valorant</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/red-dead-redemption-2" data-cat="Action" data-title="rdr 2 red dead redemption 2">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/red-dead-redemption-2/cover.webp" alt="Red Dead Redemption 2" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>RDR 2</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>RDR 2</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/god-of-war" data-cat="Action" data-title="god of war">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/god-of-war/cover.webp" alt="God of War" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>God of War</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>God of War</p></div>
           </div>
         </a>
         <a href="/Lochan-web/nicheone/gallery/spider-man" data-cat="Action" data-title="spider-man marvel spiderman">
           <div class="painting">
-            <div class="painting-shadow"></div>
-            <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
             <div class="frame"><img width="190" height="190" src="/Lochan-web/nicheone/assets/gallery/games/spider-man/cover.webp" alt="Spider-Man Remastered" decoding="async" /></div>
-            <div class="painting-tag"><span class="screw"></span><p>Spider-Man</p><span class="screw"></span></div>
+            <div class="painting-tag"><p>Spider-Man</p></div>
           </div>
         </a>
       </div>
-    </div>
-    <img id="stars1" alt="" src="/Lochan-web/nicheone/assets/gallery/stars.webp" width="300" />
-    <img id="stars2" alt="" src="/Lochan-web/nicheone/assets/gallery/stars.webp" width="300" />
-    <img
-      id="paint-kirby"
-      alt="Paint Kirby decorative mascot"
-      src="/Lochan-web/nicheone/assets/gallery/paint-kirby.webp"
-      width="450"
-    />
-  </body>
-  <script>
-    initPage();
+      <p class="gallery-empty" id="gallery-empty" hidden>No galleries match your search.</p>
+    </main>
 
-    (async function bootMegaGallery () {
-      const container = document.getElementById('gallery');
-      const filterDock = document.getElementById('gallery-filters');
-      const searchInput = document.getElementById('gallery-search');
-      const countPill = document.getElementById('gallery-count-pill');
+    <template id="gallery-tile">
+      <a>
+        <div class="painting">
+          <div class="frame"><img width="190" height="190" alt="" loading="lazy" decoding="async"></div>
+          <div class="painting-tag"><p></p></div>
+        </div>
+      </a>
+    </template>
 
-      let activeCat = 'All';
-      let query = '';
+    <script>
+      initPage();
 
-      try {
-        const list = await fetch('/Lochan-web/nicheone/assets/gallery/games/mega-catalog.json').then(r => r.json());
-        const frag = document.createDocumentFragment();
-        list.forEach((g) => {
-          const a = document.createElement('a');
-          a.href = `/Lochan-web/nicheone/gallery/game/?id=${g.slug}`;
-          a.dataset.cat = g.cat;
-          a.dataset.title = `${g.title} ${g.slug} ${g.developer}`.toLowerCase();
-          a.innerHTML = `
-            <div class="painting">
-              <div class="painting-shadow"></div>
-              <div class="painting-light"><div><span class="connection"></span><span class="light"></span></div></div>
-              <div class="frame">
-                <img width="190" height="190" src="${g.cover}" alt="${g.title} snapshots" loading="lazy" decoding="async" />
-              </div>
-              <div class="painting-tag">
-                <span class="screw"></span>
-                <p title="${g.title}">${g.title}</p>
-                <span class="screw"></span>
-              </div>
-            </div>
-          `;
-          frag.appendChild(a);
+      (async function bootMegaGallery () {
+        const container = document.getElementById('gallery');
+        const filterDock = document.getElementById('gallery-filters');
+        const searchInput = document.getElementById('gallery-search');
+        const count = document.getElementById('gallery-count');
+        const empty = document.getElementById('gallery-empty');
+        const tile = document.getElementById('gallery-tile').content;
+
+        let activeCat = 'All';
+        let query = '';
+        let completeCatalog = false;
+
+        try {
+          const response = await fetch('/Lochan-web/nicheone/assets/gallery/games/mega-catalog.json');
+          if (!response.ok) throw new Error('Gallery catalog unavailable');
+          const list = await response.json();
+          const frag = document.createDocumentFragment();
+          const eagerCovers = matchMedia('(min-width: 768px) and (pointer: fine)').matches ? 3 : 0;
+          list.forEach((g, index) => {
+            const a = tile.firstElementChild.cloneNode(true);
+            a.href = `/Lochan-web/nicheone/gallery/game/?id=${encodeURIComponent(g.slug)}`;
+            a.dataset.cat = g.cat;
+            a.dataset.title = `${g.title} ${g.slug} ${g.developer}`.toLowerCase();
+            const image = a.querySelector('img');
+            if (index < eagerCovers) image.loading = 'eager';
+            image.src = g.cover;
+            a.querySelector('p').textContent = g.title;
+            frag.appendChild(a);
+          });
+          container.appendChild(frag);
+          completeCatalog = true;
+        } catch {
+          // Keep the featured galleries available if the catalog cannot load.
+        }
+
+        const allItems = [...container.querySelectorAll('a[data-cat]')];
+        const cats = ['All', ...new Set(allItems.map(el => el.dataset.cat))];
+
+        function applyFilter () {
+          let shown = 0;
+          allItems.forEach((a) => {
+            const catMatch = activeCat === 'All' || a.dataset.cat === activeCat;
+            const searchMatch = !query || a.dataset.title.includes(query);
+            const visible = catMatch && searchMatch;
+            a.hidden = !visible;
+            if (visible) shown++;
+          });
+          const label = completeCatalog ? 'Galleries' : 'Featured galleries';
+          count.textContent = `${shown} / ${allItems.length} ${label}`;
+          empty.hidden = shown !== 0;
+        }
+
+        cats.forEach((c) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'gal-filter-btn';
+          b.setAttribute('aria-pressed', String(c === activeCat));
+          const n = c === 'All' ? allItems.length : allItems.filter(el => el.dataset.cat === c).length;
+          b.innerText = `${c} (${n})`;
+          b.addEventListener('click', () => {
+            activeCat = c;
+            filterDock.querySelectorAll('.gal-filter-btn').forEach(button => {
+              button.setAttribute('aria-pressed', String(button === b));
+            });
+            applyFilter();
+          });
+          filterDock.appendChild(b);
         });
-        container.appendChild(frag);
-      } catch {}
 
-      const allItems = [...container.querySelectorAll('a[data-cat]')];
-      const cats = ['All', ...new Set(allItems.map(el => el.dataset.cat))];
-
-      function applyFilter () {
-        let shown = 0;
-        allItems.forEach((a) => {
-          const catMatch = activeCat === 'All' || a.dataset.cat === activeCat;
-          const searchMatch = !query || a.dataset.title.includes(query);
-          const visible = catMatch && searchMatch;
-          a.style.display = visible ? '' : 'none';
-          if (visible) shown++;
-        });
-        countPill.innerText = `${shown} / ${allItems.length} Galleries`;
-      }
-
-      cats.forEach((c) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = `gal-filter-btn${c === activeCat ? ' active' : ''}`;
-        const n = c === 'All' ? allItems.length : allItems.filter(el => el.dataset.cat === c).length;
-        b.innerText = `${c} (${n})`;
-        b.addEventListener('click', () => {
-          activeCat = c;
-          filterDock.querySelectorAll('.gal-filter-btn').forEach(x => x.classList.toggle('active', x === b));
+        searchInput.addEventListener('input', (e) => {
+          query = e.target.value.trim().toLowerCase();
           applyFilter();
         });
-        filterDock.appendChild(b);
-      });
 
-      searchInput.addEventListener('input', (e) => {
-        query = e.target.value.trim().toLowerCase();
         applyFilter();
-      });
-
-      applyFilter();
-    })();
-  </script>
+      })();
+    </script>
+  </body>
 </html>

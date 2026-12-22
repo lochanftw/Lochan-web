@@ -1,145 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head lang="en"><meta name="referrer" content="no-referrer">
+  <head><meta name="referrer" content="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Niche - Games You Can Play</title>
     <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/Lochan-web/nicheone/stylesheets/games/landing.css?v=arcade" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/games/hub.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css" rel="stylesheet">
     <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
     <script type="text/javascript" src="/Lochan-web/nicheone/scripts/setClock.js"></script>
     <script src="/Lochan-web/nicheone/scripts/common.js"></script>
-    <link rel="stylesheet" href="/Lochan-web/nicheone/stylesheets/games/mobile-console.css?v=arcade">
-    <script defer src="/Lochan-web/nicheone/scripts/mobile-console.js"></script>
   </head>
-  <body class="games-hub">
-    <div id="switch">
-      <img
-        id="switch-frame"
-        alt="Nintendo Switch frame that simulates as if the page content was placed inside the UI of the console itself."
-        src="/Lochan-web/nicheone/assets/games/switch-frame.png"
-        width="850"
-      />
-      <a id="pikmin-title" href="/Lochan-web/nicheone/games">
-        <img
-          alt="Link to Games. The image presents a red pikmin lazily laying down on the left. A yellow pikmin sits on the right, spacing out. Between both of them there's a text that reads 'Games'."
-          src="/Lochan-web/nicheone/assets/games/pikmin-title.png"
-          width="300"
-        />
-      </a>
-      <div id="switch-screen">
-        <div id="switch-menu">
-          <div id="switch-settings">
-            <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-profile.png" width="36" height="36" />
-            <div>
-              <div class="clock">
-                <p id="hours-text"></p>
-                <p class="clock-separator">:</p>
-                <p id="minutes-text"></p>
+  <body class="games-hub" data-scene="meadow">
+    <main class="games-launcher" aria-labelledby="games-title">
+      <h1 id="games-title">Games You Can Play</h1>
+      <div id="switch">
+        <div id="switch-screen">
+          <div id="switch-menu">
+            <div id="switch-settings">
+              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-profile.png" width="36" height="36" />
+              <div>
+                <div class="clock">
+                  <p id="hours-text"></p>
+                  <p class="clock-separator">:</p>
+                  <p id="minutes-text"></p>
+                </div>
+                <img alt="" src="/Lochan-web/nicheone/assets/games/signal-icon.svg" />
+                <img alt="" src="/Lochan-web/nicheone/assets/games/battery-icon.svg" />
               </div>
-              <img alt="" src="/Lochan-web/nicheone/assets/games/signal-icon.svg" />
-              <img alt="" src="/Lochan-web/nicheone/assets/games/battery-icon.svg" />
             </div>
-          </div>
-          <div id="switch-games">
-            <span class="fade-out"></span>
-            <div>
-              <a class="game" href="/Lochan-web/nicheone/games/arcade/" title="Niche Arcade">
-                <div>
-                  <img alt="" src="/Lochan-web/nicheone/assets/games/sd-card-icon.svg" width="14" height="14" />
+            <div id="switch-games">
+              <div>
+                <a class="game" href="/Lochan-web/nicheone/games/arcade/">
                   <p>Niche Arcade</p>
-                </div>
-                <img class="pixel-art" alt="Niche Arcade, five games" src="/Lochan-web/nicheone/games/arcade/icon.svg" width="78" />
-              </a>
-              <a class="game" href="/Lochan-web/nicheone/games/mario-kart" title="Mario Kart Grand Prix">
-                <div>
-                  <img alt="" src="/Lochan-web/nicheone/assets/games/sd-card-icon.svg" width="14" height="14" />
+                  <img class="pixel-art" alt="" src="/Lochan-web/nicheone/games/arcade/icon.svg" width="78" />
+                </a>
+                <a class="game" href="/Lochan-web/nicheone/games/mario-kart">
                   <p>Mario Kart GP</p>
-                </div>
-                <img alt="Playable Mario Kart Grand Prix arcade racer featuring Mario." src="/Lochan-web/nicheone/assets/shrines/mario-kart/mario.png" width="80" />
-              </a>
-              <a class="game" href="/Lochan-web/nicheone/games/chao-garden" title="Chao Garden">
-                <div>
-                  <img alt="" src="/Lochan-web/nicheone/assets/games/sd-card-icon.svg" width="14" height="14" />
+                  <img alt="" src="/Lochan-web/nicheone/assets/shrines/mario-kart/mario.png" width="80" />
+                </a>
+                <a class="game" href="/Lochan-web/nicheone/games/chao-garden">
                   <p>Chao Garden</p>
-                </div>
-                <img class="pixel-art" alt="Link to a Chao Garden game. The image is a chao sprite in pixel art." src="/Lochan-web/nicheone/assets/games/chao-garden.png" width="83" />
-              </a>
-              <a class="game" href="/Lochan-web/nicheone/games/animal-crossing" title="Animal Crossing">
-                <div>
-                  <img alt="" src="/Lochan-web/nicheone/assets/games/sd-card-icon.svg" width="14" height="14" />
+                  <img class="pixel-art" alt="" src="/Lochan-web/nicheone/assets/games/chao-garden.png" width="83" />
+                </a>
+                <a class="game" href="/Lochan-web/nicheone/games/animal-crossing">
                   <p>Animal Crossing</p>
-                </div>
-                <img alt="Link to an Animal Crossing game. The image is a green leaf, the logo of said franchise." src="/Lochan-web/nicheone/assets/games/ac-leaf.png" width="80" />
-              </a>
-              <a class="game" href="/Lochan-web/nicheone/games/afterimage/" title="Afterimage">
-                <div>
-                  <img alt="" src="/Lochan-web/nicheone/assets/games/sd-card-icon.svg" width="14" height="14" />
+                  <img alt="" src="/Lochan-web/nicheone/assets/games/ac-leaf.png" width="80" />
+                </a>
+                <a class="game" href="/Lochan-web/nicheone/games/afterimage/">
                   <p>Afterimage</p>
-                </div>
-                <img alt="" src="/Lochan-web/nicheone/games/afterimage/icon.svg" width="74" />
-              </a>
+                  <img alt="" src="/Lochan-web/nicheone/games/afterimage/icon.svg" width="74" />
+                </a>
+              </div>
             </div>
-            <span class="fade-out"></span>
-          </div>
-          <div id="switch-navigation">
-            <a href="/Lochan-web/nicheone/">
-              <p>Home</p>
-              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-home.png" width="36" height="36" />
-            </a>
-            <a href="/Lochan-web/nicheone/my-games">
-              <p>Games I Played</p>
-              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-blog.png" width="36" height="36" />
-            </a>
-            <a href="/Lochan-web/nicheone/gallery">
-              <p>Gallery</p>
-              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-gallery.png" width="36" height="36" />
-            </a>
-            <a href="/Lochan-web/nicheone/toys">
-              <p>Thingy</p>
-              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-toys.png" width="36" height="36" />
-            </a>
-            <a href="/Lochan-web/nicheone/stickers">
-              <p>Stickers</p>
-              <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-about.png" width="36" height="36" />
-            </a>
-          </div>
-          <div id="switch-footer">
-            <div></div>
-            <img alt="" src="/Lochan-web/nicheone/assets/games/switch-icon.svg" height="20" />
+            <nav id="switch-navigation" aria-label="More from Niche">
+              <a href="/Lochan-web/nicheone/">
+                <p>Home</p>
+                <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-home.png" width="36" height="36" />
+              </a>
+              <a href="/Lochan-web/nicheone/my-games">
+                <p>Games I Played</p>
+                <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-blog.png" width="36" height="36" />
+              </a>
+              <a href="/Lochan-web/nicheone/gallery">
+                <p>Gallery</p>
+                <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-gallery.png" width="36" height="36" />
+              </a>
+              <a href="/Lochan-web/nicheone/about-me/">
+                <p>About Me</p>
+                <img class="miniature" alt="" src="/Lochan-web/nicheone/about-me/favicon.png" width="36" height="36" />
+              </a>
+              <a href="/Lochan-web/nicheone/stickers">
+                <p>Stickers</p>
+                <img class="miniature" alt="" src="/Lochan-web/nicheone/assets/games/pikmin-about.png" width="36" height="36" />
+              </a>
+            </nav>
+            <div id="switch-footer">
+              <div></div>
+              <img alt="" src="/Lochan-web/nicheone/assets/games/switch-icon.svg" height="20" />
+            </div>
           </div>
         </div>
       </div>
-    </div>
-    <div id="speech-bubble" class="speech-bubble">
-      <div>
-        <img
-          alt="A speech bubble that comes from a white pikmin."
-          src="/Lochan-web/nicheone/assets/common/dialog-frame.png"
-          width="300"
-        />
-        <p>
-          Select a game or program in the console UI. The icons below the games will take you to other pages.
-        </p>
-      </div>
-    </div>
-    <img
-      id="pikmin-chat"
-      alt="A purple pikmin carrying a fruit and a white pikmin. The white pikmin is positioned in a way that the nearby text bubble comes from them, simulating that they're speaking."
-      src="/Lochan-web/nicheone/assets/games/pikmin-chat.png"
-      width="200"
-    />
-    <img
-      id="pikmin-troop"
-      alt="Olimar is walking towards the right end of the page. A troop of multicolored pikmin follows him carrying a button."
-      src="/Lochan-web/nicheone/assets/games/pikmin-troop.png"
-      width="400"
-    />
+    </main>
     <script>
       setClock();
+      initPage();
     </script>
   </body>
-  <script>
-    initPage();
-  </script>
 </html>

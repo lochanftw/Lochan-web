@@ -74,6 +74,7 @@ let activeGroup = 'all';
 let activeCategory = 'all';
 const compactStickerLayout = matchMedia('(max-width: 960px)');
 let searchQuery = '';
+let catalogSearchTimer;
 let boardItems = [];
 
 function getCatGroup (cat) {
@@ -139,7 +140,7 @@ function renderScrapbook () {
     el.style.top = `${item.y}%`;
     el.style.setProperty('--srot', `${item.rot}deg`);
     el.title = `${item.name} — drag to move, double-click to peel`;
-    el.innerHTML = `<img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.name)}" />`;
+    el.innerHTML = `<img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.name)}" loading="lazy" decoding="async" />`;
 
     el.addEventListener('dblclick', () => {
       boardItems.splice(index, 1);
@@ -181,7 +182,7 @@ function renderScrapbook () {
   });
 }
 
-function stickItemToBoard (item) {
+function addBoardSticker (item) {
   boardItems.push({
     id: item.id,
     name: item.name,
@@ -190,8 +191,6 @@ function stickItemToBoard (item) {
     y: Math.round(20 + Math.random() * 58),
     rot: Math.round((Math.random() - 0.5) * 16),
   });
-  saveScrapbook();
-  renderScrapbook();
 }
 
 function sprinklePack () {
@@ -199,8 +198,10 @@ function sprinklePack () {
   if (!pool.length) return;
   for (let i = 0; i < 5; i++) {
     const pick = pool[Math.floor(Math.random() * pool.length)];
-    stickItemToBoard(pick);
+    addBoardSticker(pick);
   }
+  saveScrapbook();
+  renderScrapbook();
 }
 
 function clearBoard () {
@@ -321,11 +322,12 @@ function renderCategoryPills () {
 }
 
 function renderCatalog () {
+  clearTimeout(catalogSearchTimer);
   const root = document.getElementById('categories-root');
   const stats = document.getElementById('sticker-stats');
   if (!root) return;
 
-  root.innerHTML = '';
+  const catalog = document.createDocumentFragment();
   const q = searchQuery.trim().toLowerCase();
   const scoped = getGroupFilteredCatalog();
 
@@ -391,7 +393,11 @@ function renderCatalog () {
       stickBtn.type = 'button';
       stickBtn.className = 'sticker-mini-btn sticker-mini-btn--stick';
       stickBtn.innerText = 'Stick';
-      stickBtn.addEventListener('click', () => stickItemToBoard(item));
+      stickBtn.addEventListener('click', () => {
+        addBoardSticker(item);
+        saveScrapbook();
+        renderScrapbook();
+      });
 
       const dlLink = document.createElement('a');
       dlLink.className = 'sticker-mini-btn';
@@ -409,15 +415,17 @@ function renderCatalog () {
     });
 
     section.appendChild(grid);
-    root.appendChild(section);
+    catalog.appendChild(section);
   });
 
   if (!shownStickers) {
     const empty = document.createElement('section');
     empty.className = 'sticker-category-section';
-    empty.innerHTML = '<p style="margin:0;color:#0D0E12;">No matching stickers found. Try another English keyword or select All categories.</p>';
-    root.appendChild(empty);
+    empty.innerHTML = '<p class="sticker-empty">No matching stickers found. Try another English keyword or select All categories.</p>';
+    catalog.appendChild(empty);
   }
+
+  root.replaceChildren(catalog);
 
   if (stats) {
     const stickers = document.createElement('span');
@@ -467,7 +475,8 @@ async function initStickersPage () {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       searchQuery = e.target.value || '';
-      renderCatalog();
+      clearTimeout(catalogSearchTimer);
+      catalogSearchTimer = setTimeout(renderCatalog, 120);
     });
   }
 

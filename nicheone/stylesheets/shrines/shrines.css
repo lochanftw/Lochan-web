@@ -1,90 +1,210 @@
-body {
+.shrines-index {
+  --shrine-base: #b1b49e;
+  --shrine-toolbar: #f9f2df;
+  --shrine-ink: #253c32;
+  --shrine-muted: #4a5a4d;
+  --shrine-line: #647a67;
+  --shrine-accent: #d4dfb2;
+  --shrine-button: #fbf0d9;
+  --shrine-button-ink: #263d32;
+  --shrine-shadow: #25382b45;
+  --shrine-bevel: inset 0 1px #fff9ed, 0 2px var(--shrine-shadow);
+  --shrine-bevel-accent: inset 0 1px #ecf1d6, 0 2px var(--shrine-shadow);
+  --shrine-landscape: url("/Lochan-web/nicheone/assets/shrines/lake-george.webp");
+
   min-height: 100svh;
-  padding: 48px 4vw 32px;
+  justify-content: safe center;
+  gap: clamp(16px, 2vw, 26px);
+  padding: 80px 4vw 46px;
+  background-color: var(--shrine-base);
+  color: var(--shrine-ink);
+  scrollbar-color: var(--shrine-line) var(--shrine-toolbar);
 }
 
-h1 {
-  margin: 0 0 28px 0;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 400;
-  font-size: clamp(2.8rem, 5vw, 4.4rem);
-  letter-spacing: -0.04em;
-  color: #FFFFFF;
-  padding: 6px 24px;
-  border-bottom: 2px solid #D6FF2B;
+/* Lake George, John Frederick Kensett, 1869. The Met Open Access, object 11311. */
+.shrines-index::before {
+  background:
+    linear-gradient(180deg, #fff4ded6 0%, #f7edcf66 35%, #e8ebcc1c 62%, #2a403c48 100%),
+    var(--shrine-landscape) center 55% / cover no-repeat,
+    var(--shrine-base);
+  transform: scale(1.03);
+  will-change: auto;
+}
+
+@media (min-width: 800px) {
+  .shrines-index { --shrine-landscape: url("/Lochan-web/nicheone/assets/shrines/lake-george-wide.webp"); }
+}
+
+.shrines-index ::selection {
+  background: var(--shrine-accent);
+  color: var(--shrine-button-ink);
+}
+
+.shrine-heading {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: min(100%, 1180px);
+  gap: 12px 20px;
+  padding-bottom: 14px;
+  border-bottom: 3px double var(--shrine-line);
+}
+
+.shrine-heading::after {
+  position: absolute;
+  inset: auto auto -2px 0;
+  width: 40px;
+  height: 3px;
+  background: var(--shrine-accent);
+  content: "";
+}
+
+.shrine-heading h1 {
+  margin: 0;
+  color: var(--shrine-ink);
+  font: 400 clamp(2.45rem, 5.4vw, 4.8rem)/1.22 MinecraftFont, var(--font-mono);
+  text-shadow: 1px 1px #fff5dcb8;
 }
 
 #shrines-list {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 28px;
+  display: grid;
   width: min(100%, 1180px);
+  gap: clamp(12px, 1.65vw, 20px);
 }
 
 .shrines-row {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  gap: 26px 36px;
-  width: 100%;
+  gap: clamp(12px, 1.65vw, 20px);
 }
 
 .shrine-logo-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: min(260px, (100% - 108px) / 4);
+  display: grid;
+  flex: 0 0 calc((100% - clamp(36px, 4.95vw, 60px)) / 4);
+  min-width: 0;
+  min-height: 44px;
+  place-items: center;
+  padding: clamp(5px, 1vw, 11px);
+  aspect-ratio: 1.36;
   touch-action: manipulation;
-  transition: transform 260ms var(--ease-expo);
 }
 
 .shrine-logo-link img {
-  width: 100%;
-  height: auto;
   display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 4px #24342b9c);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .shrine-logo-link img { transition: transform 240ms var(--ease-expo); }
+
+  .shrine-logo-link:hover img { transform: translateY(-7px) rotate(-2deg) scale(1.03); }
+
+  .shrine-logo-link:nth-child(even):hover img { transform: translateY(-7px) rotate(2deg) scale(1.03); }
 }
 
 .shrine-tools {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:28px;
-  margin-top:24px;
-}
-.shrine-tools a {
-  font: 400 15px var(--font-mono);
-  color:white;
-  display:grid;
-  align-items:center;
-  min-height:44px;
-}
-.shrine-tools a:hover {color:var(--accent-volt)}
-@media (hover:hover) {
-  .shrine-logo-link:hover {transform: translateY(-8px) rotate(-3deg) scale(1.05)}
-  .shrine-logo-link:nth-child(even):hover {transform: translateY(-8px) rotate(2.5deg) scale(1.05)}
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
-@media (max-width:900px),(max-height:620px),(pointer:coarse) {
-  body {padding:10px 4vw 20px;justify-content:flex-start}
-  h1 {margin-bottom:18px}
-  .shrines-row {gap:14px}
-  .shrine-logo-link {width:min(220px, (100% - 42px) / 4)}
-  #shrines-list {gap:16px;margin-block:auto}
-  .shrine-tools {margin-top:14px}
+.shrine-tools a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  font: 600 0.78rem/1.2 var(--font-mono);
+  text-decoration: none;
 }
-@media (max-width:600px) {
-  #shrines-list {display:flex;flex-flow:row wrap;justify-content:center;gap:12px}
-  .shrines-row {display:contents}
-  .shrine-logo-link {width:calc(50% - 6px)}
-  .shrine-logo-link img {height:clamp(94px,29vw,160px);object-fit:contain}
-  .shrine-logo-link:active {transform:scale(.96)}
+
+.shrine-tools a,
+.shrines-index #nav-button {
+  border: 1px solid var(--shrine-line);
+  border-radius: 2px 7px 2px 7px;
+  background: var(--shrine-button);
+  box-shadow: var(--shrine-bevel);
+  color: var(--shrine-button-ink);
+  transition: background-color 170ms ease, box-shadow 170ms ease;
 }
-@media (max-height:480px) and (min-width:601px) {
-  h1 {font-size:32px;margin:-54px 0 12px}
-  #shrines-list {gap:8px}
-  .shrine-logo-link img {height:clamp(80px,30svh,145px);object-fit:contain}
-  .shrine-tools {position:absolute;top:14px;right:4vw;gap:16px;margin:0}
+
+.shrine-tools a:hover,
+.shrines-index #nav-button:hover {
+  background: #fff9e9;
+  transform: none;
+}
+
+.shrine-tools a:last-child,
+.shrines-index #nav-button.is-open {
+  background: var(--shrine-accent);
+  box-shadow: var(--shrine-bevel-accent);
+}
+
+.shrine-tools a:last-child:hover { background: #e7edcc; }
+
+.shrines-index #nav-button span { color: var(--shrine-button-ink); }
+
+.shrines-index #nav-button .nav-hamburger i { background: var(--shrine-button-ink); }
+
+.shrines-index #nav-menu {
+  border: 1px solid var(--shrine-line);
+  border-radius: 3px;
+  background: var(--shrine-toolbar);
+  backdrop-filter: none;
+  box-shadow: 0 3px var(--shrine-shadow);
+}
+
+.shrines-index #nav-menu a {
+  border-radius: 2px;
+  color: var(--shrine-ink);
+}
+
+.shrines-index #nav-menu a::after { color: var(--shrine-muted); }
+
+.shrines-index #nav-menu a:is(:hover, .is-current) {
+  background: var(--shrine-accent);
+  color: var(--shrine-button-ink);
+  box-shadow: none;
+  transform: none;
+}
+
+.shrines-index #nav-menu a:is(:hover, .is-current)::after { color: var(--shrine-button-ink); }
+
+.shrines-index :is(a, button):focus-visible {
+  outline: 2px solid #2b5146;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px), (max-height: 620px), (pointer: coarse) {
+  .shrines-index {
+    justify-content: flex-start;
+    padding: 12px 4vw 34px;
+  }
+}
+
+@media (max-width: 640px) {
+  #shrines-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shrines-row { display: contents; }
+
+  .shrine-logo-link { aspect-ratio: 1.22; }
+
+  .shrine-heading {
+    align-items: center;
+    padding-bottom: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shrines-index :is(.shrine-tools a, #nav-button, #nav-menu, #nav-menu a) {
+    transition: none;
+  }
 }
