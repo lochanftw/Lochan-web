@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Anime & Chibi Stickers Collection — English Catalog & Interactive Sticker Book" />
     <title>Niche // Stickers</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/stickers.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css" rel="stylesheet">
     <link rel="preload" as="fetch" href="/Lochan-web/nicheone/stickers/data/catalog.json?v=previews" crossorigin>
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js?v=frame-budget"></script>
-    <script src="/Lochan-web/nicheone/stickers/scripts/stickers.js?v=previews"></script>
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
+    <script defer src="/Lochan-web/nicheone/stickers/scripts/stickers.js?v=previews"></script>
   </head>
   <body class="stickers-page" data-scene="stickers">
     <main id="stickers-shell">
@@ -66,8 +66,10 @@
     </main>
 
     <script>
-      initPage();
-      initStickersPage();
+      document.addEventListener('DOMContentLoaded', () => {
+        initPage();
+        initStickersPage();
+      }, { once: true });
     </script>
   </body>
 </html>

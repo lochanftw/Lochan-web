@@ -92,6 +92,8 @@
   touch-action: manipulation;
 }
 
+.shrine-logo-link picture { display: contents; }
+
 .shrine-logo-link img {
   display: block;
   width: 100%;

@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Niche - Games You Can Play</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/games/hub.css?v=webp-frame" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css?v=mobile-motion" rel="stylesheet">
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script type="text/javascript" src="/Lochan-web/nicheone/scripts/setClock.js"></script>
-    <script src="/Lochan-web/nicheone/scripts/common.js?v=frame-budget"></script>
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/setClock.js"></script>
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
   </head>
   <body class="games-hub" data-scene="meadow">
     <main class="games-launcher" aria-labelledby="games-title">
@@ -84,8 +84,10 @@
       </div>
     </main>
     <script>
-      setClock();
-      initPage();
+      document.addEventListener('DOMContentLoaded', () => {
+        setClock();
+        initPage();
+      }, { once: true });
     </script>
   </body>
 </html>

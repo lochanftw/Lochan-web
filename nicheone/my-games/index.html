@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="My personal rated game collection across 129 titles with Mario golden star ratings and reviews." />
     <title>Niche // Games I Played</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/my-games.css" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css?v=mobile-motion" rel="stylesheet">
     <link rel="preload" as="fetch" href="/Lochan-web/nicheone/assets/my-games/catalog.json" crossorigin>
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js?v=frame-budget"></script>
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
   </head>
   <body class="game-shelf" data-scene="shelf">
     <!-- Reuse the same star artwork throughout the catalog. -->
@@ -82,7 +82,7 @@
     </main>
 
     <script>
-      (() => {
+      document.addEventListener('DOMContentLoaded', () => {
         let allGames = [];
         let sortMode = 'rating'; // 'rating' | 'alpha'
         let starFilter = 'all';
@@ -204,7 +204,7 @@
 
         initPage();
         boot();
-      })();
+      }, { once: true });
     </script>
   </body>
 </html>

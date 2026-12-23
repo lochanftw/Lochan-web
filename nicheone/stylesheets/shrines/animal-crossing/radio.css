@@ -97,6 +97,7 @@ p, .caption {
 #gif-playing {
   max-width: 800px;
   width: 100%;
+  height: auto;
   border-radius: 4px;
 }
 

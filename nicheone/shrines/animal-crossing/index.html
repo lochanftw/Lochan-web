@@ -16,15 +16,15 @@
         location.replace(mapURL);
       }
     </script>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/Lochan-web/nicheone/stylesheets/shrines/animal-crossing/radio.css?v=shrine-radio" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/data.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/video-controls.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/music-controls.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/island-music.js"></script>
-    <script src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/album-music.js"></script>
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/animal-crossing/radio.css?v=mobile-roost" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
+    <script defer src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/data.js"></script>
+    <script defer src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/video-controls.js?v=mobile-roost"></script>
+    <script defer src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/music-controls.js"></script>
+    <script defer src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/island-music.js"></script>
+    <script defer src="/Lochan-web/nicheone/shrines/animal-crossing/radio/scripts/album-music.js"></script>
   </head>
   <body class="animal-crossing-radio">
     <main class="ac-radio">
@@ -37,7 +37,10 @@
       </header>
       <div id="radio-container">
         <div id="video-player">
-          <img id="gif-playing" width="800" alt="" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/the-roost.webp" />
+          <picture>
+            <source id="gif-mobile" media="(max-width: 700px)" srcset="/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/the-roost-mobile.webp">
+            <img id="gif-playing" width="800" height="450" alt="" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/the-roost.webp" />
+          </picture>
           <div id="video-controls">
             <button class="gif-button" onclick="prevGif()">
               <img alt="Previous GIF" title="Previous GIF" src="/Lochan-web/nicheone/assets/shrines/animal-crossing/icons/prev-icon.svg" />
@@ -174,10 +177,12 @@
     </main>
     <div id="background-image"></div>
     <script>
-      initPage();
-      renderAlbumCovers();
-      initVideoUI();
-      initMusicUI();
+      document.addEventListener('DOMContentLoaded', () => {
+        initPage();
+        renderAlbumCovers();
+        initVideoUI();
+        initMusicUI();
+      }, { once: true });
     </script>
   </body>
 </html>

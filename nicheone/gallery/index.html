@@ -7,12 +7,12 @@
     <meta name="keywords" content="minecraft, digimon, animal crossing, spritesheets, screenshots, dbz kakarot, last of us, valorant, red dead redemption 2, god of war, spider-man, gallery">
     <meta name="author" content="Kolala">
     <title>Niche // Gallery</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/gallery/landing.css" rel="stylesheet" type="text/css" media="all">
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css?v=mobile-motion" rel="stylesheet">
     <link rel="preload" as="fetch" href="/Lochan-web/nicheone/assets/gallery/games/mega-catalog.json" crossorigin>
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js?v=frame-budget"></script>
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
   </head>
   <body class="gallery-index" data-scene="gallery">
     <main id="content">
@@ -91,9 +91,8 @@
     </template>
 
     <script>
-      initPage();
-
-      (async function bootMegaGallery () {
+      document.addEventListener('DOMContentLoaded', async () => {
+        initPage();
         const container = document.getElementById('gallery');
         const filterDock = document.getElementById('gallery-filters');
         const searchInput = document.getElementById('gallery-search');
@@ -168,7 +167,7 @@
         });
 
         applyFilter();
-      })();
+      }, { once: true });
     </script>
   </body>
 </html>

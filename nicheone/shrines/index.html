@@ -6,11 +6,11 @@
     <meta name="description" content="Collection of shrines — Animal Crossing, Digimon, Pokémon, Mario Kart, Shadow Fighter, Dragon Ball Z, and Marvel" />
     <meta name="keywords" content="shrines, animal crossing, digimon, pokemon, mario kart, shadow fighter, dragon ball z, marvel" />
     <title>Niche // Shrines</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all" />
-    <link href="/Lochan-web/nicheone/stylesheets/shrines/shrines.css?v=lake-george" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all" />
+    <link href="/Lochan-web/nicheone/stylesheets/shrines/shrines.css?v=mobile-art" rel="stylesheet" type="text/css" media="all" />
     <link href="/Lochan-web/nicheone/stylesheets/scene-motion.css?v=lakeside-reflections" rel="stylesheet">
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js?v=frame-budget"></script>
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
   </head>
   <body class="shrines-index" data-scene="lakeside">
     <header class="shrine-heading">
@@ -23,31 +23,52 @@
     <main id="shrines-list" aria-label="Choose a shrine">
       <div class="shrines-row">
         <a id="animal-crossing" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/animal-crossing/">
-          <img alt="Animal Crossing" width="700" height="700" src="/Lochan-web/nicheone/assets/shrines/ac_shrine_button.webp" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/ac_shrine_button-mobile.webp">
+            <img alt="Animal Crossing" width="700" height="700" src="/Lochan-web/nicheone/assets/shrines/ac_shrine_button.webp" decoding="async" />
+          </picture>
         </a>
         <a id="virtual-pets" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/virtual-pets/digimon/">
-          <img alt="Digimon" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/digimon_shrine_button.png" decoding="async" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/digimon_shrine_button-mobile.webp">
+            <img alt="Digimon" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/digimon_shrine_button.png" decoding="async" />
+          </picture>
         </a>
         <a id="monster-catching" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/monster-catching/pokemon/">
-          <img alt="Pokémon" width="924" height="550" src="/Lochan-web/nicheone/assets/shrines/pokemon_shrine_button.webp" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/pokemon_shrine_button-mobile.webp">
+            <img alt="Pokémon" width="924" height="550" src="/Lochan-web/nicheone/assets/shrines/pokemon_shrine_button.webp" decoding="async" />
+          </picture>
         </a>
       </div>
 
       <div class="shrines-row">
         <a id="mario-kart" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/mario-kart/">
-          <img alt="Mario Kart" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/mario_kart_shrine_button.png" decoding="async" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/mario_kart_shrine_button-mobile.webp">
+            <img alt="Mario Kart" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/mario_kart_shrine_button.png" decoding="async" loading="lazy" />
+          </picture>
         </a>
         <a id="shadow-fighter" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/shadow-fighter/">
-          <img alt="Shadow Fight" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/shadow_fighter_shrine_button.png" decoding="async" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/shadow_fighter_shrine_button-mobile.webp">
+            <img alt="Shadow Fight" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/shadow_fighter_shrine_button.png" decoding="async" loading="lazy" />
+          </picture>
         </a>
         <a id="dragon-ball-z" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/dragon-ball-z/">
-          <img alt="Dragon Ball Z" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/dbz_shrine_button.png" decoding="async" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/dbz_shrine_button-mobile.webp">
+            <img alt="Dragon Ball Z" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/dbz_shrine_button.png" decoding="async" loading="lazy" />
+          </picture>
         </a>
         <a id="marvel" class="shrine-logo-link" href="/Lochan-web/nicheone/shrines/marvel/">
-          <img alt="Avengers" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/marvel_shrine_button.png" decoding="async" />
+          <picture>
+            <source media="(max-width: 640px)" srcset="/Lochan-web/nicheone/assets/shrines/marvel_shrine_button-mobile.webp">
+            <img alt="Avengers" width="640" height="440" src="/Lochan-web/nicheone/assets/shrines/marvel_shrine_button.png" decoding="async" loading="lazy" />
+          </picture>
         </a>
       </div>
     </main>
-    <script>initPage()</script>
+    <script>document.addEventListener('DOMContentLoaded', () => initPage(), { once: true });</script>
   </body>
 </html>

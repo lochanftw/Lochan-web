@@ -15,6 +15,12 @@ const siteBase = nicheBase.replace(/\/nicheone$/, '');
     if (typeof pixelCursors === 'undefined') {
       if (requested) return;
       requested = true;
+      if (!document.querySelector('link[href$="/stylesheets/cursor.css"]')) {
+        const sheet = document.createElement('link');
+        sheet.rel = 'stylesheet';
+        sheet.href = nicheBase + '/stylesheets/cursor.css';
+        document.head.appendChild(sheet);
+      }
       const script = document.createElement('script');
       script.src = siteBase + '/Home/cursor-shapes.js';
       script.onload = syncCursor;
@@ -459,12 +465,12 @@ function initMotion () {
 
       revealTargets.forEach((el) => observer.observe(el));
       requestAnimationFrame(() => {
-        revealTargets.forEach((el) => {
-          const rect = el.getBoundingClientRect();
-          if (el.closest('.links') || el.closest('#shrines-list') || rect.top < window.innerHeight) {
-            el.classList.add('is-visible');
-            observer.unobserve(el);
-          }
+        const visibleTargets = revealTargets.filter((el) =>
+          el.closest('.links, #shrines-list') || el.getBoundingClientRect().top < window.innerHeight
+        );
+        visibleTargets.forEach((el) => {
+          el.classList.add('is-visible');
+          observer.unobserve(el);
         });
       });
     } else {

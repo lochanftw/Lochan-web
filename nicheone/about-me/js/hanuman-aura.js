@@ -27,12 +27,12 @@
   canvas.id = "hanuman-aura-canvas";
   canvas.setAttribute("aria-hidden", "true");
 
-  document.body.prepend(canvas);
   document.body.prepend(auraGlow);
   document.body.prepend(sunRays);
   document.body.prepend(bgLayer);
 
-  if (reduced) return;
+  if (reduced || isTouch) return;
+  auraGlow.after(canvas);
 
   const ctx = canvas.getContext("2d", { alpha: true });
   if (!ctx) return;

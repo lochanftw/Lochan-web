@@ -6,10 +6,10 @@
     <meta name="description" content="Specimen Archive — Interactive games, shrines, zines, and digital experiments">
     <meta name="keywords" content="indie web, interactive games, shrines, digital archive">
     <title>Niche</title>
-    <link href="/Lochan-web/nicheone/style.css" rel="stylesheet" type="text/css" media="all">
-    <link href="/Lochan-web/nicheone/stylesheets/landing-halloween.css?v=home-link" rel="stylesheet" type="text/css" media="all">
-    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon.png?v=3" type="image/png">
-    <script src="/Lochan-web/nicheone/scripts/common.js"></script>
+    <link href="/Lochan-web/nicheone/style.css?v=niche-fast" rel="stylesheet" type="text/css" media="all">
+    <link href="/Lochan-web/nicheone/stylesheets/landing-halloween.css?v=about-gold" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" href="/Lochan-web/nicheone/assets/niche-icon-64.png" type="image/png" sizes="64x64">
+    <script defer src="/Lochan-web/nicheone/scripts/common.js?v=niche-fast"></script>
   </head>
   <body class="landing-page">
     <!-- Subtle GPU Ambient Kinetic Rings -->
@@ -20,9 +20,18 @@
     </div>
 
     <!-- Pre-baked Blue-Shifted Chao Mascots (0 CSS filter overhead) -->
-    <img id="witchy-chao" src="/Lochan-web/nicheone/assets/landing/witchy_chao_blue.webp" alt="" decoding="async" />
-    <img id="false-angel-chao" src="/Lochan-web/nicheone/assets/landing/false_angel_chao_blue.webp" alt="" decoding="async" />
-    <img id="skull-chao" src="/Lochan-web/nicheone/assets/landing/skull_chao_blue.webp" alt="" decoding="async" />
+    <picture>
+      <source media="(max-width: 767px)" srcset="/Lochan-web/nicheone/assets/landing/witchy_chao_blue-mobile.webp">
+      <img id="witchy-chao" src="/Lochan-web/nicheone/assets/landing/witchy_chao_blue.webp" alt="" decoding="async" fetchpriority="low">
+    </picture>
+    <picture>
+      <source media="(max-width: 767px)" srcset="/Lochan-web/nicheone/assets/landing/false_angel_chao_blue-mobile.webp">
+      <img id="false-angel-chao" src="/Lochan-web/nicheone/assets/landing/false_angel_chao_blue.webp" alt="" decoding="async" fetchpriority="low">
+    </picture>
+    <picture>
+      <source media="(max-width: 767px)" srcset="/Lochan-web/nicheone/assets/landing/skull_chao_blue-mobile.webp">
+      <img id="skull-chao" src="/Lochan-web/nicheone/assets/landing/skull_chao_blue.webp" alt="" decoding="async" fetchpriority="low">
+    </picture>
 
     <!-- Double-Bezel Midnight Cobalt Glass Card -->
     <div class="bezel-shell">
@@ -53,7 +62,7 @@
               <span class="link-label">Games I Played</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
             </a>
-            <a class="link" href="/Lochan-web/nicheone/about-me/">
+            <a class="link link--about" href="/Lochan-web/nicheone/about-me/">
               <span class="link-index">03</span>
               <span class="link-label">About Me</span>
               <span class="link-arrow" aria-hidden="true">↗</span>
@@ -81,6 +90,6 @@
     </div>
   </body>
   <script>
-    initPage();
+    document.addEventListener('DOMContentLoaded', () => initPage(), { once: true });
   </script>
 </html>

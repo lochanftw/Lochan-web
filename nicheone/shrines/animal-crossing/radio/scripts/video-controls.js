@@ -27,6 +27,11 @@ var gif = GIFS[20];
 
 function changeGif () {
   const gifPlaying = document.getElementById('gif-playing');
+  const phoneScene = document.getElementById('gif-mobile');
+  if (phoneScene) {
+    if (gif === 'the-roost') phoneScene.srcset = '/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/the-roost-mobile.webp';
+    else phoneScene.removeAttribute('srcset');
+  }
   gifPlaying.src = `/Lochan-web/nicheone/assets/shrines/animal-crossing/gifs/${gif}.webp`;
 }
 
